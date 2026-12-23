@@ -1,32 +1,25 @@
-/* Scroll reveal - visible by default */
-.reveal,
-.reveal-right {
-  opacity: 1;
-  transform: none;
-}
 
-/* Enable animations only when JavaScript initializes */
-:host(.reveal-enabled) .reveal {
+/* Scroll reveal */
+.reveal {
   opacity: 0;
-  transform: translateY(20px);
+  transform: translateY(35px);
   transition:
-    opacity 400ms ease,
-    transform 400ms ease;
+    opacity 700ms ease,
+    transform 700ms ease;
 }
 
-:host(.reveal-enabled) .reveal-right {
-  transform: translateX(25px);
+.reveal-right {
+  transform: translateX(45px);
 }
 
-:host(.reveal-enabled) .reveal.is-visible {
+.reveal.is-visible {
   opacity: 1;
   transform: translate(0, 0);
 }
 
 /* Accessibility */
 @media (prefers-reduced-motion: reduce) {
-  :host(.reveal-enabled) .reveal,
-  :host(.reveal-enabled) .reveal-right {
+  .reveal {
     opacity: 1;
     transform: none;
     transition: none;
