@@ -1,0 +1,74 @@
+
+{
+  "title": "Strongbelt Moulded Cogged, Raw Edge Wedge Belts – DIN 7753 Part 1",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Dimension W × H ≈", "rowspan": 2 },
+      { "text": "Section base width Wᵤ ≈", "rowspan": 2 },
+      { "text": "Pitch width lᵈ", "rowspan": 2 },
+      { "text": "Belt lengths", "colspan": 4 },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Nominal length" },
+      { "text": "Outside length Lₐ" },
+      { "text": "Datum length Ld" },
+      { "text": "Inside length Lᵢ" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "XPZ", "class": "section" },
+      { "text": "9,7 × 8" },
+      { "text": "4,2" },
+      { "text": "8,5" },
+      { "text": "Datum length Ld", "rowspan": 4 },
+      { "text": "Lₐ ≈ Ld + 13\nLₐ ≈ Ld + 51" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Ld − 38\nLᵢ ≈ Ld − 51" },
+      { "text": "Datum diameter dᵈ", "rowspan": 4 },
+      { "text": "56" },
+      { "text": "0,065" }
+    ],
+    [
+      { "text": "XPA", "class": "section" },
+      { "text": "12,7 × 10" },
+      { "text": "5,8" },
+      { "text": "11,0" },
+      { "text": "Lₐ ≈ Ld + 18\nLₐ ≈ Ld + 63" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Ld − 45\nLᵢ ≈ Ld − 63" },
+      { "text": "71" },
+      { "text": "0,111" }
+    ],
+    [
+      { "text": "XPB", "class": "section" },
+      { "text": "16,3 × 13" },
+      { "text": "7,3" },
+      { "text": "14,0" },
+      { "text": "Lₐ ≈ Ld + 22\nLₐ ≈ Ld + 82" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Ld − 60\nLᵢ ≈ Ld − 82" },
+      { "text": "112" },
+      { "text": "0,183" }
+    ],
+    [
+      { "text": "XPC", "class": "section" },
+      { "text": "22,0 × 18" },
+      { "text": "9,6" },
+      { "text": "19,0" },
+      { "text": "Lₐ ≈ Ld + 30\nLₐ ≈ Ld + 113" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Ld − 83\nLᵢ ≈ Ld − 113" },
+      { "text": "180" },
+      { "text": "0,340" }
+    ]
+  ],
+  "notes": [
+    "Datum length Ld = Pitch length Lw/Lp"
+  ]
+}

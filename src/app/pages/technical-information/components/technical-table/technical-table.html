@@ -1,0 +1,65 @@
+
+<section class="technical-table-card">
+
+  <!-- Watermark -->
+  <div class="table-watermark" aria-hidden="true">
+    AL NOUR Establishment
+  </div>
+
+  <!-- Table heading -->
+  <h2 class="table-title">
+    {{ data().title }}
+  </h2>
+
+  <!-- Table -->
+  <div class="table-scroll-container">
+    <table [attr.aria-label]="data().title">
+
+      <thead>
+        @for (headerRow of data().headerRows; track $index) {
+          <tr>
+            @for (cell of headerRow; track $index) {
+              <th
+                [attr.colspan]="cell.colspan ?? null"
+                [attr.rowspan]="cell.rowspan ?? null"
+                [class.section-cell]="cell.class === 'section'"
+                [attr.scope]="cell.colspan && cell.colspan > 1
+                  ? 'colgroup'
+                  : 'col'"
+              >
+                {{ cell.text }}
+              </th>
+            }
+          </tr>
+        }
+      </thead>
+
+      <tbody>
+        @for (row of data().rows; track $index) {
+          <tr>
+            @for (cell of row; track $index) {
+              <td
+                [attr.colspan]="cell.colspan ?? null"
+                [attr.rowspan]="cell.rowspan ?? null"
+                [class.section-cell]="cell.class === 'section'"
+              >
+                {{ cell.text }}
+              </td>
+            }
+          </tr>
+        }
+      </tbody>
+
+    </table>
+  </div>
+
+  <!-- Notes -->
+  @if (data().notes?.length) {
+    <div class="table-notes">
+      @for (note of data().notes; track $index) {
+        <p>{{ note }}</p>
+      }
+    </div>
+  }
+
+</section>

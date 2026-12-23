@@ -1,0 +1,74 @@
+
+{
+  "title": "Strongbelt Wedge Belts to BS 3790 and DIN 7753 Part 1 / ISO 4184",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Dimension W × H ≈", "rowspan": 2 },
+      { "text": "Section base width Wᵤ ≈", "rowspan": 2 },
+      { "text": "Pitch width lᵈ", "rowspan": 2 },
+      { "text": "Belt lengths", "colspan": 4 },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Nominal length" },
+      { "text": "Outside length Lₐ" },
+      { "text": "Datum length Ld" },
+      { "text": "Inside length Lᵢ" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "SPZ", "class": "section" },
+      { "text": "9,7 × 8" },
+      { "text": "4,2" },
+      { "text": "8,5" },
+      { "text": "Datum length Ld", "rowspan": 4 },
+      { "text": "Lₐ ≈ Ld + 13\nLₐ ≈ Ld + 51" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Ld − 38\nLᵢ ≈ Ld − 51" },
+      { "text": "Datum diameter dᵈ", "rowspan": 4 },
+      { "text": "63" },
+      { "text": "0,074" }
+    ],
+    [
+      { "text": "SPA", "class": "section" },
+      { "text": "12,7 × 10" },
+      { "text": "5,8" },
+      { "text": "11,0" },
+      { "text": "Lₐ ≈ Ld + 18\nLₐ ≈ Ld + 63" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Ld − 45\nLᵢ ≈ Ld − 63" },
+      { "text": "90" },
+      { "text": "0,123" }
+    ],
+    [
+      { "text": "SPB", "class": "section" },
+      { "text": "16,3 × 13" },
+      { "text": "7,3" },
+      { "text": "14,0" },
+      { "text": "Lₐ ≈ Ld + 22\nLₐ ≈ Ld + 82" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Ld − 60\nLᵢ ≈ Ld − 82" },
+      { "text": "140" },
+      { "text": "0,195" }
+    ],
+    [
+      { "text": "SPC", "class": "section" },
+      { "text": "22,0 × 18" },
+      { "text": "9,6" },
+      { "text": "19,0" },
+      { "text": "Lₐ ≈ Ld + 30\nLₐ ≈ Ld + 113" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Ld − 83\nLᵢ ≈ Ld − 113" },
+      { "text": "224" },
+      { "text": "0,377" }
+    ]
+  ],
+  "notes": [
+    "Datum length Ld = Pitch length Lw/Lp"
+  ]
+}

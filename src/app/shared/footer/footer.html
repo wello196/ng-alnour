@@ -1,0 +1,156 @@
+
+<footer class="bg-[var(--color-primary)] text-white">
+
+  <div class="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-12">
+
+    <!-- Main Footer -->
+    <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
+
+      <!-- Company Information -->
+      <div class="lg:col-span-4">
+        <a routerLink="/" class="inline-flex items-center gap-3">
+          <div class="flex h-11 w-11 items-center justify-center bg-white text-[var(--color-primary)]">
+            <span class="text-xl font-bold">N</span>
+          </div>
+
+          <div>
+            <span class="block text-xl font-bold tracking-wide">AL NOUR</span>
+            <span class="block text-[9px] font-semibold uppercase tracking-[0.2em] text-white/50">
+              Power Transmission
+            </span>
+          </div>
+        </a>
+
+        <p class="mt-6 max-w-sm text-sm leading-7 text-white/60">
+          Your trusted source for industrial power transmission products.
+          Supporting businesses across Egypt with over 20 years of experience.
+        </p>
+
+        <a
+          routerLink="/"
+          fragment="contact"
+          class="group mt-7 inline-flex items-center gap-3 text-sm font-semibold text-[var(--color-accent)] transition-colors hover:text-white"
+        >
+          Let's work together
+
+          <svg
+            class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7 17 17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="lg:col-span-2">
+        <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40">
+          Quick Links
+        </h3>
+
+        <ul class="space-y-4 text-sm text-white/70">
+          <li><a routerLink="/" fragment="home" class="footer-link">Home</a></li>
+          <li><a routerLink="/" fragment="about" class="footer-link">About Us</a></li>
+          <li><a routerLink="/" fragment="products" class="footer-link">Our Products</a></li>
+          <li><a routerLink="/" fragment="certificates" class="footer-link">Certificates</a></li>
+          <li><a routerLink="/" fragment="contact" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Products -->
+      <div class="lg:col-span-3">
+        <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40">
+          Our Products
+        </h3>
+
+        <ul class="space-y-4 text-sm text-white/70">
+          <li>
+            <a routerLink="/v-belts" class="footer-link">V-Belts</a>
+          </li>
+
+          <li>
+            <a routerLink="/timing-belts" class="footer-link">Timing Belts</a>
+          </li>
+
+          <li>
+            <a routerLink="/chains-sprockets" class="footer-link">
+              Chains & Sprockets
+            </a>
+          </li>
+
+          <li>
+            <a routerLink="/pulley" class="footer-link">Pulleys</a>
+          </li>
+
+          <li>
+            <a routerLink="/coupling" class="footer-link">
+              Couplings & Bushes
+            </a>
+          </li>
+
+          <li>
+            <span class="text-white/40 cursor-not-allowed">
+              Conveyor Belts
+              <span class="ml-1 text-[10px] uppercase tracking-wider">(Coming Soon)</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="lg:col-span-3">
+        <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40">
+          Get In Touch
+        </h3>
+
+        <p class="text-sm leading-7 text-white/70">
+          Have a question about our products or need assistance finding the right component?
+        </p>
+
+        <a
+          routerLink="/"
+          fragment="contact"
+          class="group mt-5 inline-flex items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[var(--color-accent)]"
+        >
+          Contact our team
+
+          <svg
+            class="h-4 w-4 text-[var(--color-accent)] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7 17 17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="mt-16 flex flex-col gap-4 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
+
+      <p class="text-xs text-white/40">
+        © {{currentYear}} Al Nour. All rights reserved.
+      </p>
+
+      <p class="text-xs uppercase tracking-[0.15em] text-white/40">
+        Powering Industry For Over 20 Years.
+      </p>
+
+    </div>
+
+  </div>
+</footer>

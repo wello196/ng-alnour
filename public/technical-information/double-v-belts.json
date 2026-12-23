@@ -1,0 +1,57 @@
+
+{
+  "title": "Strongbelt Double V-Belts to ISO 5289",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Dimension W × H ≈", "rowspan": 2 },
+      { "text": "Section base width bᵤ ≈", "rowspan": 2 },
+      { "text": "Nominal length", "rowspan": 2 },
+      { "text": "Belt length" },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Reference length relationship" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "AA/HAA", "class": "section" },
+      { "text": "13 × 10" },
+      { "text": "—" },
+      { "text": "Reference length", "rowspan": 4 },
+      { "text": "Reference length = middle length − 4" },
+      { "text": "Outside diameter dₐ", "rowspan": 4 },
+      { "text": "80" },
+      { "text": "0,150" }
+    ],
+    [
+      { "text": "BB/HBB", "class": "section" },
+      { "text": "17 × 13" },
+      { "text": "—" },
+      { "text": "Reference length = middle length − 8" },
+      { "text": "125" },
+      { "text": "0,250" }
+    ],
+    [
+      { "text": "CC/HCC", "class": "section" },
+      { "text": "22 × 17" },
+      { "text": "—" },
+      { "text": "Reference length = middle length + 3" },
+      { "text": "224" },
+      { "text": "0,440" }
+    ],
+    [
+      { "text": "DD/HDD", "class": "section" },
+      { "text": "32 × 25" },
+      { "text": "—" },
+      { "text": "Reference length = middle length" },
+      { "text": "355" },
+      { "text": "0,935" }
+    ]
+  ],
+  "notes": []
+}

@@ -1,0 +1,175 @@
+
+<header class="sticky top-0 z-50 w-full border-b border-white/20 bg-white/85 shadow-[0_4px_30px_rgba(20,43,69,0.08)] backdrop-blur-xl">
+
+  <!-- Glossy top highlight -->
+  <div class="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-[var(--color-primary)]/20 to-transparent"></div>
+
+  <nav class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-6 md:h-20 md:px-10">
+
+    <!-- Logo -->
+    <a href="#home" class="group flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center bg-[var(--color-primary)] text-white transition-colors group-hover:bg-[var(--color-accent)]">
+        <span class="text-lg font-bold">N</span>
+      </div>
+
+      <div>
+        <span class="block text-xl font-bold tracking-wide text-[var(--color-primary)] transition-colors group-hover:text-[var(--color-accent)]">
+          AL NOUR
+        </span>
+        <span class="block text-[9px] font-semibold uppercase tracking-[0.2em] text-[var(--color-muted)]">
+          Establishment
+        </span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden items-center gap-6 md:flex lg:gap-8">
+
+      <a href="#home" class="nav-link">HOME</a>
+
+      <a href="#about" class="nav-link">ABOUT US</a>
+
+      <a href="#products" class="nav-link">PRODUCTS</a>
+
+      <a href="#certificates" class="nav-link">CERTIFICATES</a>
+
+      <a
+  href="#contact"
+  class="group flex items-center gap-2 bg-[var(--color-accent)] px-5 py-3 text-xs font-semibold tracking-wide text-white transition-all duration-300 hover:bg-[var(--color-primary)]"
+>
+  CONTACT US
+
+  <svg
+    class="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M7 17 17 7" />
+    <path d="M7 7h10v10" />
+  </svg>
+</a>
+
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <button
+      type="button"
+      (click)="isOpen.set(!isOpen())"
+      aria-controls="mobile-menu"
+      aria-label="Toggle navigation menu"
+      class="relative z-[60] flex h-10 w-10 items-center justify-center border border-[var(--color-border)] text-[var(--color-primary)] transition-all duration-300 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] active:scale-95 md:hidden"
+    >
+
+      @if (isOpen()) {
+        <!-- Close Icon -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          class="pointer-events-none"
+        >
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      } @else {
+        <!-- Hamburger Icon -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          class="pointer-events-none"
+        >
+          <path d="M4 8h16M4 16h16"/>
+        </svg>
+      }
+
+    </button>
+
+  </nav>
+
+  <!-- Mobile Dropdown -->
+  <div
+    id="mobile-menu"
+    [class.opacity-100]="isOpen()"
+    [class.visible]="isOpen()"
+    [class.translate-y-0]="isOpen()"
+    [class.pointer-events-auto]="isOpen()"
+    [class.opacity-0]="!isOpen()"
+    [class.invisible]="!isOpen()"
+    [class.-translate-y-2]="!isOpen()"
+    [class.pointer-events-none]="!isOpen()"
+    class="absolute left-0 right-0 top-full border-b border-[var(--color-border)] bg-white/95 px-6 py-8 shadow-[0_30px_60px_rgba(20,43,69,0.15)] backdrop-blur-2xl transition-all duration-300 ease-out md:hidden"
+  >
+
+    <!-- Dropdown Highlight -->
+    <div class="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-[var(--color-accent)]/50 to-transparent"></div>
+
+    <div class="flex flex-col gap-6">
+
+      <a href="#home" (click)="isOpen.set(false)" class="mobile-nav-link">
+        <span>01 /</span>
+        HOME
+      </a>
+
+      <a href="#about" (click)="isOpen.set(false)" class="mobile-nav-link">
+        <span>02 /</span>
+        ABOUT US
+      </a>
+
+      <a href="#products" (click)="isOpen.set(false)" class="mobile-nav-link">
+        <span>03 /</span>
+        PRODUCTS
+      </a>
+
+      <a href="#certificates" (click)="isOpen.set(false)" class="mobile-nav-link">
+        <span>04 /</span>
+        CERTIFICATES
+      </a>
+
+      <div class="my-1 h-px bg-[var(--color-border)]"></div>
+
+      <a
+  href="#contact"
+  (click)="isOpen.set(false)"
+  class="group flex items-center justify-between bg-[var(--color-accent)] px-5 py-4 text-xs font-semibold tracking-widest text-white transition-all duration-300 hover:bg-[var(--color-primary)]"
+>
+  CONTACT US
+
+  <svg
+    class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M7 17 17 7" />
+    <path d="M7 7h10v10" />
+  </svg>
+</a>
+
+      <div class="flex items-center gap-2 pt-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-muted)]">
+        <span class="h-1.5 w-1.5 rounded-full bg-[var(--color-accent)]"></span>
+        Powering Industry For Over 20 Years
+      </div>
+
+    </div>
+  </div>
+
+</header>

@@ -1,0 +1,63 @@
+
+{
+  "title": "Strongbelt Wedge Belts to USA-Standard RMA/MPTA",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Dimension W × H ≈", "rowspan": 2 },
+      { "text": "Section base width Wᵤ ≈", "rowspan": 2 },
+      { "text": "Pitch width lᵈ", "rowspan": 2 },
+      { "text": "Nominal length", "rowspan": 2 },
+      { "text": "Belt lengths", "colspan": 3 },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Outside length Lₐ" },
+      { "text": "Datum length Ld" },
+      { "text": "Inside length Lᵢ" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "3V/9N", "class": "section" },
+      { "text": "9,0 × 8" },
+      { "text": "4,2" },
+      { "text": "—" },
+      { "text": "Outside length Lₐ", "rowspan": 3 },
+      { "text": "—" },
+      { "text": "Ld ≈ Lₐ − 4*" },
+      { "text": "Lᵢ ≈ Lₐ − 42" },
+      { "text": "Outside diameter dₐ", "rowspan": 3 },
+      { "text": "63" },
+      { "text": "0,074" }
+    ],
+    [
+      { "text": "5V/15J", "class": "section" },
+      { "text": "15,0 × 13" },
+      { "text": "7,3" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "Ld ≈ Lₐ − 11*" },
+      { "text": "Lᵢ ≈ Lₐ − 71" },
+      { "text": "140" },
+      { "text": "0,195" }
+    ],
+    [
+      { "text": "8V/25J", "class": "section" },
+      { "text": "25,0 × 23" },
+      { "text": "9,6" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Lₐ − 120" },
+      { "text": "335" },
+      { "text": "0,575" }
+    ]
+  ],
+  "notes": [
+    "* The value for the difference between Ld and Lₐ is necessary if it is required to substitute a belt section to BS 3790:1991 or DIN 7753 Part 1 for a belt section to RMA/MPTA."
+  ]
+}

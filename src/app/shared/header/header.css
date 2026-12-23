@@ -1,0 +1,52 @@
+
+/* Desktop Navigation */
+.nav-link {
+  position: relative;
+  color: var(--color-graphite);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: color 250ms ease;
+}
+
+.nav-link::after {
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-accent);
+  content: "";
+  transition: width 250ms ease;
+}
+
+.nav-link:hover {
+  color: var(--color-accent);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Mobile Dropdown Links */
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-graphite);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: color 200ms ease, transform 200ms ease;
+}
+
+.mobile-nav-link span {
+  color: var(--color-accent);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.mobile-nav-link:hover {
+  color: var(--color-accent);
+  transform: translateX(4px);
+}

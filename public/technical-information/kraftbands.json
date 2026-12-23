@@ -1,0 +1,62 @@
+
+{
+  "title": "Strongbelt Kraftbands",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Height h ≈", "rowspan": 2 },
+      { "text": "Section base width Wᵤ ≈", "rowspan": 2 },
+      { "text": "Belt length", "colspan": 3 },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight per rib (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Inside length Lᵢ" },
+      { "text": "Outside length Lₐ" },
+      { "text": "Datum length Ld" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "A", "class": "section" },
+      { "text": "9,9" },
+      { "text": "7,5" },
+      { "text": "Inside length Lᵢ", "rowspan": 4 },
+      { "text": "Lₐ ≈ Lᵢ + 36" },
+      { "text": "Ld ≈ Lᵢ + 30" },
+      { "text": "Outside diameter dₐ", "rowspan": 4 },
+      { "text": "80" },
+      { "text": "0,163" }
+    ],
+    [
+      { "text": "B", "class": "section" },
+      { "text": "13,0" },
+      { "text": "9,4" },
+      { "text": "Lₐ ≈ Lᵢ + 62" },
+      { "text": "Ld ≈ Lᵢ + 40" },
+      { "text": "125" },
+      { "text": "0,266" }
+    ],
+    [
+      { "text": "C", "class": "section" },
+      { "text": "16,2" },
+      { "text": "12,3" },
+      { "text": "Lₐ ≈ Lᵢ + 75" },
+      { "text": "Ld ≈ Lᵢ + 58" },
+      { "text": "200" },
+      { "text": "0,447" }
+    ],
+    [
+      { "text": "D", "class": "section" },
+      { "text": "22,4" },
+      { "text": "18,2" },
+      { "text": "Lₐ ≈ Lᵢ + 111" },
+      { "text": "Ld ≈ Lᵢ + 75" },
+      { "text": "355" },
+      { "text": "0,798" }
+    ]
+  ],
+  "notes": []
+}

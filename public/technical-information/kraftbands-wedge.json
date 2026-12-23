@@ -1,0 +1,69 @@
+
+{
+  "title": "Strongbelt Kraftbands with Wedge Belts",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Height h ≈", "rowspan": 2 },
+      { "text": "Section base width Wᵤ ≈", "rowspan": 2 },
+      { "text": "Belt length", "colspan": 4 },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight per rib (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Nominal length" },
+      { "text": "Outside length Lₐ" },
+      { "text": "Datum length Ld" },
+      { "text": "Inside length Lᵢ" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "SPZ", "class": "section" },
+      { "text": "10,5" },
+      { "text": "5,4" },
+      { "text": "Datum length Ld", "rowspan": 4 },
+      { "text": "Lₐ ≈ Ld + 13" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "Datum diameter dᵈ", "rowspan": 4 },
+      { "text": "80" },
+      { "text": "0,120" }
+    ],
+    [
+      { "text": "SPA", "class": "section" },
+      { "text": "12,5" },
+      { "text": "7,0" },
+      { "text": "Lₐ ≈ Ld + 18" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "112" },
+      { "text": "0,166" }
+    ],
+    [
+      { "text": "SPB", "class": "section" },
+      { "text": "15,6" },
+      { "text": "8,8" },
+      { "text": "Lₐ ≈ Ld + 22" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "160" },
+      { "text": "0,261" }
+    ],
+    [
+      { "text": "SPC", "class": "section" },
+      { "text": "22,6" },
+      { "text": "9,3" },
+      { "text": "Lₐ ≈ Ld + 24" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "250" },
+      { "text": "0,555" }
+    ]
+  ],
+  "notes": [
+    "Datum length Ld = Pitch length Lw/Lp"
+  ]
+}

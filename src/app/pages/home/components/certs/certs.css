@@ -1,0 +1,384 @@
+
+/* ========================================
+   Certificates Section
+======================================== */
+
+.certificates-section {
+  position: relative;
+}
+
+.certificates-container {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+}
+
+/* ========================================
+   Section Heading
+======================================== */
+
+.certificates-heading {
+  max-width: 650px;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--color-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.certificates-heading h2 {
+  margin: 0;
+  color: var(--color-white);
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.certificates-heading h2 span {
+  color: var(--color-accent);
+}
+
+.certificates-heading p {
+  max-width: 540px;
+  margin: 1rem auto 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ========================================
+   Slider Viewport
+======================================== */
+
+.certificates-slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Gradient edges */
+.certificates-slider::before,
+.certificates-slider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 5%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.certificates-slider::before {
+  left: 0;
+  background: linear-gradient(
+    to right,
+    var(--color-primary),
+    transparent
+  );
+}
+
+.certificates-slider::after {
+  right: 0;
+  background: linear-gradient(
+    to left,
+    var(--color-primary),
+    transparent
+  );
+}
+
+/* ========================================
+   Animated Track - Desktop & Tablet
+======================================== */
+
+.certificates-track {
+  display: flex;
+  width: max-content;
+  align-items: stretch;
+  gap: 0;
+
+  animation: certificates-scroll 28s linear infinite;
+  -webkit-animation: certificates-scroll 28s linear infinite;
+
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+/* Identical certificate groups */
+.certificates-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: stretch;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* ========================================
+   Certificate Cards
+======================================== */
+
+.certificate-card {
+  flex: 0 0 320px;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+
+  color: var(--color-white);
+  text-decoration: none;
+
+  transition:
+    transform 0.35s ease,
+    opacity 0.35s ease;
+}
+
+.certificate-image-wrap {
+  height: 220px;
+  padding: 1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--color-white);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  transition:
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.certificate-image-wrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+
+  transition: transform 0.5s ease;
+}
+
+/* ========================================
+   Infinite Scrolling Animation
+======================================== */
+
+@keyframes certificates-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@-webkit-keyframes certificates-scroll {
+  from {
+    -webkit-transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    -webkit-transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* ========================================
+   Desktop Interactions
+======================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .certificates-slider:hover .certificates-track {
+    animation-play-state: paused;
+    -webkit-animation-play-state: paused;
+  }
+
+  .certificate-card:hover {
+    transform: translateY(-7px);
+  }
+
+  .certificate-card:hover .certificate-image-wrap {
+    border-color: var(--color-accent);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+  }
+
+  .certificate-card:hover .certificate-image-wrap img {
+    transform: scale(1.045);
+  }
+}
+
+/* ========================================
+   Tablet Layout
+======================================== */
+
+@media (min-width: 601px) and (max-width: 768px) {
+
+  .certificates-group {
+    gap: 1rem;
+    padding-right: 1rem;
+  }
+
+  .certificate-card {
+    flex-basis: 260px;
+  }
+
+  .certificate-image-wrap {
+    height: 185px;
+  }
+}
+
+/* ========================================
+   Smartphone Layout - Static V Shape
+======================================== */
+
+@media (max-width: 600px) {
+
+  .certificates-container {
+    width: 100%;
+  }
+
+  .certificates-heading {
+    padding-inline: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  /* Disable ticker animation */
+  .certificates-slider {
+    overflow: visible;
+  }
+
+  .certificates-track {
+    display: block;
+    width: 100%;
+
+    animation: none !important;
+    -webkit-animation: none !important;
+
+    transform: none !important;
+    -webkit-transform: none !important;
+  }
+
+  /* Hide duplicated certificates */
+  .certificates-group[aria-hidden="true"] {
+    display: none;
+  }
+
+  /* V-shaped arrangement */
+  .certificates-group:first-child {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 0.85rem;
+    padding: 0 1.25rem;
+  }
+
+  .certificate-card {
+    width: 100%;
+    min-width: 0;
+    flex: none;
+    gap: 0.65rem;
+  }
+
+  /* Third certificate centered */
+  .certificate-card:nth-child(3) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(75%, 240px);
+  }
+
+  .certificate-image-wrap {
+    height: 145px;
+    padding: 0.65rem;
+  }
+
+  .certificate-card span {
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+  /* Remove ticker gradients */
+  .certificates-slider::before,
+  .certificates-slider::after {
+    display: none;
+  }
+
+  /* Touch feedback */
+  .certificate-card:active {
+    transform: scale(0.98);
+  }
+}
+
+/* ========================================
+   Scroll-Triggered Entrance Transitions
+   Requires is-visible classes from certs.ts
+======================================== */
+
+.certificates-heading,
+.certificates-group:first-child .certificate-card {
+  opacity: 0;
+  transform: translateY(28px);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Reveal heading */
+.certificates-heading.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reveal certificate cards */
+.certificates-group:first-child .certificate-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered appearance */
+.certificates-group:first-child .certificate-card:nth-child(1) {
+  transition-delay: 0.1s;
+}
+
+.certificates-group:first-child .certificate-card:nth-child(2) {
+  transition-delay: 0.25s;
+}
+
+.certificates-group:first-child .certificate-card:nth-child(3) {
+  transition-delay: 0.4s;
+}
+
+/* ========================================
+   Accessibility - Reduced Motion
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .certificates-track {
+    animation: none;
+    -webkit-animation: none;
+    transform: none;
+    -webkit-transform: none;
+  }
+
+  .certificates-heading,
+  .certificates-group:first-child .certificate-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .certificate-card,
+  .certificate-image-wrap,
+  .certificate-image-wrap img {
+    transition: none;
+  }
+}

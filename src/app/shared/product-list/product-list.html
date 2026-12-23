@@ -1,0 +1,12 @@
+<div class="products-grid">
+
+    @for(product of products();track product.id){
+      <app-product-card
+        [name]="product.name"
+        [image]="product.image"
+        [imageAlt]="product.imageAlt"
+        [description]="product.description"
+      ></app-product-card>
+    }
+
+</div>

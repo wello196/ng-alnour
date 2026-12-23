@@ -1,0 +1,35 @@
+<main class="category-page">
+
+  <!-- Page Header -->
+  <section class="category-header">
+    <div class="category-container">
+
+      <span class="category-eyebrow">
+        OUR PRODUCTS
+      </span>
+
+      <h1 class="category-title">
+        {{ title() }}
+      </h1>
+
+      <p class="category-description">
+        {{ description() }}
+      </p>
+
+      <div class="header-line"></div>
+
+    </div>
+  </section>
+
+  <!-- Products Grid -->
+  <section class="products-section">
+    <div class="category-container">
+
+     
+        <ng-content></ng-content>
+      
+
+    </div>
+  </section>
+
+</main>

@@ -1,0 +1,151 @@
+
+{
+  "title": "Strongbelt V-Belts to BS 3790 and DIN 2215 / ISO 4184",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Dimension W × H ≈", "rowspan": 2 },
+      { "text": "Section base width Wᵤ ≈", "rowspan": 2 },
+      { "text": "Pitch width lᵈ", "rowspan": 2 },
+      { "text": "Nominal length", "rowspan": 2 },
+      { "text": "Belt lengths", "colspan": 3 },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+       { "text": "Outside length Lₐ" },
+      { "text": "Datum length Ld" },
+      { "text": "Inside length Lᵢ" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "5", "class": "section" },
+      { "text": "5,0 × 3" },
+      { "text": "2,8" },
+      { "text": "4,2" },
+      { "text": "Datum length Ld", "rowspan": 11 },
+      { "text": "Lₐ ≈ Lᵢ + 19\nLₐ ≈ Lᵢ + 8" },
+      { "text": "Ld ≈ Lᵢ + 11\nLd ≈ Lₐ − 8" },
+      { "text": "—" },
+      { "text": "Datum diameter dᵈ", "rowspan": 11 },
+      { "text": "20" },
+      { "text": "0,018" }
+    ],
+    [
+      { "text": "Y/6", "class": "section" },
+      { "text": "6,0 × 4" },
+      { "text": "3,3" },
+      { "text": "5,3" },
+      { "text": "Lₐ ≈ Lᵢ + 25\nLₐ ≈ Lᵢ + 10" },
+      { "text": "Ld ≈ Lᵢ + 15\nLd ≈ Lₐ − 10" },
+      { "text": "—" },
+      { "text": "28" },
+      { "text": "0,026" }
+    ],
+    [
+      { "text": "8", "class": "section" },
+      { "text": "8,0 × 5" },
+      { "text": "4,5" },
+      { "text": "6,7" },
+      { "text": "Lₐ ≈ Lᵢ + 31\nLₐ ≈ Lᵢ + 12" },
+      { "text": "Ld ≈ Lᵢ + 19\nLd ≈ Lₐ − 12" },
+      { "text": "—" },
+      { "text": "40" },
+      { "text": "0,042" }
+    ],
+    [
+      { "text": "Z/10", "class": "section" },
+      { "text": "10,0 × 6" },
+      { "text": "5,9" },
+      { "text": "8,5" },
+      { "text": "Lₐ ≈ Lᵢ + 38\nLₐ ≈ Lᵢ + 16" },
+      { "text": "Ld ≈ Lᵢ + 22\nLd ≈ Lₐ − 16" },
+      { "text": "—" },
+      { "text": "50" },
+      { "text": "0,064" }
+    ],
+    [
+      { "text": "A/13", "class": "section" },
+      { "text": "13,0 × 8" },
+      { "text": "7,5" },
+      { "text": "11,0" },
+      { "text": "Lₐ ≈ Lᵢ + 50\nLₐ ≈ Lᵢ + 20" },
+      { "text": "Ld ≈ Lᵢ + 30\nLd ≈ Lₐ − 20" },
+      { "text": "—" },
+      { "text": "71" },
+      { "text": "0,109" }
+    ],
+    [
+      { "text": "B/17", "class": "section" },
+      { "text": "17,0 × 11" },
+      { "text": "9,4" },
+      { "text": "14,0" },
+      { "text": "Lₐ ≈ Lᵢ + 69\nLₐ ≈ Lᵢ + 29" },
+      { "text": "Ld ≈ Lᵢ + 40\nLd ≈ Lₐ − 29" },
+      { "text": "—" },
+      { "text": "112" },
+      { "text": "0,196" }
+    ],
+    [
+      { "text": "20", "class": "section" },
+      { "text": "20,0 × 12,5" },
+      { "text": "11,4" },
+      { "text": "17,0" },
+      { "text": "Lₐ ≈ Lᵢ + 79\nLₐ ≈ Lᵢ + 31" },
+      { "text": "Ld ≈ Lᵢ + 48\nLd ≈ Lₐ − 31" },
+      { "text": "—" },
+      { "text": "160" },
+      { "text": "0,266" }
+    ],
+    [
+      { "text": "C/22", "class": "section" },
+      { "text": "22,0 × 14" },
+      { "text": "12,3" },
+      { "text": "19,0" },
+      { "text": "Lₐ ≈ Lᵢ + 88\nLₐ ≈ Lᵢ + 30" },
+      { "text": "Ld ≈ Lᵢ + 58\nLd ≈ Lₐ − 30" },
+      { "text": "—" },
+      { "text": "180" },
+      { "text": "0,324" }
+    ],
+    [
+      { "text": "25", "class": "section" },
+      { "text": "25,0 × 16" },
+      { "text": "14,0" },
+      { "text": "21,0" },
+      { "text": "Lₐ ≈ Lᵢ + 100\nLₐ ≈ Lᵢ + 39" },
+      { "text": "Ld ≈ Lᵢ + 61\nLd ≈ Lₐ − 39" },
+      { "text": "—" },
+      { "text": "250" },
+      { "text": "0,420" }
+    ],
+    [
+      { "text": "D/32", "class": "section" },
+      { "text": "32,0 × 20" },
+      { "text": "18,2" },
+      { "text": "27,0" },
+      { "text": "Lₐ ≈ Lᵢ + 126\nLₐ ≈ Lᵢ + 51" },
+      { "text": "Ld ≈ Lᵢ + 75\nLd ≈ Lₐ − 51" },
+      { "text": "—" },
+      { "text": "355" },
+      { "text": "0,668" }
+    ],
+    [
+      { "text": "E/40", "class": "section" },
+      { "text": "40,0 × 25" },
+      { "text": "22,8" },
+      { "text": "32,0" },
+      { "text": "Lₐ ≈ Lᵢ + 157\nLₐ ≈ Lᵢ + 77" },
+      { "text": "Ld ≈ Lᵢ + 80\nLd ≈ Lₐ − 77" },
+      { "text": "—" },
+      { "text": "500" },
+      { "text": "0,958" }
+    ]
+  ],
+  "notes": [
+    "Datum length Ld = Pitch length Lw/Lp"
+  ]
+}

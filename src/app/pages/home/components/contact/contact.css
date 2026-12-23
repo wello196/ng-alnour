@@ -1,0 +1,80 @@
+
+/* Form Labels */
+.contact-label {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--color-graphite);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Form Inputs */
+.contact-input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--color-border);
+  background: white;
+  padding: 12px 14px;
+  color: var(--color-graphite);
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.contact-input::placeholder {
+  color: var(--color-steel);
+}
+
+.contact-input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgb(240 120 50 / 10%);
+}
+
+/* Contact Information Cards */
+.contact-info-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid var(--color-border);
+  background: white;
+  padding: 16px;
+  transition: border-color 200ms ease, transform 200ms ease;
+}
+
+.contact-info-card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Contact Icons */
+.contact-icon {
+  display: flex;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-background);
+  color: var(--color-accent);
+}
+
+.contact-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+/* Map */
+#contact iframe {
+  display: block;
+  width: 100%;
+  min-height: 320px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .contact-info-card,
+  .contact-input {
+    transition: none;
+  }
+}

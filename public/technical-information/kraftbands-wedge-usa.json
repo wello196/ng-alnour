@@ -1,0 +1,57 @@
+
+{
+  "title": "Strongbelt Kraftbands with Wedge Belts to ISO 5290 / USA-Standard RMA/MPTA",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Height h ≈", "rowspan": 2 },
+      { "text": "Section base width Wᵤ ≈", "rowspan": 2 },
+      { "text": "Belt length", "colspan": 4 },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight per rib (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Nominal length" },
+      { "text": "Outside length Lₐ" },
+      { "text": "Datum length Ld" },
+      { "text": "Inside length Lᵢ" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "3V/9J", "class": "section" },
+      { "text": "9,9" },
+      { "text": "4,2" },
+      { "text": "Outside length Lₐ", "rowspan": 3 },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Lₐ − 42" },
+      { "text": "Outside diameter dₐ", "rowspan": 3 },
+      { "text": "67" },
+      { "text": "0,122" }
+    ],
+    [
+      { "text": "5V/15J", "class": "section" },
+      { "text": "15,1" },
+      { "text": "7,3" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Lₐ − 71" },
+      { "text": "180" },
+      { "text": "0,252" }
+    ],
+    [
+      { "text": "8V/25J", "class": "section" },
+      { "text": "25,5" },
+      { "text": "9,6" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "Lᵢ ≈ Lₐ − 120" },
+      { "text": "315" },
+      { "text": "0,693" }
+    ]
+  ],
+  "notes": []
+}

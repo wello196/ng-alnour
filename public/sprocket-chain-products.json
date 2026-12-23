@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Roller Chains Premium",
+    "slug": "roller-chains-premium",
+    "image": "/images/chain-sprocket/premiumChains.jpg",
+    "imageAlt": "Premium industrial roller chains",
+    "description": "High-quality roller chains for demanding industrial drives."
+  },
+  {
+    "id": 2,
+    "name": "Roller Chains Standard",
+    "slug": "roller-chains-standard",
+    "image": "/images/chain-sprocket/standardChains.jpg",
+    "imageAlt": "Standard industrial roller chains",
+    "description": "Reliable roller chains for everyday power transmission."
+  },
+  {
+    "id": 3,
+    "name": "Sprockets Pre-drilled or Machined",
+    "slug": "sprockets-pre-drilled-machined",
+    "image": "/images/chain-sprocket/preDrilledSprockets.jpg",
+    "imageAlt": "Pre-drilled or machined industrial sprockets",
+    "description": "Steel sprockets supplied pre-drilled or machined to fit."
+  },
+  {
+    "id": 4,
+    "name": "Sprocket Discs Pre-drilled or Machined",
+    "slug": "sprocket-discs-pre-drilled-machined",
+    "image": "/images/chain-sprocket/preDrilledSprocketsDiscs.jpg",
+    "imageAlt": "Pre-drilled or machined industrial sprocket discs",
+    "description": "Sprocket discs prepared for customized machining and mounting."
+  },
+  {
+    "id": 5,
+    "name": "Sprockets for Taper Bushings",
+    "slug": "sprockets-for-taper-bushings",
+    "image": "/images/chain-sprocket/taperSprockets.jpg",
+    "imageAlt": "Industrial sprockets for taper bushings",
+    "description": "Sprockets designed for secure mounting with taper bushes."
+  }
+]

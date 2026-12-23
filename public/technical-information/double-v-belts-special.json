@@ -1,0 +1,41 @@
+
+{
+  "title": "Strongbelt Double V-Belts – Special Sections",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Dimension W × H ≈", "rowspan": 2 },
+      { "text": "Section base width bᵤ ≈", "rowspan": 2 },
+      { "text": "Nominal length", "rowspan": 2 },
+      { "text": "Belt length" },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Reference length relationship" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "22 × 22", "class": "section" },
+      { "text": "22 × 22" },
+      { "text": "—" },
+      { "text": "Reference length", "rowspan": 2 },
+      { "text": "Reference length = middle length" },
+      { "text": "Outside diameter dₐ", "rowspan": 2 },
+      { "text": "280" },
+      { "text": "0,511" }
+    ],
+    [
+      { "text": "25 × 22", "class": "section" },
+      { "text": "25 × 22" },
+      { "text": "—" },
+      { "text": "Reference length = middle length" },
+      { "text": "280" },
+      { "text": "0,625" }
+    ]
+  ],
+  "notes": []
+}

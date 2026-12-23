@@ -1,0 +1,238 @@
+
+:host {
+  display: block;
+}
+
+/* Timeline */
+.partners-timeline {
+  position: relative;
+}
+
+/* Central Vertical Line */
+/* Timeline Base Line */
+.partners-timeline::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: var(--color-border);
+  content: "";
+  transform: translateX(-50%);
+}
+
+/* Orange Scroll Progress */
+.partners-timeline-progress {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 0;
+  background: var(--color-accent);
+  transform: translateX(-50%);
+  transition: height 80ms linear;
+  pointer-events: none;
+}
+
+/* Partner Entries */
+.partner-entry {
+  min-height: 340px;
+}
+
+/* Timeline Marker */
+.partner-marker {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid white;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 1px var(--color-border);
+  transform: translate(-50%, -50%);
+}
+
+/* Text */
+.partner-copy {
+  grid-column: 1;
+  padding-right: 30px;
+}
+
+/* Image */
+.partner-visual {
+  grid-column: 3;
+  padding-left: 30px;
+}
+
+.partner-image-frame {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+}
+
+.partner-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms ease;
+}
+
+.partner-image-frame:hover img {
+  transform: scale(1.04);
+}
+
+/* Image Caption */
+.partner-image-caption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  background: rgb(20 43 69 / 88%);
+  padding: 13px 16px;
+  color: white;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+/* --------------------------------
+   SCROLL REVEAL ANIMATIONS
+-------------------------------- */
+
+
+/* --------------------------------
+   SCROLL REVEAL ANIMATIONS
+-------------------------------- */
+
+/* Initial hidden state */
+:host(.reveal-ready) .partner-reveal {
+  opacity: 0;
+  transition:
+    opacity 900ms ease,
+    transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+/* Text slides from the left */
+:host(.reveal-ready) .reveal-left {
+  transform: translate3d(-80px, 0, 0);
+}
+
+/* Images slide from the right */
+:host(.reveal-ready) .reveal-right {
+  transform: translate3d(80px, 0, 0);
+}
+
+/* Animated visible state */
+:host(.reveal-ready) .partner-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+
+/* --------------------------------
+   MOBILE RESPONSIVE DESIGN
+-------------------------------- */
+
+@media (max-width: 767px) {
+  .partners-timeline::before,
+  .partners-timeline-progress {
+    display: none;
+  }
+
+  /* One column instead of three */
+  .partner-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 24px;
+    min-height: auto;
+    padding: 36px 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .partner-entry:last-child {
+    border-bottom: none;
+  }
+
+  /* Company Information */
+  .partner-copy {
+    grid-column: 1 !important;
+    padding: 0;
+    text-align: left;
+  }
+
+  .partner-copy h3 {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  .partner-copy p {
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* Company Image */
+  .partner-visual {
+    grid-column: 1 !important;
+    width: 100%;
+    padding: 0;
+  }
+
+  .partner-image-frame {
+    width: 100%;
+    height: 220px;
+  }
+
+  .partner-image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Smaller caption */
+  .partner-image-caption {
+    padding: 12px;
+    font-size: 8px;
+  }
+
+  /* Hide desktop markers */
+  .partner-marker {
+    display: none;
+  }
+
+  /* Keep sliding animations on mobile */
+  :host(.reveal-ready) .reveal-left {
+    transform: translate3d(-30px, 0, 0);
+  }
+
+  :host(.reveal-ready) .reveal-right {
+    transform: translate3d(30px, 0, 0);
+  }
+
+  :host(.reveal-ready) .partner-reveal.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  :host(.reveal-ready) .partner-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

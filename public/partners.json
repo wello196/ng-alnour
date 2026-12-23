@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Tecnamic",
+    "category": "INDUSTRIAL PARTNER",
+    "description": "Providing reliable power transmission solutions and industrial components designed to support efficient and dependable operations.",
+    "image": "images/companies/tecnamic-img.jpg"
+  },
+  {
+    "id": 2,
+    "name": "SIT",
+    "category": "INDUSTRIAL PARTNER",
+    "description": "Specializing in mechanical power transmission components, delivering dependable solutions for a wide range of industrial applications.",
+    "image": "images/companies/sitCompany.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Meteor",
+    "category": "INDUSTRIAL PARTNER",
+    "description": "Supporting industrial performance with quality-engineered components and reliable solutions for power transmission systems.",
+    "image": "images/companies/MeteorCompany.jpg"
+  }
+]

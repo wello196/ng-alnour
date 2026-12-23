@@ -1,3 +1,46 @@
-/* You can add global styles to this file, and also import other style files */
 
-@import 'tailwindcss';
+@import "tailwindcss";
+@source "./app";
+
+:root {
+  /* Brand Colors */
+  /* #03485f */
+  --color-primary: #04455d;
+  --color-accent: #F07832;
+
+  /* Supporting Colors */
+  --color-steel: #8794A2;
+  --color-background: #F5F6F7;
+  --color-graphite:#142B45 ;
+
+  /* Additional UI Colors */
+  --color-white: #FFFFFF;
+  --color-border: #DCE1E6;
+  --color-muted: #66717D;
+}
+
+/* Global Defaults */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-graphite);
+  font-family: Arial, Helvetica, sans-serif;
+}
+input,
+select,
+textarea {
+  font-size: 16px;
+}
+
+
+/* Respect accessibility preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

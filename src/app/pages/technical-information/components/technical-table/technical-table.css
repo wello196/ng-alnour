@@ -1,0 +1,152 @@
+
+:host {
+  display: block;
+  width: 100%;
+}
+
+.technical-table-card {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+/* Watermark */
+.table-watermark {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+
+  width: max-content;
+  color: var(--color-primary);
+  opacity: 0.09;
+
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+
+  pointer-events: none;
+  user-select: none;
+  transform: translate(-50%, -50%) rotate(-25deg);
+}
+
+/* Table heading */
+.table-title {
+  position: relative;
+  z-index: 3;
+
+  margin: 0;
+  padding: 1.25rem 1.5rem;
+
+  color: var(--color-primary);
+  background: var(--color-white);
+
+  font-size: 1.125rem;
+  font-weight: 700;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Horizontal scrolling */
+.table-scroll-container {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  color: var(--color-graphite);
+}
+
+th,
+td {
+  position: relative;
+  z-index: 3;
+
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+
+  text-align: center;
+  vertical-align: middle;
+  white-space: pre-line;
+  line-height: 1.5;
+}
+
+th {
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-weight: 600;
+}
+
+td {
+  background: transparent;
+}
+
+/* Alternating rows */
+tbody tr:nth-child(even) td {
+  background: rgba(245, 246, 247, 0.65);
+}
+
+/* Special section cells */
+.section-cell {
+  background: rgba(232, 240, 242, 0.85) !important;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+/* Notes */
+.table-notes {
+  position: relative;
+  z-index: 3;
+
+  padding: 1rem 1.5rem;
+  background: var(--color-background);
+  border-top: 1px solid var(--color-border);
+}
+
+.table-notes p {
+  margin: 0.25rem 0;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .table-title {
+    padding: 1rem;
+    font-size: 1rem;
+  }
+
+  th,
+  td {
+    padding: 0.625rem 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .table-notes {
+    padding: 0.875rem 1rem;
+  }
+
+  .table-watermark {
+    font-size: 2rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+.technical-table-card {
+  -webkit-user-select: none;
+  user-select: none;
+}

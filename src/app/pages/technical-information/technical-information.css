@@ -1,0 +1,151 @@
+
+:host {
+  display: block;
+}
+
+.technical-information-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--color-background);
+}
+
+/* Page heading */
+.page-header {
+  position: relative;
+  padding: 4.5rem 1.5rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.page-header-content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 850px);
+  margin-inline: auto;
+}
+
+.page-eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--color-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.page-header p {
+  max-width: 650px;
+  margin: 1.25rem auto 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* Main content */
+.technical-content {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+  padding-block: 3.5rem 5rem;
+}
+
+.tables-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Loading */
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 300px;
+  color: var(--color-muted);
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Error */
+.error-state {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.error-state h2 {
+  margin: 0 0 0.75rem;
+  color: var(--color-primary);
+  font-size: 1.25rem;
+}
+
+.error-state p {
+  margin: 0 0 1.5rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.error-state button {
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: var(--color-accent);
+  color: var(--color-white);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.error-state button:hover {
+  background: #d96525;
+}
+
+.error-state button:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .page-header {
+    padding: 3.5rem 1rem;
+  }
+
+  .page-header p {
+    font-size: 0.9rem;
+  }
+
+  .technical-content {
+    width: min(100% - 1.25rem, 1200px);
+    padding-block: 2rem 3rem;
+  }
+
+  .tables-container {
+    gap: 1.5rem;
+  }
+}

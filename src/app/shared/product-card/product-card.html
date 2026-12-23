@@ -1,0 +1,15 @@
+<article class="product-card">
+  <div class="product-image-wrapper">
+    <img
+      class="product-image"
+      [src]="image()"
+      [alt]="imageAlt() || name()"
+      loading="lazy"
+    />
+  </div>
+
+  <div class="product-info">
+    <h2 class="product-name">{{ name() }}</h2>
+    <p class="product-description">{{ description() }}</p>
+  </div>
+</article>

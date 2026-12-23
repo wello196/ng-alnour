@@ -1,0 +1,52 @@
+
+{
+  "title": "Strongbelt Moulded Cogged, Raw Edge Wedge Belts – USA Standard RMA/MPTA",
+  "headerRows": [
+    [
+      { "text": "Section", "rowspan": 2 },
+      { "text": "Dimension W × H ≈", "rowspan": 2 },
+      { "text": "Section base width Wᵤ ≈", "rowspan": 2 },
+      { "text": "Pitch width lᵈ", "rowspan": 2 },
+      { "text": "Nominal length", "rowspan": 2 },
+      { "text": "Belt lengths", "colspan": 3 },
+      { "text": "Recommended minimum pulley diameter (mm)", "colspan": 2 },
+      { "text": "Belt weight (≈ kg/m)", "rowspan": 2 }
+    ],
+    [
+      { "text": "Outside length Lₐ" },
+      { "text": "Datum length Ld" },
+      { "text": "Inside length Lᵢ" },
+      { "text": "Diameter type" },
+      { "text": "Minimum diameter (mm)" }
+    ]
+  ],
+  "rows": [
+    [
+      { "text": "3VX/9NX", "class": "section" },
+      { "text": "9,0 × 8" },
+      { "text": "4,2" },
+      { "text": "—" },
+      { "text": "Outside length Lₐ", "rowspan": 2 },
+      { "text": "—" },
+      { "text": "Ld ≈ Lₐ − 4*" },
+      { "text": "Lᵢ ≈ Lₐ − 42" },
+      { "text": "Outside diameter dₐ", "rowspan": 2 },
+      { "text": "56" },
+      { "text": "0,065" }
+    ],
+    [
+      { "text": "5VX/15NX", "class": "section" },
+      { "text": "15,0 × 13" },
+      { "text": "7,3" },
+      { "text": "—" },
+      { "text": "—" },
+      { "text": "Ld ≈ Lₐ − 11*" },
+      { "text": "Lᵢ ≈ Lₐ − 71" },
+      { "text": "112" },
+      { "text": "0,183" }
+    ]
+  ],
+  "notes": [
+    "* The value for the difference between Ld and Lₐ is necessary if it is required to substitute a belt section to RMA/MPTA for a belt section to BS 3790:1991 or DIN 7753 Part 1."
+  ]
+}

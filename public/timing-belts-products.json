@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Strongbelt Impuls",
+    "slug": "strongbelt-impuls",
+    "image": "/images/timing-belts/strongbelt-impuls.jpg",
+    "imageAlt": "Strongbelt Impuls polyurethane timing belt",
+    "description": "Standard high-performance timing belts for metric (ISO 17396) and inch (ISO 5296) pulleys."
+  },
+  {
+    "id": 2,
+    "name": "Strongbelt Fortis",
+    "slug": "strongbelt-fortis",
+    "image": "/images/timing-belts/strongbelt-fortis.jpg",
+    "imageAlt": "Strongbelt Fortis reinforced heavy-duty timing belt",
+    "description": "Reinforced heavy-duty timing belts for metric toothed pulleys (ISO 17396)."
+  },
+  {
+    "id": 3,
+    "name": "Strongbelt Motus",
+    "slug": "strongbelt-motus",
+    "image": "/images/timing-belts/strongbelt-motus.jpg",
+    "imageAlt": "Strongbelt Motus rubber timing belt",
+    "description": "High-performance rubber timing belts compatible with HTD and RPP pulleys."
+  },
+  {
+    "id": 4,
+    "name": "Strongbelt Premium",
+    "slug": "strongbelt-premium",
+    "image": "/images/timing-belts/strongbelt-premium.jpg",
+    "imageAlt": "Strongbelt Premium reinforced rubber timing belt",
+    "description": "Reinforced heavy-duty rubber timing belts compatible with HTD and RPP pulleys."
+  },
+  {
+    "id": 5,
+    "name": "Strongbelt STD",
+    "slug": "strongbelt-std",
+    "image": "/images/timing-belts/strongbelt-std.jpg",
+    "imageAlt": "Strongbelt STD toothed timing belt",
+    "description": "Powerful toothed timing belts designed for STD pulleys."
+  },
+  {
+    "id": 6,
+    "name": "Strongbelt Inch",
+    "slug": "strongbelt-inch",
+    "image": "/images/timing-belts/strongbelt-inch.jpg",
+    "imageAlt": "Strongbelt Inch timing belt",
+    "description": "Efficient inch-pitch timing belts compliant with ISO 5296."
+  },
+  {
+    "id": 7,
+    "name": "Open-ended Timing Belt",
+    "slug": "open-ended-timing-belt",
+    "image": "/images/timing-belts/open-ended-timing-belt.jpg",
+    "imageAlt": "Open-ended linear timing belt",
+    "description": "Linear toothed timing belts supplied by the metre, compatible with HTD and RPP pulleys."
+  }
+]

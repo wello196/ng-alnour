@@ -1,0 +1,56 @@
+
+
+<main class="technical-information-page">
+  <app-header></app-header>
+
+  <section class="page-header">
+    <div class="page-header-content">
+      <span class="page-eyebrow">AL NOUR ESTABLISHMENT</span>
+
+      <h1>V-Belts Technical Information</h1>
+
+      <p>
+        Explore technical specifications, dimensions, and standards
+        for our range of V-Belts and related products.
+      </p>
+    </div>
+  </section>
+
+  <section class="technical-content">
+
+    @if (isLoading()) {
+      <div class="loading-state" role="status">
+        <span class="loading-spinner"></span>
+        <p>Loading technical specifications...</p>
+      </div>
+    }
+
+    @else if (error()) {
+      <div class="error-state" role="alert">
+        <h2>Unable to load technical information</h2>
+
+        <p>
+          Something went wrong while loading the specifications.
+          Please try again.
+        </p>
+
+        <button type="button" (click)="loadTables()">
+          Try Again
+        </button>
+      </div>
+    }
+
+    @else {
+      <div class="tables-container">
+
+        @for (table of tables(); track table.title) {
+          <app-technical-table [data]="table" />
+        }
+
+      </div>
+    }
+
+  </section>
+
+</main>
+<app-footer></app-footer>
