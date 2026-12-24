@@ -3,7 +3,7 @@
 .nav-link {
   position: relative;
   color: var(--color-graphite);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 600;
   letter-spacing: 0.04em;
   transition: color 250ms ease;
