@@ -41,7 +41,7 @@
 
 .product-card:hover {
   transform: translateY(-8px);
-  border-color: rgba(240, 120, 50, 0.7);
+  border-color: var(--color-accent);
   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.22);
 }
 
