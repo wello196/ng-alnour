@@ -142,6 +142,15 @@
               <path d="M7 7h10v10" />
             </svg>
           </button>
+          @if(isLoading()){
+            <app-loading-spinner></app-loading-spinner>
+          }
+          @else {
+            <p class="text-center font-mono text-[10px] tracking-wide text-olive-600">
+            {{globalMessage()}}
+          </p>
+          }
+          
 
         </form>
       </div>

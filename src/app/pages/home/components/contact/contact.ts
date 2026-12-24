@@ -1,13 +1,17 @@
-import { Component, inject } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+import { delay } from 'rxjs';
+import { LoadingSpinner } from '../../../../shared/loading-spinner/loading-spinner';
 
 @Component({
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule, LoadingSpinner],
   selector: 'app-contact',
   styleUrl: './contact.css',
   templateUrl: './contact.html',
 })
 export class Contact {
+  private http=inject(HttpClient)
   private formBuilder=inject(FormBuilder).nonNullable;
   form=this.formBuilder.group({
     fullName:['',Validators.required],
@@ -30,11 +34,27 @@ export class Contact {
     return this.form.get("message")
   }
 
+
+  globalMessage = signal('');
+  isLoading = signal(false);
+
   onSubmit(){
     if(this.form.invalid){
       this.form.markAllAsTouched();
       return;
     }
-    console.log(this.form.value)
+    this.isLoading.set(true)
+    return this.http.post("https://formbold.com/s/3GEOP",this.form.value).pipe(delay(100)).subscribe({
+      next:()=>{
+        this.isLoading.set(false);
+        this.globalMessage.set('Message sent successfully');
+        this.form.reset();
+
+      },
+      error:(error)=>{
+        this.isLoading.set(false);
+        this.globalMessage.set(error.message);
+      }
+    })
   }
 }
