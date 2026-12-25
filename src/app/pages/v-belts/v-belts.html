@@ -2,46 +2,47 @@
 <app-header></app-header>
 
 <app-product-category-layout
-
   title="V-Belts"
+  i18n-title
   description="Explore our range of high-quality industrial V-belts, including wrapped, raw-edge, power, and ribbed belts, engineered for reliable power transmission and efficient drive performance."
+  i18n-description
 >
-<section class="bg-[var(--color-background)]  py-12 sm:px-6 lg:py-16">
-  <div
-    class="mx-auto flex w-full max-w-[1200px] flex-col items-start justify-between gap-6 rounded-xl border border-[var(--color-border)] border-l-4 border-l-[var(--color-accent)] bg-white p-6 shadow-sm sm:p-8 lg:flex-row lg:items-center"
-  >
-    <div>
-      <span
-        class="text-xs font-bold tracking-[0.12em] text-[var(--color-accent)]"
-      >
-        TECHNICAL RESOURCES
-      </span>
-
-      <h2
-        class="mt-2 text-xl font-bold text-[var(--color-primary)] sm:text-2xl"
-      >
-        Need Technical Specifications?
-      </h2>
-
-      <p class="mt-2 max-w-2xl leading-relaxed text-[var(--color-muted)]">
-        Explore detailed dimensions, standards, and technical data
-        for our V-Belts range.
-      </p>
-    </div>
-
-    <a
-      routerLink="./technical-information"
-      class="inline-flex w-full shrink-0 items-center justify-center gap-3 rounded-lg bg-[var(--color-primary)] px-6 py-3 font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[var(--color-accent)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-accent)] sm:w-auto"
+  <section class="bg-[var(--color-background)]  py-12 sm:px-6 lg:py-16">
+    <div
+      class="mx-auto flex w-full max-w-[1200px] flex-col items-start justify-between gap-6 rounded-xl border border-[var(--color-border)] border-l-4 border-l-[var(--color-accent)] bg-white p-6 shadow-sm sm:p-8 lg:flex-row lg:items-center"
     >
-      View Technical Information
+      <div>
+        <span
+          class="text-xs font-bold tracking-[0.12em] text-[var(--color-accent)]"
+          i18n
+        >
+          TECHNICAL RESOURCES
+        </span>
 
-      <span aria-hidden="true">→</span>
-    </a>
-  </div>
-</section>
-  <app-product-list jsonUrl="/v-belts-products.json"></app-product-list>
+        <h2
+          class="mt-2 text-xl font-bold text-[var(--color-primary)] sm:text-2xl"
+          i18n
+        >
+          Need Technical Specifications?
+        </h2>
+
+        <p class="mt-2 max-w-2xl leading-relaxed text-[var(--color-muted)]" i18n>
+          Explore detailed dimensions, standards, and technical data
+          for our V-Belts range.
+        </p>
+      </div>
+
+      <a
+        routerLink="./technical-information"
+        class="inline-flex w-full shrink-0 items-center justify-center gap-3 rounded-lg bg-[var(--color-primary)] px-6 py-3 font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[var(--color-accent)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-accent)] sm:w-auto"
+      >
+        <span i18n>View Technical Information</span>
+
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <app-product-list jsonUrl="v-belts-products.json"></app-product-list>
 </app-product-category-layout>
-
-
-
 <app-footer></app-footer>

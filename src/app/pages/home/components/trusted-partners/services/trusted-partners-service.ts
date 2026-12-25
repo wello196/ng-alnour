@@ -1,13 +1,19 @@
 import { HttpClient } from '@angular/common/http';
-import { inject, Service } from '@angular/core';
+import { inject, Injectable, LOCALE_ID } from '@angular/core';
 import { Partner } from '../models/partners';
 
-@Service()
+@Injectable({
+  providedIn: 'root',
+})
 export class TrustedPartnersService {
-    partners='partners.json';
-    private httpClient = inject(HttpClient);
+  private readonly httpClient = inject(HttpClient);
+  private readonly locale = inject(LOCALE_ID);
 
-    getPartners(){
-        return this.httpClient.get<Partner[]>(this.partners);
-    }
+  private readonly partners =
+    this.locale === 'de' ? 'partners.de.json' : 'partners.json';
+
+  getPartners() {
+    return this.httpClient.get<Partner[]>(this.partners);
+  }
 }
+

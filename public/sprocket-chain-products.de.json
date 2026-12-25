@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Premium-Rollenketten",
+    "slug": "roller-chains-premium",
+    "image": "images/chain-sprocket/premiumChains.jpg",
+    "imageAlt": "Hochwertige industrielle Rollenketten",
+    "description": "Hochwertige Rollenketten für anspruchsvolle industrielle Antriebe."
+  },
+  {
+    "id": 2,
+    "name": "Standard-Rollenketten",
+    "slug": "roller-chains-standard",
+    "image": "images/chain-sprocket/standardChains.jpg",
+    "imageAlt": "Industrielle Standard-Rollenketten",
+    "description": "Zuverlässige Rollenketten für die tägliche Kraftübertragung."
+  },
+  {
+    "id": 3,
+    "name": "Kettenräder, vorgebohrt oder bearbeitet",
+    "slug": "sprockets-pre-drilled-machined",
+    "image": "images/chain-sprocket/preDrilledSprockets.jpg",
+    "imageAlt": "Vorgebohrte oder bearbeitete industrielle Kettenräder",
+    "description": "Kettenräder aus Stahl, vorgebohrt oder passend bearbeitet."
+  },
+  {
+    "id": 4,
+    "name": "Kettenradscheiben, vorgebohrt oder bearbeitet",
+    "slug": "sprocket-discs-pre-drilled-machined",
+    "image": "images/chain-sprocket/preDrilledSprocketsDiscs.jpg",
+    "imageAlt": "Vorgebohrte oder bearbeitete industrielle Kettenradscheiben",
+    "description": "Kettenradscheiben, vorbereitet für kundenspezifische Bearbeitung und Montage."
+  },
+  {
+    "id": 5,
+    "name": "Kettenräder für Taper-Spannbuchsen",
+    "slug": "sprockets-for-taper-bushings",
+    "image": "images/chain-sprocket/taperSprockets.jpg",
+    "imageAlt": "Industrielle Kettenräder für Taper-Spannbuchsen",
+    "description": "Kettenräder für eine sichere Montage mit Taper-Spannbuchsen."
+  }
+]

@@ -16,7 +16,7 @@
         <span class="block text-2xl font-bold tracking-wide text-[var(--color-primary)] transition-colors group-hover:text-[var(--color-accent)]">
           AL NOUR
         </span>
-        <span class="block text-[9px] font-semibold uppercase tracking-[0.2em] text-[var(--color-muted)]">
+        <span i18n class="block text-[9px] font-semibold uppercase tracking-[0.2em] text-[var(--color-muted)]">
           Establishment For Trading & Engineering
         </span>
       </div>
@@ -25,34 +25,52 @@
     <!-- Desktop Navigation -->
     <div class="hidden items-center gap-6 md:flex lg:gap-8">
 
-      <a href="#home" class="nav-link">HOME</a>
+      <a href="#home" class="nav-link">
+        <span i18n>HOME</span>
+      </a>
 
-      <a href="#about" class="nav-link">ABOUT US</a>
+      <a href="#about" class="nav-link">
+        <span i18n>ABOUT US</span>
+      </a>
 
-      <a href="#products" class="nav-link">PRODUCTS</a>
+      <a href="#products" class="nav-link">
+        <span i18n>PRODUCTS</span>
+      </a>
 
-      <a href="#certificates" class="nav-link">CERTIFICATES</a>
+      <a href="#certificates" class="nav-link">
+        <span i18n>CERTIFICATES</span>
+      </a>
 
       <a
-  href="#contact"
-  class="group flex items-center gap-2 bg-[var(--color-accent)] px-5 py-3 text-xs font-semibold tracking-wide text-white transition-all duration-300 hover:bg-[var(--color-primary)]"
->
-  CONTACT US
+        href="#contact"
+        class="group flex items-center gap-2 bg-[var(--color-accent)] px-5 py-3 text-xs font-semibold tracking-wide text-white transition-all duration-300 hover:bg-[var(--color-primary)]"
+      >
+        <span i18n>CONTACT US</span>
 
-  <svg
-    class="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    stroke-width="1.8"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M7 17 17 7" />
-    <path d="M7 7h10v10" />
-  </svg>
-</a>
+        <svg
+          class="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M7 17 17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      </a>
+
+      <!-- Language Switch -->
+      <a
+        [href]="languageSwitchUrl"
+        class="border border-[var(--color-border)] px-3 py-2 text-xs font-bold tracking-wider text-[var(--color-primary)] transition-all duration-300 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
+        [attr.aria-label]="currentLanguage === 'EN' ? 'Switch to German' : 'Switch to English'"
+      >
+         <span>{{ currentLanguage === 'EN' ? '🇩🇪' : '🇬🇧' }}</span>
+  <span>{{ currentLanguage === 'EN' ? 'DE' : 'EN' }}</span>
+      </a>
 
     </div>
 
@@ -62,6 +80,7 @@
       (click)="isOpen.set(!isOpen())"
       aria-controls="mobile-menu"
       aria-label="Toggle navigation menu"
+      i18n-aria-label
       class="relative z-[60] flex h-10 w-10 items-center justify-center border border-[var(--color-border)] text-[var(--color-primary)] transition-all duration-300 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] active:scale-95 md:hidden"
     >
 
@@ -122,51 +141,65 @@
 
       <a href="#home" (click)="isOpen.set(false)" class="mobile-nav-link">
         <span>01 /</span>
-        HOME
+        <span i18n>HOME</span>
       </a>
 
       <a href="#about" (click)="isOpen.set(false)" class="mobile-nav-link">
         <span>02 /</span>
-        ABOUT US
+        <span i18n>ABOUT US</span>
       </a>
 
       <a href="#products" (click)="isOpen.set(false)" class="mobile-nav-link">
         <span>03 /</span>
-        PRODUCTS
+        <span i18n>PRODUCTS</span>
       </a>
 
       <a href="#certificates" (click)="isOpen.set(false)" class="mobile-nav-link">
         <span>04 /</span>
-        CERTIFICATES
+        <span i18n>CERTIFICATES</span>
       </a>
 
       <div class="my-1 h-px bg-[var(--color-border)]"></div>
 
       <a
-  href="#contact"
-  (click)="isOpen.set(false)"
-  class="group flex items-center justify-between bg-[var(--color-accent)] px-5 py-4 text-xs font-semibold tracking-widest text-white transition-all duration-300 hover:bg-[var(--color-primary)]"
->
-  CONTACT US
+        href="#contact"
+        (click)="isOpen.set(false)"
+        class="group flex items-center justify-between bg-[var(--color-accent)] px-5 py-4 text-xs font-semibold tracking-widest text-white transition-all duration-300 hover:bg-[var(--color-primary)]"
+      >
+        <span i18n>CONTACT US</span>
 
-  <svg
-    class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    stroke-width="1.8"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M7 17 17 7" />
-    <path d="M7 7h10v10" />
-  </svg>
-</a>
+        <svg
+          class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M7 17 17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      </a>
+
+      <!-- Mobile Language Switch -->
+      <a
+        [href]="languageSwitchUrl"
+        (click)="isOpen.set(false)"
+        class="flex items-center justify-between border border-[var(--color-border)] px-5 py-4 text-xs font-bold tracking-widest text-[var(--color-primary)] transition-all duration-300 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
+        [attr.aria-label]="currentLanguage === 'EN' ? 'Switch to German' : 'Switch to English'"
+      >
+        <span class="flex items-center gap-3">
+        <span>{{ currentLanguage === 'EN' ? '🇩🇪' : '🇬🇧' }}</span>
+        <span>{{ currentLanguage === 'EN' ? 'Deutsch' : 'English' }}</span>
+        </span>
+        <span>{{ currentLanguage === 'EN' ? 'DE' : 'EN' }}</span>
+      </a>
 
       <div class="flex items-center gap-2 pt-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-muted)]">
         <span class="h-1.5 w-1.5 rounded-full bg-[var(--color-accent)]"></span>
-        Powering Industry For Over 20 Years
+        <span i18n>Powering Industry For Over 40 Years</span>
       </div>
 
     </div>

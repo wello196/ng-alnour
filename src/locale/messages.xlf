@@ -1,0 +1,1070 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="9209029737201003447" datatype="html">
+        <source>Couplings &amp; Bushes</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/coupling/coupling.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5112453041764766264" datatype="html">
+        <source>Explore our range of reliable industrial couplings and bushes, designed to support efficient mechanical power transmission.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/coupling/coupling.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1220927178935299849" datatype="html">
+        <source> About Al Nour </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">14,15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2102536657035958380" datatype="html">
+        <source> Moving Industry <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-[var(--color-accent)]&quot;&gt;"/>Forward.<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> For Over 40 Years. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">18,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2856132152436983997" datatype="html">
+        <source> Al Nour is a specialized agent and distributor of industrial power transmission products in Egypt, backed by over four decades of industry experience. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8855695802571892522" datatype="html">
+        <source> From belts and chains to couplings, sprockets, and wheels, we provide essential components to support industrial operations across Egypt. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">28,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8503553664649733424" datatype="html">
+        <source>Explore Our Products</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">37,39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3432641885840048756" datatype="html">
+        <source>Industrial power transmission components</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">61,62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1783298334049903907" datatype="html">
+        <source> Years of experience </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="241692111501307985" datatype="html">
+        <source> Our Presence </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7803169435405759907" datatype="html">
+        <source> Close to the Industries We Serve. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8168097217966290927" datatype="html">
+        <source> Our offices, warehouses, and sales locations allow us to maintain close communication and provide dependable service to our customers. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">101,103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1075820269645746483" datatype="html">
+        <source> Location 01 </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4523723513810719977" datatype="html">
+        <source> Downtown Cairo </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">355</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5800650146432146339" datatype="html">
+        <source> Offices, warehouses, and sales locations. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3224231869223691316" datatype="html">
+        <source> Location 02 </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7567307260682033816" datatype="html">
+        <source> 10th of Ramadan City </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">370</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6997779658750500852" datatype="html">
+        <source> Located in one of Egypt&apos;s major industrial hubs. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4851643906190664170" datatype="html">
+        <source> Looking ahead: </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2358691470433059252" datatype="html">
+        <source>Expanding into Alexandria and 6th of October City.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">149,150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6576915482637016005" datatype="html">
+        <source> Growing Across Egypt <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg
+            class=&quot;h-4 w-4&quot;
+            viewBox=&quot;0 0 24 24&quot;
+            fill=&quot;none&quot;
+            stroke=&quot;currentColor&quot;
+            stroke-width=&quot;1.8&quot;
+            stroke-linecap=&quot;round&quot;
+            stroke-linejoin=&quot;round&quot;
+            aria-hidden=&quot;true&quot;
+          &gt;"/><x id="START_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;path d=&quot;M7 17 17 7&quot; /&gt;"/><x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;path d=&quot;M7 7h10v10&quot; /&gt;"/><x id="START_TAG__SVG_PATH_1" ctype="x-_svg_path_1" equiv-text="&lt;path d=&quot;M7 7h10v10&quot; /&gt;"/><x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;path d=&quot;M7 7h10v10&quot; /&gt;"/><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">153,170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6200604744369758622" datatype="html">
+        <source> Industries We Serve </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7946859361161655092" datatype="html">
+        <source> Supporting Different Industries Through Reliable Components. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6773813059633461681" datatype="html">
+        <source> Our products serve a variety of industrial applications across different business sectors. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">191,192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7057660338440049517" datatype="html">
+        <source> Detergent Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2664643986490655902" datatype="html">
+        <source> Food Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7520282936498697758" datatype="html">
+        <source> Wire &amp; Cable Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3098909739881576880" datatype="html">
+        <source> Spinning &amp; Weaving Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="353165448180997401" datatype="html">
+        <source> Ceramic Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3128562763400617334" datatype="html">
+        <source> Electronics Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="323322114468016926" datatype="html">
+        <source> Packaging &amp; Paper Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2511979673836096840" datatype="html">
+        <source> Steel Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6657943575348257892" datatype="html">
+        <source> Cement Industry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/about/about.html</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2649078993054201261" datatype="html">
+        <source>Quality &amp; Trust</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">9,11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8515859668182658335" datatype="html">
+        <source>Standards That Speak</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4547391526212357680" datatype="html">
+        <source>For Themselves.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6599817346862459151" datatype="html">
+        <source> Our commitment to quality is backed by recognized certifications and trusted industry standards. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">17,18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8217982161722410500" datatype="html">
+        <source>View Tecnamic certificate</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">35,36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5905892605388172052" datatype="html">
+        <source>Tecnamic certificate</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">41,42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1771266842107019621" datatype="html">
+        <source>View SIT certificate</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">54,55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4183904825987428103" datatype="html">
+        <source>SIT certificate</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">60,61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7820421948209728381" datatype="html">
+        <source>View Meteor certificate</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">73,74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5068363934763084095" datatype="html">
+        <source>Meteor certificate</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/certs/certs.html</context>
+          <context context-type="linenumber">79,80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9169844953930358664" datatype="html">
+        <source> Get In Touch </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">124,125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7603881436055644404" datatype="html">
+        <source>Let&apos;s Keep Your Business</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6746413815069155716" datatype="html">
+        <source>Moving.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5215225166552590001" datatype="html">
+        <source> Looking for reliable power transmission products? Get in touch with our team and we&apos;ll help you find the right solution. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">17,18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2242178587626412809" datatype="html">
+        <source> Send an Inquiry </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3295561529287430913" datatype="html">
+        <source> We&apos;d Love to Hear From You </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4718652336732698639" datatype="html">
+        <source> Your Name / Company </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5268165571303113726" datatype="html">
+        <source>Enter your full name</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">50,51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3833692663709091545" datatype="html">
+        <source>Name is required</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">56,57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8034987375186832837" datatype="html">
+        <source> Email Address </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8027348393520865482" datatype="html">
+        <source>Enter your email address</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">72,73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8552587679160911578" datatype="html">
+        <source>Email is required</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">78,79</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">81,82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7780176738360504229" datatype="html">
+        <source> Phone Number </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2745057689207750870" datatype="html">
+        <source>+20 XXX XXX XXX</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">97,98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1253754921981276433" datatype="html">
+        <source>Phone is required</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">103,104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3181866262913879267" datatype="html">
+        <source> Message </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1252279040816784141" datatype="html">
+        <source>Tell us what you&apos;re looking for...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">119,120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8730666920545442370" datatype="html">
+        <source>Send Message</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">130,132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8255160132226754243" datatype="html">
+        <source> Contact Information </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7451178421703228131" datatype="html">
+        <source> Get in Touch With Our Team </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="920613126935315833" datatype="html">
+        <source> Have questions about our products or need help finding the right component? Our team is ready to assist you. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">174,175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7278673836067495081" datatype="html">
+        <source> Mobile </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7166092748019499708" datatype="html">
+        <source> Landline </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">296</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7482223034901627970" datatype="html">
+        <source> Email Us </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">325</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7739841794466191539" datatype="html">
+        <source> Find Us </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">339</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3729897271370130862" datatype="html">
+        <source> Our Locations </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">343</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7893063866734280342" datatype="html">
+        <source> Our Downtown Cairo location. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">359</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6857362185213495771" datatype="html">
+        <source> Our 10th of Ramadan City location. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">374</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7937490663017407477" datatype="html">
+        <source> Find Our Offices </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">391</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5223234973384080725" datatype="html">
+        <source> Visit Al Nour </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">395</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3885458950724438646" datatype="html">
+        <source> Find our offices and warehouses in Downtown Cairo and 10th of Ramadan City. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">400,401</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8500776581975806454" datatype="html">
+        <source>Al Nour office locations in Downtown Cairo and 10th of Ramadan City</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/contact/contact.html</context>
+          <context context-type="linenumber">412,413</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7318117268713447117" datatype="html">
+        <source>Al Nour · Power Transmission Specialists</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8016805667880006735" datatype="html">
+        <source>Powering Industry</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">17,18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7332646486310612222" datatype="html">
+        <source> For Over 40 Years. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3577870359965489033" datatype="html">
+        <source> Your trusted source for industrial power transmission products. We supply belts, chains, couplings, sprockets, wheels, and more to keep businesses moving. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">25,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="673463815464545437" datatype="html">
+        <source>Explore Products</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">38,40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="759687838251957893" datatype="html">
+        <source>Contact Us</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">60,62</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">76,77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="792697888817812145" datatype="html">
+        <source>Belts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">82,83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5669703441831212586" datatype="html">
+        <source>Chains</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">85,86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2074145704270793" datatype="html">
+        <source>Couplings</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">88,90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3364291612824564610" datatype="html">
+        <source>Industrial belts, chains, sprockets and couplings</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">99,100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8453958938955583560" datatype="html">
+        <source> Industrial Components </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">112,113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7032772647197558443" datatype="html">
+        <source> EST. 40+ YEARS </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">116,117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6296257193601103722" datatype="html">
+        <source> Quality Components. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">131,132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6768055672772584367" datatype="html">
+        <source> Reliable Supply. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">135,136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6324972900805724670" datatype="html">
+        <source> Industrial Expertise. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/hero/hero.html</context>
+          <context context-type="linenumber">139,140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8224707645711197096" datatype="html">
+        <source> Our Product Range </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/products/products.html</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7612055566307678321" datatype="html">
+        <source> The Components <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-[var(--color-accent)]&quot;&gt;"/>Behind<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> Every Operation. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/products/products.html</context>
+          <context context-type="linenumber">22,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6150973694399955700" datatype="html">
+        <source> Explore our range of industrial power transmission products, carefully selected to support different applications and industries. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/products/products.html</context>
+          <context context-type="linenumber">30,31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1635153991703596760" datatype="html">
+        <source> Power Transmission </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/products/products.html</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7709155769428048583" datatype="html">
+        <source>Explore Category</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/products/products.html</context>
+          <context context-type="linenumber">86,88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="554555989301143058" datatype="html">
+        <source> AL NOUR · POWER TRANSMISSION SPECIALISTS </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/products/products.html</context>
+          <context context-type="linenumber">115,116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4012777427087771924" datatype="html">
+        <source><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;font-semibold text-[var(--color-accent)]&quot;&gt;"/>0<x id="INTERPOLATION" equiv-text="{{categories().length}}"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> Product categories to explore </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/products/products.html</context>
+          <context context-type="linenumber">119,121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8965241487480921065" datatype="html">
+        <source> Our Network </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/trusted-partners/trusted-partners.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4640652761533857436" datatype="html">
+        <source> Strong Relationships. <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-[var(--color-accent)]&quot;&gt;"/> Reliable Partnerships. <x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/trusted-partners/trusted-partners.html</context>
+          <context context-type="linenumber">14,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4658763483933468353" datatype="html">
+        <source> We work alongside businesses across different industries, providing dependable power transmission products and building long-term professional relationships. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/trusted-partners/trusted-partners.html</context>
+          <context context-type="linenumber">21,23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5796457673156706521" datatype="html">
+        <source> Our Partner </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/trusted-partners/trusted-partners.html</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4296901800079212912" datatype="html">
+        <source>INDUSTRIAL NETWORK</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/components/trusted-partners/trusted-partners.html</context>
+          <context context-type="linenumber">92,93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6500601267594874985" datatype="html">
+        <source>Pulleys</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/pulleys/pulleys.html</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">103,104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6069206086770322666" datatype="html">
+        <source>Explore our range of high-quality industrial pulleys and mounting components, including V-belt pulleys, timing belt pulleys, taper bushes, and clamping sets, designed for reliable power transmission and efficient drive system performance.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/pulleys/pulleys.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1157906294798717181" datatype="html">
+        <source>Chains &amp; Sprockets</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/sprocket-chain/sprocket-chain.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2293448557349636063" datatype="html">
+        <source>Explore our range of high-quality industrial roller chains and sprockets, engineered to deliver reliable power transmission, durability, and efficient performance across a wide range of industrial applications.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/sprocket-chain/sprocket-chain.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5217234333970773445" datatype="html">
+        <source>Timing Belts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/timing-belts/timing-belts.html</context>
+          <context context-type="linenumber">5,6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">93,94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1084843716834269176" datatype="html">
+        <source>Explore our range of high-performance industrial timing belts, including polyurethane, rubber, and open-ended timing belts, engineered for precise synchronized power transmission and reliable drive performance.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/timing-belts/timing-belts.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6905032237416327897" datatype="html">
+        <source>V-Belts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">89,90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4330724006666368415" datatype="html">
+        <source>Explore our range of high-quality industrial V-belts, including wrapped, raw-edge, power, and ribbed belts, engineered for reliable power transmission and efficient drive performance.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3255332639392222468" datatype="html">
+        <source> TECHNICAL RESOURCES </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5384540414195788687" datatype="html">
+        <source> Need Technical Specifications? </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2063584532679154018" datatype="html">
+        <source> Explore detailed dimensions, standards, and technical data for our V-Belts range. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">30,31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="478398938991699882" datatype="html">
+        <source>View Technical Information</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">39,41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5112449559885103646" datatype="html">
+        <source> Your trusted source for industrial power transmission products. Supporting businesses across Egypt with over 40 years of experience. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2414646104065203299" datatype="html">
+        <source>Let&apos;s work together</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">34,36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5749415269770725121" datatype="html">
+        <source> Quick Links </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">55,56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2821179408673282599" datatype="html">
+        <source>Home</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5736481176444461852" datatype="html">
+        <source>About Us</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">64,65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7676642840747582667" datatype="html">
+        <source>Our Products</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">68,69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="589090359214125348" datatype="html">
+        <source>Certificates</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">72,73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="813491825807879689" datatype="html">
+        <source> Our Products </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">84,85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1586898379861580001" datatype="html">
+        <source> Chains &amp; Sprockets </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7371828563940784085" datatype="html">
+        <source> Couplings &amp; Bushes </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4369640287581418580" datatype="html">
+        <source>Conveyor Belts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">114,115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2497862309846538181" datatype="html">
+        <source>(Coming Soon)</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">115,116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1675859198751411497" datatype="html">
+        <source> Have a question about our products or need assistance finding the right component? </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">128,129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8972617719076013519" datatype="html">
+        <source>Contact our team</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">136,138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3704426281480438191" datatype="html">
+        <source>All rights reserved.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">160,161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6138888263726633554" datatype="html">
+        <source> Powering Industry For Over 40 Years. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">164,165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="858337493153612729" datatype="html">
+        <source> Establishment For Trading &amp; Engineering </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="309021515737959804" datatype="html">
+        <source>HOME</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">134,135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2599631396280874720" datatype="html">
+        <source>ABOUT US</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">33,34</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">139,140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3694426061335448295" datatype="html">
+        <source>PRODUCTS</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">37,38</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">144,145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6103975106155158131" datatype="html">
+        <source>CERTIFICATES</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">41,42</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">149,150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4929912136136486770" datatype="html">
+        <source>CONTACT US</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">48,50</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">159,161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7905906949244958644" datatype="html">
+        <source>Toggle navigation menu</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">72,73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3848853245081826702" datatype="html">
+        <source>Powering Industry For Over 40 Years</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/header/header.html</context>
+          <context context-type="linenumber">178,179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6442640179424938168" datatype="html">
+        <source> Find a product </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/product-list/product-list.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2730664448089100521" datatype="html">
+        <source>Search by product name...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/product-list/product-list.html</context>
+          <context context-type="linenumber">33,34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2212695292809375179" datatype="html">
+        <source> Search </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/product-list/product-list.html</context>
+          <context context-type="linenumber">43,44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4620122946044954572" datatype="html">
+        <source> No products found. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/product-list/product-list.html</context>
+          <context context-type="linenumber">59,60</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

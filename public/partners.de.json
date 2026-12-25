@@ -1,0 +1,25 @@
+
+[
+  {
+    "id": 1,
+    "name": "Tecnamic",
+    "category": "INDUSTRIEPARTNER",
+    "description": "Zuverlässige Lösungen für die Kraftübertragung und industrielle Komponenten zur Unterstützung effizienter und zuverlässiger Betriebsabläufe.",
+    "image": "images/companies/tecnamic-img.jpg"
+  },
+  {
+    "id": 2,
+    "name": "SIT",
+    "category": "INDUSTRIEPARTNER",
+    "description": "Spezialisiert auf mechanische Kraftübertragungskomponenten und zuverlässige Lösungen für vielfältige industrielle Anwendungen.",
+    "image": "images/companies/sitCompany.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Meteor",
+    "category": "INDUSTRIEPARTNER",
+    "description": "Unterstützung industrieller Leistungsfähigkeit durch hochwertige technische Komponenten und zuverlässige Lösungen für Kraftübertragungssysteme.",
+    "image": "images/companies/meteor-company.jpeg"
+  }
+]
+

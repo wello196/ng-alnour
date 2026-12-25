@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Keilriemenscheiben",
+    "slug": "v-belt-pulleys",
+    "image": "images/pulleys-products/v-belt-pulleys.jpg",
+    "imageAlt": "Industrielle Keilriemenscheiben",
+    "description": "Riemenscheiben für eine zuverlässige Kraftübertragung mit Keilriemen."
+  },
+  {
+    "id": 2,
+    "name": "WSO-Keilriemenscheiben",
+    "slug": "wso-v-belt-pulleys",
+    "image": "images/pulleys-products/wso-v-belt-pulleys.jpg",
+    "imageAlt": "Industrielle WSO-Keilriemenscheiben",
+    "description": "WSO-Riemenscheiben für effiziente Keilriemenantriebe."
+  },
+  {
+    "id": 3,
+    "name": "Zahnriemenscheiben",
+    "slug": "timing-belt-pulleys",
+    "image": "images/pulleys-products/timing-belts-pulleys.jpg",
+    "imageAlt": "Industrielle Zahnriemenscheiben",
+    "description": "Präzisionsriemenscheiben für synchronisierte Zahnriemenantriebe."
+  }
+]

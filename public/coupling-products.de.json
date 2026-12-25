@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "ORPEX",
+    "slug": "orpex",
+    "image": "images/coupling-products/orpex.jpg",
+    "imageAlt": "Industrielle ORPEX-Kupplung",
+    "description": "Durchschlagsichere Bolzenkupplung mit elastischen Elementen (Puffern)."
+  },
+  {
+    "id": 2,
+    "name": "HRC",
+    "slug": "hrc",
+    "image": "images/coupling-products/hrc.jpg",
+    "imageAlt": "Industrielle HRC-Kupplung",
+    "description": "Durchschlagsichere, gekapselte Steck- bzw. Klauenkupplung mit elastischem Element (Stern)."
+  },
+  {
+    "id": 3,
+    "name": "FLEX",
+    "slug": "flex",
+    "image": "images/coupling-products/flex.jpg",
+    "imageAlt": "Hochelastische FLEX-Reifenkupplung",
+    "description": "Hochelastische Reifenkupplung."
+  },
+  {
+    "id": 4,
+    "name": "Spannsätze mit Kegelsitz",
+    "slug": "taper-bushes",
+    "image": "images/pulleys-products/taper-bushes.jpg",
+    "imageAlt": "Industrielle Spannsätze mit Kegelsitz zur Riemenscheibenmontage",
+    "description": "Spannsätze mit Kegelsitz zur sicheren Befestigung von Riemenscheiben auf Wellen."
+  },
+  {
+    "id": 5,
+    "name": "Spannsätze",
+    "slug": "clamping-sets",
+    "image": "images/pulleys-products/clamping-sets.jpg",
+    "imageAlt": "Industrielle Spannsätze für Wellenverbindungen",
+    "description": "Spannelemente für sichere Welle-Nabe-Verbindungen."
+  }
+]

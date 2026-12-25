@@ -3,7 +3,7 @@
     "id": 1,
     "name": "Strongbelt Classic Wrapped",
     "slug": "strongbelt-classic",
-    "image": "/images/v-belts/strongbelt-classic.jpg",
+    "image": "images/v-belts/strongbelt-classic.jpg",
     "imageAlt": "Classic wrapped V-belt",
     "description": "Classic V-belts – wrapped. DIN 2215 / ISO 4184."
   },
@@ -11,7 +11,7 @@
     "id": 2,
     "name": "Strongbelt Cursus",
     "slug": "strongbelt-cursus",
-    "image": "/images/v-belts/strongbelt-cursus.jpg",
+    "image": "images/v-belts/strongbelt-cursus.jpg",
     "imageAlt": "Narrow wrapped V-belt",
     "description": "Narrow V-belts – wrapped. DIN 7753 / ISO 4184 and RMA/MPTA."
   },
@@ -19,7 +19,7 @@
     "id": 3,
     "name": "Strongbelt Maximum Pluris",
     "slug": "strongbelt-maximum-pluris",
-    "image": "/images/v-belts/strongbelt-maximum-pluris.jpg",
+    "image": "images/v-belts/strongbelt-maximum-pluris.jpg",
     "imageAlt": "Open-flank shaped-tooth wedge belt",
     "description": "Wedge belt – open flank, shaped teeth. DIN 7753 / ISO 4184 and RMA/MPTA."
   },
@@ -27,7 +27,7 @@
     "id": 4,
     "name": "Strongbelt Varius",
     "slug": "strongbelt-varius",
-    "image": "/images/v-belts/strongbelt-varius.jpg",
+    "image": "images/v-belts/strongbelt-varius.jpg",
     "imageAlt": "Wide open-flank shaped-tooth V-belt",
     "description": "Wide V-belts – open flank, shaped teeth. DIN 7719 / ISO 1604."
   },
@@ -35,7 +35,7 @@
     "id": 5,
     "name": "Strongbelt Classic",
     "slug": "strongbelt-classic-open-flanked",
-    "image": "/images/v-belts/strongbelt-classic-open-flanked.jpg",
+    "image": "images/v-belts/strongbelt-classic-open-flanked.jpg",
     "imageAlt": "Classic open-flanked form-toothed V-belt",
     "description": "Classic V-belts – open-flanked, form-toothed. DIN 2215 / ISO 4184."
   },
@@ -43,7 +43,7 @@
     "id": 6,
     "name": "Strongbelt Robustus",
     "slug": "strongbelt-robustus",
-    "image": "/images/v-belts/strongbelt-robustus.jpg",
+    "image": "images/v-belts/strongbelt-robustus.jpg",
     "imageAlt": "Covered and raw-flanked power belt",
     "description": "Power belts – covered and raw-flanked."
   },
@@ -51,7 +51,7 @@
     "id": 7,
     "name": "Strongbelt Forma",
     "slug": "strongbelt-forma",
-    "image": "/images/v-belts/strongbelt-forma.jpg",
+    "image": "images/v-belts/strongbelt-forma.jpg",
     "imageAlt": "Industrial ribbed belt",
     "description": "Ribbed belts. DIN 7867 / ISO 9982."
   }

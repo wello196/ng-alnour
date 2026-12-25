@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Strongbelt Impuls",
+    "slug": "strongbelt-impuls",
+    "image": "images/timing-belts/strongbelt-impuls.jpg",
+    "imageAlt": "Strongbelt Impuls Polyurethan-Zahnriemen",
+    "description": "Standard-Hochleistungszahnriemen für metrische (ISO 17396) und zöllige (ISO 5296) Zahnscheiben."
+  },
+  {
+    "id": 2,
+    "name": "Strongbelt Fortis",
+    "slug": "strongbelt-fortis",
+    "image": "images/timing-belts/strongbelt-fortis.jpg",
+    "imageAlt": "Verstärkter Hochleistungszahnriemen Strongbelt Fortis für Schwerlastanwendungen",
+    "description": "Verstärkte Hochleistungszahnriemen für metrische Zahnscheiben (ISO 17396)."
+  },
+  {
+    "id": 3,
+    "name": "Strongbelt Motus",
+    "slug": "strongbelt-motus",
+    "image": "images/timing-belts/strongbelt-motus.jpg",
+    "imageAlt": "Strongbelt Motus Gummi-Zahnriemen",
+    "description": "Hochleistungs-Gummi-Zahnriemen, kompatibel mit HTD- und RPP-Zahnscheiben."
+  },
+  {
+    "id": 4,
+    "name": "Strongbelt Premium",
+    "slug": "strongbelt-premium",
+    "image": "images/timing-belts/strongbelt-premium.jpg",
+    "imageAlt": "Verstärkter Gummi-Zahnriemen Strongbelt Premium",
+    "description": "Verstärkte Hochleistungs-Gummi-Zahnriemen, kompatibel mit HTD- und RPP-Zahnscheiben."
+  },
+  {
+    "id": 5,
+    "name": "Strongbelt STD",
+    "slug": "strongbelt-std",
+    "image": "images/timing-belts/strongbelt-std.jpg",
+    "imageAlt": "Strongbelt STD-Zahnriemen",
+    "description": "Leistungsstarke Zahnriemen, entwickelt für STD-Zahnscheiben."
+  },
+  {
+    "id": 6,
+    "name": "Strongbelt Inch",
+    "slug": "strongbelt-inch",
+    "image": "images/timing-belts/strongbelt-inch.jpg",
+    "imageAlt": "Strongbelt Inch-Zahnriemen",
+    "description": "Effiziente Zahnriemen mit Zollteilung gemäß ISO 5296."
+  },
+  {
+    "id": 7,
+    "name": "Offener Zahnriemen",
+    "slug": "open-ended-timing-belt",
+    "image": "images/timing-belts/open-ended-timing-belt.jpg",
+    "imageAlt": "Offener linearer Zahnriemen",
+    "description": "Lineare Zahnriemen, meterweise erhältlich und kompatibel mit HTD- und RPP-Zahnscheiben."
+  }
+]

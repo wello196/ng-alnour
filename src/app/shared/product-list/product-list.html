@@ -1,7 +1,9 @@
+
 <div class="mb-8 flex justify-center">
   <div class="w-full max-w-md">
     <label
       for="product-search"
+      i18n
       class="mb-2 block text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-muted)]"
     >
       Find a product
@@ -29,11 +31,13 @@
         id="product-search"
         type="search"
         placeholder="Search by product name..."
+        i18n-placeholder
         [(ngModel)]="searchTerm"
         class="min-w-0 flex-1 bg-transparent text-sm text-[var(--color-graphite)] outline-none placeholder:text-[var(--color-steel)]"
       />
 
       <span
+        i18n
         class="hidden border-l border-[var(--color-border)] pl-3 text-xs text-[var(--color-muted)] sm:block"
       >
         Search
@@ -51,7 +55,7 @@
       [description]="product.description"
     ></app-product-card>
   } @empty {
-    <p class="col-span-full py-10 text-center text-[var(--color-muted)]">
+    <p class="col-span-full py-10 text-center text-[var(--color-muted)]" i18n>
       No products found.
     </p>
   }

@@ -21,18 +21,18 @@ export class TechnicalInformation {
   readonly error = signal(false);
 
   private readonly tablePaths = [
-    '/technical-information/wedge-belts.json',
-    '/technical-information/wedge-belts-usa.json',
-    '/technical-information/moulded-cogged-belts.json',
-    '/technical-information/moulded-cogged-belts-usa.json',
-    '/technical-information/moulded-cogged-belts-standard.json',
-    '/technical-information/standard-v-belts.json',
-    '/technical-information/kraftbands-wedge-usa.json',
-    '/technical-information/kraftbands-wedge.json',
-    '/technical-information/kraftbands.json',
-    '/technical-information/kraftbands-ha-hd.json',
-    '/technical-information/double-v-belts.json',
-    '/technical-information/double-v-belts-special.json',
+    'technical-information/wedge-belts.json',
+    'technical-information/wedge-belts-usa.json',
+    'technical-information/moulded-cogged-belts.json',
+    'technical-information/moulded-cogged-belts-usa.json',
+    'technical-information/moulded-cogged-belts-standard.json',
+    'technical-information/standard-v-belts.json',
+    'technical-information/kraftbands-wedge-usa.json',
+    'technical-information/kraftbands-wedge.json',
+    'technical-information/kraftbands.json',
+    'technical-information/kraftbands-ha-hd.json',
+    'technical-information/double-v-belts.json',
+    'technical-information/double-v-belts-special.json',
   ];
 
   constructor() {
