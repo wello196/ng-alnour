@@ -1,0 +1,532 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="1220927178935299849" datatype="html">
+        <source>About Al Nour</source>
+        <target>Über Al Nour</target>
+      </trans-unit>
+      <trans-unit id="2102536657035958380" datatype="html">
+        <source>Moving Industry <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-[var(--color-accent)]&quot;&gt;" />Forward.<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;" /> For Over 40 Years.</source>
+        <target>Seit über 40 Jahren bewegen wir die Industrie <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-[var(--color-accent)]&quot;&gt;" />vorwärts.<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;" />
+        </target>
+      </trans-unit>
+      <trans-unit id="2856132152436983997" datatype="html">
+        <source>Al Nour is a specialized agent and distributor of industrial power transmission products in Egypt, backed by over four decades of industry experience.</source>
+        <target>Al Nour ist ein spezialisierter Vertreter und Vertriebspartner für industrielle Antriebstechnik in Ägypten und verfügt über mehr als vier Jahrzehnte Branchenerfahrung.</target>
+      </trans-unit>
+      <trans-unit id="8855695802571892522" datatype="html">
+        <source>From belts and chains to couplings, sprockets, and wheels, we provide essential components to support industrial operations across Egypt.</source>
+        <target>Von Riemen und Ketten bis hin zu Kupplungen, Kettenrädern und Riemenscheiben liefern wir wichtige Komponenten für Industriebetriebe in ganz Ägypten.</target>
+      </trans-unit>
+      <trans-unit id="8503553664649733424" datatype="html">
+        <source>Explore Our Products</source>
+        <target>Unsere Produkte entdecken</target>
+      </trans-unit>
+      <trans-unit id="3432641885840048756" datatype="html">
+        <source>Industrial power transmission components</source>
+        <target>Komponenten für die industrielle Antriebstechnik</target>
+      </trans-unit>
+      <trans-unit id="1783298334049903907" datatype="html">
+        <source>Years of experience</source>
+        <target>Jahre Erfahrung</target>
+      </trans-unit>
+      <trans-unit id="241692111501307985" datatype="html">
+        <source>Our Presence</source>
+        <target>Unsere Standorte</target>
+      </trans-unit>
+      <trans-unit id="7803169435405759907" datatype="html">
+        <source>Close to the Industries We Serve.</source>
+        <target>Nah an den Branchen, die wir bedienen.</target>
+      </trans-unit>
+      <trans-unit id="8168097217966290927" datatype="html">
+        <source>Our offices, warehouses, and sales locations allow us to maintain close communication and provide dependable service to our customers.</source>
+        <target>Unsere Büros, Lager und Vertriebsstandorte ermöglichen eine enge Kommunikation und einen zuverlässigen Service für unsere Kunden.</target>
+      </trans-unit>
+      <trans-unit id="1075820269645746483" datatype="html">
+        <source>Location 01</source>
+        <target>Standort 01</target>
+      </trans-unit>
+      <trans-unit id="4523723513810719977" datatype="html">
+        <source>Downtown Cairo</source>
+        <target>Kairoer Stadtzentrum</target>
+      </trans-unit>
+      <trans-unit id="5800650146432146339" datatype="html">
+        <source>Offices, warehouses, and sales locations.</source>
+        <target>Büros, Lager und Vertriebsstandorte.</target>
+      </trans-unit>
+      <trans-unit id="3224231869223691316" datatype="html">
+        <source>Location 02</source>
+        <target>Standort 02</target>
+      </trans-unit>
+      <trans-unit id="7567307260682033816" datatype="html">
+        <source>10th of Ramadan City</source>
+        <target>10.-Ramadan-Stadt</target>
+      </trans-unit>
+      <trans-unit id="6997779658750500852" datatype="html">
+        <source>Located in one of Egypt's major industrial hubs.</source>
+        <target>In einem der wichtigsten Industriezentren Ägyptens gelegen.</target>
+      </trans-unit>
+      <trans-unit id="4851643906190664170" datatype="html">
+        <source>Looking ahead:</source>
+        <target>Blick in die Zukunft:</target>
+      </trans-unit>
+      <trans-unit id="2358691470433059252" datatype="html">
+        <source>Expanding into Alexandria and 6th of October City.</source>
+        <target>Wir erweitern unsere Präsenz nach Alexandria und in die Stadt des 6. Oktober.</target>
+      </trans-unit>
+      <trans-unit id="6576915482637016005" datatype="html">
+        <source> Growing Across Egypt <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg ...&gt;" />
+          <x id="START_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;path d=&quot;M7 17 17 7&quot; /&gt;" />
+          <x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;/path&gt;" />
+          <x id="START_TAG__SVG_PATH_1" ctype="x-_svg_path_1" equiv-text="&lt;path d=&quot;M7 7h10v10&quot; /&gt;" />
+          <x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path_1" equiv-text="&lt;/path&gt;" />
+          <x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;" />
+        </source>
+        <target>Wir wachsen in ganz Ägypten <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg ...&gt;" />
+          <x id="START_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;path d=&quot;M7 17 17 7&quot; /&gt;" />
+          <x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;/path&gt;" />
+          <x id="START_TAG__SVG_PATH_1" ctype="x-_svg_path_1" equiv-text="&lt;path d=&quot;M7 7h10v10&quot; /&gt;" />
+          <x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path_1" equiv-text="&lt;/path&gt;" />
+          <x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;" />
+        </target>
+      </trans-unit>
+      <trans-unit id="6200604744369758622" datatype="html">
+        <source>Industries We Serve</source>
+        <target>Branchen, die wir bedienen</target>
+      </trans-unit>
+      <trans-unit id="7946859361161655092" datatype="html">
+        <source>Supporting Different Industries Through Reliable Components.</source>
+        <target>Wir unterstützen verschiedene Branchen mit zuverlässigen Komponenten.</target>
+      </trans-unit>
+      <trans-unit id="6773813059633461681" datatype="html">
+        <source>Our products serve a variety of industrial applications across different business sectors.</source>
+        <target>Unsere Produkte kommen in vielfältigen industriellen Anwendungen und verschiedenen Wirtschaftssektoren zum Einsatz.</target>
+      </trans-unit>
+      <trans-unit id="7057660338440049517" datatype="html">
+        <source>Detergent Industry</source>
+        <target>Waschmittelindustrie</target>
+      </trans-unit>
+      <trans-unit id="2664643986490655902" datatype="html">
+        <source>Food Industry</source>
+        <target>Lebensmittelindustrie</target>
+      </trans-unit>
+      <trans-unit id="7520282936498697758" datatype="html">
+        <source>Wire &amp; Cable Industry</source>
+        <target>Draht- und Kabelindustrie</target>
+      </trans-unit>
+      <trans-unit id="3098909739881576880" datatype="html">
+        <source>Spinning &amp; Weaving Industry</source>
+        <target>Spinnerei- und Webereiindustrie</target>
+      </trans-unit>
+      <trans-unit id="353165448180997401" datatype="html">
+        <source>Ceramic Industry</source>
+        <target>Keramikindustrie</target>
+      </trans-unit>
+      <trans-unit id="3128562763400617334" datatype="html">
+        <source>Electronics Industry</source>
+        <target>Elektronikindustrie</target>
+      </trans-unit>
+      <trans-unit id="323322114468016926" datatype="html">
+        <source>Packaging &amp; Paper Industry</source>
+        <target>Verpackungs- und Papierindustrie</target>
+      </trans-unit>
+      <trans-unit id="2511979673836096840" datatype="html">
+        <source>Steel Industry</source>
+        <target>Stahlindustrie</target>
+      </trans-unit>
+      <trans-unit id="6657943575348257892" datatype="html">
+        <source>Cement Industry</source>
+        <target>Zementindustrie</target>
+      </trans-unit>
+      <trans-unit id="2649078993054201261" datatype="html">
+        <source>Quality &amp; Trust</source>
+        <target>Qualität und Vertrauen</target>
+      </trans-unit>
+      <trans-unit id="8515859668182658335" datatype="html">
+        <source>Standards That Speak</source>
+        <target>Standards, die für sich</target>
+      </trans-unit>
+      <trans-unit id="4547391526212357680" datatype="html">
+        <source>For Themselves.</source>
+        <target>selbst sprechen.</target>
+      </trans-unit>
+      <trans-unit id="6599817346862459151" datatype="html">
+        <source>Our commitment to quality is backed by recognized certifications and trusted industry standards.</source>
+        <target>Unser Qualitätsanspruch wird durch anerkannte Zertifizierungen und bewährte Industriestandards bestätigt.</target>
+      </trans-unit>
+      <trans-unit id="8217982161722410500" datatype="html">
+        <source>View Tecnamic certificate</source>
+        <target>Tecnamic-Zertifikat ansehen</target>
+      </trans-unit>
+      <trans-unit id="5905892605388172052" datatype="html">
+        <source>Tecnamic certificate</source>
+        <target>Tecnamic-Zertifikat</target>
+      </trans-unit>
+      <trans-unit id="1771266842107019621" datatype="html">
+        <source>View SIT certificate</source>
+        <target>SIT-Zertifikat ansehen</target>
+      </trans-unit>
+      <trans-unit id="4183904825987428103" datatype="html">
+        <source>SIT certificate</source>
+        <target>SIT-Zertifikat</target>
+      </trans-unit>
+      <trans-unit id="7820421948209728381" datatype="html">
+        <source>View Meteor certificate</source>
+        <target>Meteor-Zertifikat ansehen</target>
+      </trans-unit>
+      <trans-unit id="5068363934763084095" datatype="html">
+        <source>Meteor certificate</source>
+        <target>Meteor-Zertifikat</target>
+      </trans-unit>
+      <trans-unit id="9169844953930358664" datatype="html">
+        <source>Get In Touch</source>
+        <target>Kontakt</target>
+      </trans-unit>
+      <trans-unit id="7603881436055644404" datatype="html">
+        <source>Let's Keep Your Business</source>
+        <target>Damit Ihr Unternehmen</target>
+      </trans-unit>
+      <trans-unit id="6746413815069155716" datatype="html">
+        <source>Moving.</source>
+        <target>in Bewegung bleibt.</target>
+      </trans-unit>
+      <trans-unit id="5215225166552590001" datatype="html">
+        <source>Looking for reliable power transmission products? Get in touch with our team and we'll help you find the right solution.</source>
+        <target>Sie suchen zuverlässige Produkte für die Antriebstechnik? Kontaktieren Sie unser Team. Wir helfen Ihnen, die passende Lösung zu finden.</target>
+      </trans-unit>
+      <trans-unit id="2242178587626412809" datatype="html">
+        <source>Send an Inquiry</source>
+        <target>Anfrage senden</target>
+      </trans-unit>
+      <trans-unit id="3295561529287430913" datatype="html">
+        <source>We'd Love to Hear From You</source>
+        <target>Wir freuen uns auf Ihre Nachricht</target>
+      </trans-unit>
+      <trans-unit id="4718652336732698639" datatype="html">
+        <source>Your Name / Company</source>
+        <target>Ihr Name / Unternehmen</target>
+      </trans-unit>
+      <trans-unit id="5268165571303113726" datatype="html">
+        <source>Enter your full name</source>
+        <target>Geben Sie Ihren vollständigen Namen ein</target>
+      </trans-unit>
+      <trans-unit id="3833692663709091545" datatype="html">
+        <source>Name is required</source>
+        <target>Bitte geben Sie Ihren Namen ein</target>
+      </trans-unit>
+      <trans-unit id="8034987375186832837" datatype="html">
+        <source>Email Address</source>
+        <target>E-Mail-Adresse</target>
+      </trans-unit>
+      <trans-unit id="8027348393520865482" datatype="html">
+        <source>Enter your email address</source>
+        <target>Geben Sie Ihre E-Mail-Adresse ein</target>
+      </trans-unit>
+      <trans-unit id="8552587679160911578" datatype="html">
+        <source>Email is required</source>
+        <target>Bitte geben Sie eine gültige E-Mail-Adresse ein</target>
+      </trans-unit>
+      <trans-unit id="7780176738360504229" datatype="html">
+        <source>Phone Number</source>
+        <target>Telefonnummer</target>
+      </trans-unit>
+      <trans-unit id="2745057689207750870" datatype="html">
+        <source>+20 XXX XXX XXX</source>
+        <target>+20 XXX XXX XXX</target>
+      </trans-unit>
+      <trans-unit id="1253754921981276433" datatype="html">
+        <source>Phone is required</source>
+        <target>Bitte geben Sie Ihre Telefonnummer ein</target>
+      </trans-unit>
+      <trans-unit id="3181866262913879267" datatype="html">
+        <source>Message</source>
+        <target>Nachricht</target>
+      </trans-unit>
+      <trans-unit id="1252279040816784141" datatype="html">
+        <source>Tell us what you're looking for...</source>
+        <target>Beschreiben Sie, wonach Sie suchen ...</target>
+      </trans-unit>
+      <trans-unit id="8730666920545442370" datatype="html">
+        <source>Send Message</source>
+        <target>Nachricht senden</target>
+      </trans-unit>
+      <trans-unit id="8255160132226754243" datatype="html">
+        <source>Contact Information</source>
+        <target>Kontaktinformationen</target>
+      </trans-unit>
+      <trans-unit id="7451178421703228131" datatype="html">
+        <source>Get in Touch With Our Team</source>
+        <target>Kontaktieren Sie unser Team</target>
+      </trans-unit>
+      <trans-unit id="920613126935315833" datatype="html">
+        <source>Have questions about our products or need help finding the right component? Our team is ready to assist you.</source>
+        <target>Haben Sie Fragen zu unseren Produkten oder benötigen Sie Hilfe bei der Auswahl der passenden Komponente? Unser Team hilft Ihnen gerne weiter.</target>
+      </trans-unit>
+      <trans-unit id="7278673836067495081" datatype="html">
+        <source>Mobile</source>
+        <target>Mobiltelefon</target>
+      </trans-unit>
+      <trans-unit id="7166092748019499708" datatype="html">
+        <source>Landline</source>
+        <target>Festnetz</target>
+      </trans-unit>
+      <trans-unit id="7482223034901627970" datatype="html">
+        <source>Email Us</source>
+        <target>Schreiben Sie uns</target>
+      </trans-unit>
+      <trans-unit id="7739841794466191539" datatype="html">
+        <source>Find Us</source>
+        <target>So finden Sie uns</target>
+      </trans-unit>
+      <trans-unit id="3729897271370130862" datatype="html">
+        <source>Our Locations</source>
+        <target>Unsere Standorte</target>
+      </trans-unit>
+      <trans-unit id="7893063866734280342" datatype="html">
+        <source>Our Downtown Cairo location.</source>
+        <target>Unser Standort im Zentrum von Kairo.</target>
+      </trans-unit>
+      <trans-unit id="6857362185213495771" datatype="html">
+        <source>Our 10th of Ramadan City location.</source>
+        <target>Unser Standort in der 10.-Ramadan-Stadt.</target>
+      </trans-unit>
+      <trans-unit id="7937490663017407477" datatype="html">
+        <source>Find Our Offices</source>
+        <target>Unsere Büros finden</target>
+      </trans-unit>
+      <trans-unit id="5223234973384080725" datatype="html">
+        <source>Visit Al Nour</source>
+        <target>Besuchen Sie Al Nour</target>
+      </trans-unit>
+      <trans-unit id="3885458950724438646" datatype="html">
+        <source>Find our offices and warehouses in Downtown Cairo and 10th of Ramadan City.</source>
+        <target>Finden Sie unsere Büros und Lager im Zentrum von Kairo und in der 10.-Ramadan-Stadt.</target>
+      </trans-unit>
+      <trans-unit id="8500776581975806454" datatype="html">
+        <source>Al Nour office locations in Downtown Cairo and 10th of Ramadan City</source>
+        <target>Al-Nour-Standorte im Zentrum von Kairo und in der 10.-Ramadan-Stadt</target>
+      </trans-unit>
+      <trans-unit id="7318117268713447117" datatype="html">
+        <source>Al Nour · Power Transmission Specialists</source>
+        <target>Al Nour · Spezialisten für Antriebstechnik</target>
+      </trans-unit>
+      <trans-unit id="8016805667880006735" datatype="html">
+        <source>Powering Industry</source>
+        <target>Wir bewegen die Industrie</target>
+      </trans-unit>
+      <trans-unit id="7332646486310612222" datatype="html">
+        <source>For Over 40 Years.</source>
+        <target>Seit über 40 Jahren.</target>
+      </trans-unit>
+      <trans-unit id="3577870359965489033" datatype="html">
+        <source>Your trusted source for industrial power transmission products. We supply belts, chains, couplings, sprockets, wheels, and more to keep businesses moving.</source>
+        <target>Ihr zuverlässiger Partner für industrielle Antriebstechnik. Wir liefern Riemen, Ketten, Kupplungen, Kettenräder, Riemenscheiben und mehr, damit Ihr Betrieb in Bewegung bleibt.</target>
+      </trans-unit>
+      <trans-unit id="673463815464545437" datatype="html">
+        <source>Explore Products</source>
+        <target>Produkte entdecken</target>
+      </trans-unit>
+      <trans-unit id="759687838251957893" datatype="html">
+        <source>Contact Us</source>
+        <target>Kontaktieren Sie uns</target>
+      </trans-unit>
+      <trans-unit id="792697888817812145" datatype="html">
+        <source>Belts</source>
+        <target>Riemen</target>
+      </trans-unit>
+      <trans-unit id="5669703441831212586" datatype="html">
+        <source>Chains</source>
+        <target>Ketten</target>
+      </trans-unit>
+      <trans-unit id="2074145704270793" datatype="html">
+        <source>Couplings</source>
+        <target>Kupplungen</target>
+      </trans-unit>
+      <trans-unit id="3364291612824564610" datatype="html">
+        <source>Industrial belts, chains, sprockets and couplings</source>
+        <target>Industrielle Riemen, Ketten, Kettenräder und Kupplungen</target>
+      </trans-unit>
+      <trans-unit id="8453958938955583560" datatype="html">
+        <source>Industrial Components</source>
+        <target>Industriekomponenten</target>
+      </trans-unit>
+      <trans-unit id="7032772647197558443" datatype="html">
+        <source>EST. 40+ YEARS</source>
+        <target>ÜBER 40 JAHRE ERFAHRUNG</target>
+      </trans-unit>
+      <trans-unit id="6296257193601103722" datatype="html">
+        <source>Quality Components.</source>
+        <target>Hochwertige Komponenten.</target>
+      </trans-unit>
+      <trans-unit id="6768055672772584367" datatype="html">
+        <source>Reliable Supply.</source>
+        <target>Zuverlässige Versorgung.</target>
+      </trans-unit>
+      <trans-unit id="6324972900805724670" datatype="html">
+        <source>Industrial Expertise.</source>
+        <target>Industrielle Fachkompetenz.</target>
+      </trans-unit>
+      <trans-unit id="8224707645711197096" datatype="html">
+        <source>Our Product Range</source>
+        <target>Unser Produktsortiment</target>
+      </trans-unit>
+      <trans-unit id="7612055566307678321" datatype="html">
+        <source>The Components <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-[var(--color-accent)]&quot;&gt;" />Behind<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;" /> Every Operation.</source>
+        <target>The Components <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-[var(--color-accent)]&quot;&gt;" />hinter<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;" /> jedem Betriebsablauf.</target>
+      </trans-unit>
+      <trans-unit id="6150973694399955700" datatype="html">
+        <source>Explore our range of industrial power transmission products, carefully selected to support different applications and industries.</source>
+        <target>Entdecken Sie unser Sortiment an Produkten für die industrielle Antriebstechnik, sorgfältig ausgewählt für unterschiedliche Anwendungen und Branchen.</target>
+      </trans-unit>
+      <trans-unit id="1635153991703596760" datatype="html">
+        <source>Power Transmission</source>
+        <target>Antriebstechnik</target>
+      </trans-unit>
+      <trans-unit id="7709155769428048583" datatype="html">
+        <source>Explore Category</source>
+        <target>Kategorie entdecken</target>
+      </trans-unit>
+      <trans-unit id="554555989301143058" datatype="html">
+        <source>AL NOUR · POWER TRANSMISSION SPECIALISTS</source>
+        <target>AL NOUR · SPEZIALISTEN FÜR ANTRIEBSTECHNIK</target>
+      </trans-unit>
+      <trans-unit id="4012777427087771924" datatype="html">
+        <source>
+          <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;font-semibold text-[var(--color-accent)]&quot;&gt;" />0<x id="INTERPOLATION" equiv-text="{{categories().length}}" />
+          <x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;" /> Product categories to explore</source>
+        <target>
+          <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;font-semibold text-[var(--color-accent)]&quot;&gt;" />0<x id="INTERPOLATION" equiv-text="{{categories().length}}" />
+          <x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;" /> Produktkategorien entdecken</target>
+      </trans-unit>
+      <trans-unit id="8965241487480921065" datatype="html">
+        <source>Our Network</source>
+        <target>Unser Netzwerk</target>
+      </trans-unit>
+      <trans-unit id="4640652761533857436" datatype="html">
+        <source>Strong Relationships. Reliable Partnerships.</source>
+        <target>Starke Beziehungen. Zuverlässige Partnerschaften.</target>
+      </trans-unit>
+      <trans-unit id="4658763483933468353" datatype="html">
+        <source>We work alongside businesses across different industries, providing dependable power transmission products and building long-term professional relationships.</source>
+        <target>Wir arbeiten mit Unternehmen aus verschiedenen Branchen zusammen, liefern zuverlässige Produkte für die Antriebstechnik und bauen langfristige Geschäftsbeziehungen auf.</target>
+      </trans-unit>
+      <trans-unit id="5796457673156706521" datatype="html">
+        <source>Our Partner</source>
+        <target>Unser Partner</target>
+      </trans-unit>
+      <trans-unit id="4296901800079212912" datatype="html">
+        <source>INDUSTRIAL NETWORK</source>
+        <target>INDUSTRIENETZWERK</target>
+      </trans-unit>
+      <trans-unit id="5112449559885103646" datatype="html">
+        <source>Your trusted source for industrial power transmission products. Supporting businesses across Egypt with over 40 years of experience.</source>
+        <target>Ihr zuverlässiger Partner für industrielle Antriebstechnik. Seit über 40 Jahren unterstützen wir Unternehmen in ganz Ägypten.</target>
+      </trans-unit>
+      <trans-unit id="2414646104065203299" datatype="html">
+        <source>Let's work together</source>
+        <target>Lassen Sie uns zusammenarbeiten</target>
+      </trans-unit>
+      <trans-unit id="5749415269770725121" datatype="html">
+        <source>Quick Links</source>
+        <target>Schnellzugriff</target>
+      </trans-unit>
+      <trans-unit id="2821179408673282599" datatype="html">
+        <source>Home</source>
+        <target>Startseite</target>
+      </trans-unit>
+      <trans-unit id="5736481176444461852" datatype="html">
+        <source>About Us</source>
+        <target>Über uns</target>
+      </trans-unit>
+      <trans-unit id="7676642840747582667" datatype="html">
+        <source>Our Products</source>
+        <target>Unsere Produkte</target>
+      </trans-unit>
+      <trans-unit id="589090359214125348" datatype="html">
+        <source>Certificates</source>
+        <target>Zertifizierungen</target>
+      </trans-unit>
+      <trans-unit id="813491825807879689" datatype="html">
+        <source>Our Products</source>
+        <target>Unsere Produkte</target>
+      </trans-unit>
+      <trans-unit id="6905032237416327897" datatype="html">
+        <source>V-Belts</source>
+        <target>Keilriemen</target>
+      </trans-unit>
+      <trans-unit id="5217234333970773445" datatype="html">
+        <source>Timing Belts</source>
+        <target>Zahnriemen</target>
+      </trans-unit>
+      <trans-unit id="1586898379861580001" datatype="html">
+        <source>Chains &amp; Sprockets</source>
+        <target>Ketten und Kettenräder</target>
+      </trans-unit>
+      <trans-unit id="6500601267594874985" datatype="html">
+        <source>Pulleys</source>
+        <target>Riemenscheiben</target>
+      </trans-unit>
+      <trans-unit id="7371828563940784085" datatype="html">
+        <source>Couplings &amp; Bushes</source>
+        <target>Kupplungen und Buchsen</target>
+      </trans-unit>
+      <trans-unit id="4369640287581418580" datatype="html">
+        <source>Conveyor Belts</source>
+        <target>Förderbänder</target>
+      </trans-unit>
+      <trans-unit id="2497862309846538181" datatype="html">
+        <source>(Coming Soon)</source>
+        <target>(Demnächst verfügbar)</target>
+      </trans-unit>
+      <trans-unit id="1675859198751411497" datatype="html">
+        <source>Have a question about our products or need assistance finding the right component?</source>
+        <target>Haben Sie Fragen zu unseren Produkten oder benötigen Sie Hilfe bei der Auswahl der passenden Komponente?</target>
+      </trans-unit>
+      <trans-unit id="8972617719076013519" datatype="html">
+        <source>Contact our team</source>
+        <target>Kontaktieren Sie unser Team</target>
+      </trans-unit>
+      <trans-unit id="3704426281480438191" datatype="html">
+        <source>All rights reserved.</source>
+        <target>Alle Rechte vorbehalten.</target>
+      </trans-unit>
+      <trans-unit id="6138888263726633554" datatype="html">
+        <source>Powering Industry For Over 40 Years.</source>
+        <target>Wir bewegen die Industrie seit über 40 Jahren.</target>
+      </trans-unit>
+      <trans-unit id="858337493153612729" datatype="html">
+        <source>Establishment For Trading &amp; Engineering</source>
+        <target>Handels- und Ingenieurunternehmen</target>
+      </trans-unit>
+      <trans-unit id="309021515737959804" datatype="html">
+        <source>HOME</source>
+        <target>STARTSEITE</target>
+      </trans-unit>
+      <trans-unit id="2599631396280874720" datatype="html">
+        <source>ABOUT US</source>
+        <target>ÜBER UNS</target>
+      </trans-unit>
+      <trans-unit id="3694426061335448295" datatype="html">
+        <source>PRODUCTS</source>
+        <target>PRODUKTE</target>
+      </trans-unit>
+      <trans-unit id="6103975106155158131" datatype="html">
+        <source>CERTIFICATES</source>
+        <target>ZERTIFIZIERUNGEN</target>
+      </trans-unit>
+      <trans-unit id="4929912136136486770" datatype="html">
+        <source>CONTACT US</source>
+        <target>KONTAKT</target>
+      </trans-unit>
+      <trans-unit id="7905906949244958644" datatype="html">
+        <source>Toggle navigation menu</source>
+        <target>Navigationsmenü öffnen oder schließen</target>
+      </trans-unit>
+      <trans-unit id="3848853245081826702" datatype="html">
+        <source>Powering Industry For Over 40 Years</source>
+        <target>Wir bewegen die Industrie seit über 40 Jahren</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

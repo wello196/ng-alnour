@@ -15,13 +15,13 @@
 
           <div>
             <span class="block text-xl font-bold tracking-wide">AL NOUR</span>
-            <span class="block text-[9px] font-semibold uppercase tracking-[0.2em] text-white/50">
+            <span class="block text-[9px] font-semibold uppercase tracking-[0.2em] text-white/50" i18n>
               Power Transmission
             </span>
           </div>
         </a>
 
-        <p class="mt-6 max-w-sm text-sm leading-7 text-white/60">
+        <p class="mt-6 max-w-sm text-sm leading-7 text-white/60" i18n>
           Your trusted source for industrial power transmission products.
           Supporting businesses across Egypt with over 40 years of experience.
         </p>
@@ -31,7 +31,7 @@
           fragment="contact"
           class="group mt-7 inline-flex items-center gap-3 text-sm font-semibold text-[var(--color-accent)] transition-colors hover:text-white"
         >
-          Let's work together
+          <span i18n>Let's work together</span>
 
           <svg
             class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
@@ -50,72 +50,69 @@
       </div>
 
       <!-- Quick Links -->
-      
-<!-- Quick Links -->
-<div class="lg:col-span-2">
-  <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40">
-    Quick Links
-  </h3>
+      <div class="lg:col-span-2">
+        <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40" i18n>
+          Quick Links
+        </h3>
 
-  <ul class="space-y-4 text-sm text-white/70">
-    <li>
-      <a href="/#home" class="footer-link">Home</a>
-    </li>
+        <ul class="space-y-4 text-sm text-white/70">
+          <li>
+            <a href="/#home" class="footer-link" i18n>Home</a>
+          </li>
 
-    <li>
-      <a href="/#about" class="footer-link">About Us</a>
-    </li>
+          <li>
+            <a href="/#about" class="footer-link" i18n>About Us</a>
+          </li>
 
-    <li>
-      <a href="/#products" class="footer-link">Our Products</a>
-    </li>
+          <li>
+            <a href="/#products" class="footer-link" i18n>Our Products</a>
+          </li>
 
-    <li>
-      <a href="/#certificates" class="footer-link">Certificates</a>
-    </li>
+          <li>
+            <a href="/#certificates" class="footer-link" i18n>Certificates</a>
+          </li>
 
-    <li>
-      <a href="/#contact" class="footer-link">Contact Us</a>
-    </li>
-  </ul>
-</div>
-
+          <li>
+            <a href="/#contact" class="footer-link" i18n>Contact Us</a>
+          </li>
+        </ul>
+      </div>
 
       <!-- Products -->
       <div class="lg:col-span-3">
-        <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40">
+        <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40" i18n>
           Our Products
         </h3>
 
         <ul class="space-y-4 text-sm text-white/70">
           <li>
-            <a routerLink="/v-belts" class="footer-link">V-Belts</a>
+            <a routerLink="/v-belts" class="footer-link" i18n>V-Belts</a>
           </li>
 
           <li>
-            <a routerLink="/timing-belts" class="footer-link">Timing Belts</a>
+            <a routerLink="/timing-belts" class="footer-link" i18n>Timing Belts</a>
           </li>
 
           <li>
-            <a routerLink="/chains-sprockets" class="footer-link">
+            <a routerLink="/chains-sprockets" class="footer-link" i18n>
               Chains & Sprockets
             </a>
           </li>
 
           <li>
-            <a routerLink="/pulley" class="footer-link">Pulleys</a>
+            <a routerLink="/pulley" class="footer-link" i18n>Pulleys</a>
           </li>
 
           <li>
-            <a routerLink="/coupling" class="footer-link">
+            <a routerLink="/coupling" class="footer-link" i18n>
               Couplings & Bushes
             </a>
           </li>
 
           <li>
             <span class="text-white/40 cursor-not-allowed">
-              Conveyor Belts
-              <span class="ml-1 text-[10px] uppercase tracking-wider">(Coming Soon)</span>
+              <span i18n>Conveyor Belts</span>
+              <span class="ml-1 text-[10px] uppercase tracking-wider" i18n>(Coming Soon)</span>
             </span>
           </li>
         </ul>
@@ -123,11 +120,11 @@
 
       <!-- Contact -->
       <div class="lg:col-span-3">
-        <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40">
+        <h3 class="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-white/40" i18n>
           Get In Touch
         </h3>
 
-        <p class="text-sm leading-7 text-white/70">
+        <p class="text-sm leading-7 text-white/70" i18n>
           Have a question about our products or need assistance finding the right component?
         </p>
 
@@ -136,7 +133,7 @@
           fragment="contact"
           class="group mt-5 inline-flex items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[var(--color-accent)]"
         >
-          Contact our team
+          <span i18n>Contact our team</span>
 
           <svg
             class="h-4 w-4 text-[var(--color-accent)] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
@@ -160,10 +157,10 @@
     <div class="mt-16 flex flex-col gap-4 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
 
       <p class="text-xs text-white/40">
-        © {{currentYear}} Al Nour. All rights reserved.
+        © {{currentYear}} Al Nour. <span i18n>All rights reserved.</span>
       </p>
 
-      <p class="text-xs uppercase tracking-[0.15em] text-white/40">
+      <p class="text-xs uppercase tracking-[0.15em] text-white/40" i18n>
         Powering Industry For Over 40 Years.
       </p>
 
@@ -171,3 +168,4 @@
 
   </div>
 </footer>
+

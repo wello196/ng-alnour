@@ -12,10 +12,21 @@
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
+      "i18n": {
+        "sourceLocale": "en",
+        "locales": {
+          "de": {
+            "translation": "src/locale/messages.de.xlf"
+          }
+        }
+      },
       "architect": {
         "build": {
           "builder": "@angular/build:application",
           "options": {
+            "polyfills": [
+              "@angular/localize/init"
+            ],
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "assets": [
@@ -49,6 +60,24 @@
               ],
               "outputHashing": "all"
             },
+            "production-de": {
+              "localize": [
+                "de"
+              ],
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
             "development": {
               "optimization": false,
               "extractLicenses": false,
@@ -61,7 +90,6 @@
           "builder": "@angular/build:dev-server",
           "options": {
             "allowedHosts": [
-              
               ".trycloudflare.com"
             ]
           },
@@ -82,3 +110,4 @@
     }
   }
 }
+

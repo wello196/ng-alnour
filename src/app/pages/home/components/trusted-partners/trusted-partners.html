@@ -6,18 +6,18 @@
     <!-- Section Heading -->
     <div class="mb-20 max-w-2xl partner-reveal reveal-left">
 
-      <span class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-accent)]">
+      <span i18n class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-accent)]">
         Our Network
       </span>
 
-      <h2 class="mt-4 text-4xl font-bold leading-tight text-[var(--color-primary)] md:text-5xl">
+      <h2 i18n class="mt-4 text-4xl font-bold leading-tight text-[var(--color-primary)] md:text-5xl">
         Strong Relationships.
         <span class="text-[var(--color-accent)]">
           Reliable Partnerships.
         </span>
       </h2>
 
-      <p class="mt-5 text-base leading-7 text-[var(--color-muted)] md:text-lg">
+      <p i18n class="mt-5 text-base leading-7 text-[var(--color-muted)] md:text-lg">
         We work alongside businesses across different industries,
         providing dependable power transmission products and
         building long-term professional relationships.
@@ -25,84 +25,84 @@
 
     </div>
 
-<!-- Partners Timeline -->
-<div class="partners-timeline relative">
+    <!-- Partners Timeline -->
+    <div class="partners-timeline relative">
 
-  <!-- Base line is created through CSS ::before -->
-  <!-- Orange scroll progress -->
-  <div class="partners-timeline-progress"></div>
+      <!-- Base line is created through CSS ::before -->
+      <!-- Orange scroll progress -->
+      <div class="partners-timeline-progress"></div>
 
-  @for (partner of partners(); track partner.id; let i = $index) {
+      @for (partner of partners(); track partner.id; let i = $index) {
 
-    <article class="partner-entry relative grid grid-cols-1 items-center gap-8 py-12 md:grid-cols-[minmax(0,1fr)_64px_minmax(0,1fr)] md:gap-6">
+        <article class="partner-entry relative grid grid-cols-1 items-center gap-8 py-12 md:grid-cols-[minmax(0,1fr)_64px_minmax(0,1fr)] md:gap-6">
 
-      <!-- Left: Company Information -->
-      <div
-        class="partner-copy partner-reveal reveal-left"
-        [style.--reveal-delay]="(i * 120) + 'ms'"
-      >
+          <!-- Left: Company Information -->
+          <div
+            class="partner-copy partner-reveal reveal-left"
+            [style.--reveal-delay]="(i * 120) + 'ms'"
+          >
 
-        <span class="text-xs font-bold tracking-[0.18em] text-[var(--color-accent)]">
-          {{ partner.category }}
-        </span>
+            <span class="text-xs font-bold tracking-[0.18em] text-[var(--color-accent)]">
+              {{ partner.category }}
+            </span>
 
-        <div class="mt-4 flex items-center gap-3">
-          <span class="text-sm font-medium tabular-nums text-[var(--color-steel)]">
-            {{ (i + 1).toString().padStart(2, '0') }}
-          </span>
+            <div class="mt-4 flex items-center gap-3">
+              <span class="text-sm font-medium tabular-nums text-[var(--color-steel)]">
+                {{ (i + 1).toString().padStart(2, '0') }}
+              </span>
 
-          <span class="h-px w-8 bg-[var(--color-border)]"></span>
+              <span class="h-px w-8 bg-[var(--color-border)]"></span>
 
-          <span class="text-xs font-medium uppercase tracking-wider text-[var(--color-muted)]">
-            Our Partner
-          </span>
-        </div>
+              <span i18n class="text-xs font-medium uppercase tracking-wider text-[var(--color-muted)]">
+                Our Partner
+              </span>
+            </div>
 
-        <h3 class="mt-5 text-2xl font-bold leading-tight text-[var(--color-primary)] md:text-3xl">
-          {{ partner.name }}
-        </h3>
+            <h3 class="mt-5 text-2xl font-bold leading-tight text-[var(--color-primary)] md:text-3xl">
+              {{ partner.name }}
+            </h3>
 
-        <p class="mt-4 max-w-lg text-sm leading-7 text-[var(--color-muted)] md:text-base">
-          {{ partner.description }}
-        </p>
+            <p class="mt-4 max-w-lg text-sm leading-7 text-[var(--color-muted)] md:text-base">
+              {{ partner.description }}
+            </p>
 
-      </div>
-
-      <!-- Center Marker -->
-      <div class="partner-marker hidden md:flex">
-        <span></span>
-      </div>
-
-      <!-- Right: Company Image -->
-      <div
-        class="partner-visual partner-reveal reveal-right"
-        [style.--reveal-delay]="(i * 120 + 100) + 'ms'"
-      >
-
-        <div class="partner-image-frame">
-
-          <img
-            [src]="partner.image"
-            [alt]="partner.name"
-            loading="lazy"
-          />
-
-          <div class="partner-image-caption">
-            <span>{{partner.name}}</span>
-            <span>INDUSTRIAL NETWORK</span>
           </div>
 
-        </div>
+          <!-- Center Marker -->
+          <div class="partner-marker hidden md:flex">
+            <span></span>
+          </div>
 
-      </div>
+          <!-- Right: Company Image -->
+          <div
+            class="partner-visual partner-reveal reveal-right"
+            [style.--reveal-delay]="(i * 120 + 100) + 'ms'"
+          >
 
-    </article>
+            <div class="partner-image-frame">
 
-  }
+              <img
+                [src]="partner.image"
+                [alt]="partner.name"
+                loading="lazy"
+              />
 
-</div>
+              <div class="partner-image-caption">
+                <span>{{partner.name}}</span>
+                <span i18n>INDUSTRIAL NETWORK</span>
+              </div>
 
+            </div>
+
+          </div>
+
+        </article>
+
+      }
+
+    </div>
 
   </div>
 
 </section>
+
