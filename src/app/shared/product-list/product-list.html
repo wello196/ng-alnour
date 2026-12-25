@@ -1,12 +1,58 @@
+<div class="mb-8 flex justify-center">
+  <div class="w-full max-w-md">
+    <label
+      for="product-search"
+      class="mb-2 block text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-muted)]"
+    >
+      Find a product
+    </label>
+
+    <div
+      class="group flex items-center gap-3 rounded-xl border border-[var(--color-border)] bg-white px-4 py-3 shadow-sm transition-all duration-300 hover:border-[var(--color-steel)] focus-within:border-[var(--color-primary)] focus-within:ring-4 focus-within:ring-[var(--color-primary)]/10"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="h-5 w-5 shrink-0 text-[var(--color-primary)] transition-colors"
+        aria-hidden="true"
+      >
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="m20 20-4-4"></path>
+      </svg>
+
+      <input
+        id="product-search"
+        type="search"
+        placeholder="Search by product name..."
+        [(ngModel)]="searchTerm"
+        class="min-w-0 flex-1 bg-transparent text-sm text-[var(--color-graphite)] outline-none placeholder:text-[var(--color-steel)]"
+      />
+
+      <span
+        class="hidden border-l border-[var(--color-border)] pl-3 text-xs text-[var(--color-muted)] sm:block"
+      >
+        Search
+      </span>
+    </div>
+  </div>
+</div>
+
 <div class="products-grid">
-
-    @for(product of products();track product.id){
-      <app-product-card
-        [name]="product.name"
-        [image]="product.image"
-        [imageAlt]="product.imageAlt"
-        [description]="product.description"
-      ></app-product-card>
-    }
-
+  @for (product of products() | search: searchTerm(); track product.id) {
+    <app-product-card
+      [name]="product.name"
+      [image]="product.image"
+      [imageAlt]="product.imageAlt"
+      [description]="product.description"
+    ></app-product-card>
+  } @empty {
+    <p class="col-span-full py-10 text-center text-[var(--color-muted)]">
+      No products found.
+    </p>
+  }
 </div>
