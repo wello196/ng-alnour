@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Strongbelt Classic Wrapped",
+    "slug": "strongbelt-classic",
+    "image": "images/v-belts/strongbelt-classic.jpg",
+    "imageAlt": "Klassischer ummantelter Keilriemen",
+    "description": "Klassische Keilriemen – ummantelt. DIN 2215 / ISO 4184."
+  },
+  {
+    "id": 2,
+    "name": "Strongbelt Cursus",
+    "slug": "strongbelt-cursus",
+    "image": "images/v-belts/strongbelt-cursus.jpg",
+    "imageAlt": "Schmaler ummantelter Keilriemen",
+    "description": "Schmalkeilriemen – ummantelt. DIN 7753 / ISO 4184 und RMA/MPTA."
+  },
+  {
+    "id": 3,
+    "name": "Strongbelt Maximum Pluris",
+    "slug": "strongbelt-maximum-pluris",
+    "image": "images/v-belts/strongbelt-maximum-pluris.jpg",
+    "imageAlt": "Flankenoffener, formgezahnter Schmalkeilriemen",
+    "description": "Schmalkeilriemen – flankenoffen, formgezahnt. DIN 7753 / ISO 4184 und RMA/MPTA."
+  },
+  {
+    "id": 4,
+    "name": "Strongbelt Varius",
+    "slug": "strongbelt-varius",
+    "image": "images/v-belts/strongbelt-varius.jpg",
+    "imageAlt": "Breiter flankenoffener, formgezahnter Keilriemen",
+    "description": "Breitkeilriemen – flankenoffen, formgezahnt. DIN 7719 / ISO 1604."
+  },
+  {
+    "id": 5,
+    "name": "Strongbelt Classic",
+    "slug": "strongbelt-classic-open-flanked",
+    "image": "images/v-belts/strongbelt-classic-open-flanked.jpg",
+    "imageAlt": "Klassischer flankenoffener, formgezahnter Keilriemen",
+    "description": "Klassische Keilriemen – flankenoffen, formgezahnt. DIN 2215 / ISO 4184."
+  },
+  {
+    "id": 6,
+    "name": "Strongbelt Robustus",
+    "slug": "strongbelt-robustus",
+    "image": "images/v-belts/strongbelt-robustus.jpg",
+    "imageAlt": "Ummantelter und flankenoffener Kraftkeilriemen",
+    "description": "Kraftkeilriemen – ummantelt und flankenoffen."
+  },
+  {
+    "id": 7,
+    "name": "Strongbelt Forma",
+    "slug": "strongbelt-forma",
+    "image": "images/v-belts/strongbelt-forma.jpg",
+    "imageAlt": "Industrieller Keilrippenriemen",
+    "description": "Keilrippenriemen. DIN 7867 / ISO 9982."
+  }
+]

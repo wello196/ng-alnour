@@ -3,7 +3,7 @@
     "id": 1,
     "name": "ORPEX",
     "slug": "orpex",
-    "image": "/images/coupling-products/orpex.jpg",
+    "image": "images/coupling-products/orpex.jpg",
     "imageAlt": "ORPEX industrial coupling",
     "description": "Fail-safe pin coupling with elastic elements (buffers)."
   },
@@ -11,7 +11,7 @@
     "id": 2,
     "name": "HRC",
     "slug": "hrc",
-    "image": "/images/coupling-products/hrc.jpg",
+    "image": "images/coupling-products/hrc.jpg",
     "imageAlt": "HRC industrial coupling",
     "description": "Fail-safe encapsulated plug-in/claw coupling with elastic element (star)."
   },
@@ -19,7 +19,7 @@
     "id": 3,
     "name": "FLEX",
     "slug": "flex",
-    "image": "/images/coupling-products/flex.jpg",
+    "image": "images/coupling-products/flex.jpg",
     "imageAlt": "FLEX high-flexible tyre coupling",
     "description": "High-flexible tyre coupling."
   },
@@ -27,7 +27,7 @@
     "id": 4,
     "name": "Taper Bushes",
     "slug": "taper-bushes",
-    "image": "/images/pulleys-products/taper-bushes.jpg",
+    "image": "images/pulleys-products/taper-bushes.jpg",
     "imageAlt": "Industrial taper bushes for pulley mounting",
     "description": "Taper locking bushes for secure pulley shaft mounting."
   },
@@ -35,7 +35,7 @@
     "id": 5,
     "name": "Clamping Sets",
     "slug": "clamping-sets",
-    "image": "/images/pulleys-products/clamping-sets.jpg",
+    "image": "images/pulleys-products/clamping-sets.jpg",
     "imageAlt": "Industrial shaft clamping sets",
     "description": "Clamping elements for secure shaft-hub connections."
   }

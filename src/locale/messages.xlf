@@ -2,6 +2,20 @@
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
   <file source-language="en" datatype="plaintext" original="ng2.template">
     <body>
+      <trans-unit id="9209029737201003447" datatype="html">
+        <source>Couplings &amp; Bushes</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/coupling/coupling.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5112453041764766264" datatype="html">
+        <source>Explore our range of reliable industrial couplings and bushes, designed to support efficient mechanical power transmission.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/coupling/coupling.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="1220927178935299849" datatype="html">
         <source> About Al Nour </source>
         <context-group purpose="location">
@@ -739,6 +753,102 @@
           <context context-type="linenumber">92,93</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="6500601267594874985" datatype="html">
+        <source>Pulleys</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/pulleys/pulleys.html</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">103,104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6069206086770322666" datatype="html">
+        <source>Explore our range of high-quality industrial pulleys and mounting components, including V-belt pulleys, timing belt pulleys, taper bushes, and clamping sets, designed for reliable power transmission and efficient drive system performance.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/pulleys/pulleys.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1157906294798717181" datatype="html">
+        <source>Chains &amp; Sprockets</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/sprocket-chain/sprocket-chain.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2293448557349636063" datatype="html">
+        <source>Explore our range of high-quality industrial roller chains and sprockets, engineered to deliver reliable power transmission, durability, and efficient performance across a wide range of industrial applications.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/sprocket-chain/sprocket-chain.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5217234333970773445" datatype="html">
+        <source>Timing Belts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/timing-belts/timing-belts.html</context>
+          <context context-type="linenumber">5,6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">93,94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1084843716834269176" datatype="html">
+        <source>Explore our range of high-performance industrial timing belts, including polyurethane, rubber, and open-ended timing belts, engineered for precise synchronized power transmission and reliable drive performance.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/timing-belts/timing-belts.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6905032237416327897" datatype="html">
+        <source>V-Belts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
+          <context context-type="linenumber">89,90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4330724006666368415" datatype="html">
+        <source>Explore our range of high-quality industrial V-belts, including wrapped, raw-edge, power, and ribbed belts, engineered for reliable power transmission and efficient drive performance.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3255332639392222468" datatype="html">
+        <source> TECHNICAL RESOURCES </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5384540414195788687" datatype="html">
+        <source> Need Technical Specifications? </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2063584532679154018" datatype="html">
+        <source> Explore detailed dimensions, standards, and technical data for our V-Belts range. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">30,31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="478398938991699882" datatype="html">
+        <source>View Technical Information</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/v-belts/v-belts.html</context>
+          <context context-type="linenumber">39,41</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="5112449559885103646" datatype="html">
         <source> Your trusted source for industrial power transmission products. Supporting businesses across Egypt with over 40 years of experience. </source>
         <context-group purpose="location">
@@ -795,32 +905,11 @@
           <context context-type="linenumber">84,85</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6905032237416327897" datatype="html">
-        <source>V-Belts</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
-          <context context-type="linenumber">89,90</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5217234333970773445" datatype="html">
-        <source>Timing Belts</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
-          <context context-type="linenumber">93,94</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="1586898379861580001" datatype="html">
         <source> Chains &amp; Sprockets </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
           <context context-type="linenumber">98</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6500601267594874985" datatype="html">
-        <source>Pulleys</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/footer/footer.html</context>
-          <context context-type="linenumber">103,104</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7371828563940784085" datatype="html">
@@ -946,6 +1035,34 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/header/header.html</context>
           <context context-type="linenumber">178,179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6442640179424938168" datatype="html">
+        <source> Find a product </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/product-list/product-list.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2730664448089100521" datatype="html">
+        <source>Search by product name...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/product-list/product-list.html</context>
+          <context context-type="linenumber">33,34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2212695292809375179" datatype="html">
+        <source> Search </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/product-list/product-list.html</context>
+          <context context-type="linenumber">43,44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4620122946044954572" datatype="html">
+        <source> No products found. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/product-list/product-list.html</context>
+          <context context-type="linenumber">59,60</context>
         </context-group>
       </trans-unit>
     </body>

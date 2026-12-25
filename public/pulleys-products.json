@@ -3,7 +3,7 @@
     "id": 1,
     "name": "V-Belt Pulleys",
     "slug": "v-belt-pulleys",
-    "image": "/images/pulleys-products/v-belt-pulleys.jpg",
+    "image": "images/pulleys-products/v-belt-pulleys.jpg",
     "imageAlt": "Industrial V-belt pulleys",
     "description": "Pulleys designed for reliable V-belt power transmission."
   },
@@ -11,7 +11,7 @@
     "id": 2,
     "name": "WSO V-Belt Pulleys",
     "slug": "wso-v-belt-pulleys",
-    "image": "/images/pulleys-products/wso-v-belt-pulleys.jpg",
+    "image": "images/pulleys-products/wso-v-belt-pulleys.jpg",
     "imageAlt": "WSO industrial V-belt pulleys",
     "description": "WSO pulleys designed for efficient V-belt drives."
   },
@@ -19,7 +19,7 @@
     "id": 3,
     "name": "Timing Belt Pulleys",
     "slug": "timing-belt-pulleys",
-    "image": "/images/pulleys-products/timing-belts-pulleys.jpg",
+    "image": "images/pulleys-products/timing-belts-pulleys.jpg",
     "imageAlt": "Industrial timing belt pulleys",
     "description": "Precision pulleys for synchronized timing belt drives."
   }

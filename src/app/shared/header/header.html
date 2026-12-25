@@ -62,6 +62,16 @@
         </svg>
       </a>
 
+      <!-- Language Switch -->
+      <a
+        [href]="languageSwitchUrl"
+        class="border border-[var(--color-border)] px-3 py-2 text-xs font-bold tracking-wider text-[var(--color-primary)] transition-all duration-300 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
+        [attr.aria-label]="currentLanguage === 'EN' ? 'Switch to German' : 'Switch to English'"
+      >
+         <span>{{ currentLanguage === 'EN' ? '🇩🇪' : '🇬🇧' }}</span>
+  <span>{{ currentLanguage === 'EN' ? 'DE' : 'EN' }}</span>
+      </a>
+
     </div>
 
     <!-- Mobile Menu Toggle -->
@@ -171,6 +181,20 @@
           <path d="M7 17 17 7" />
           <path d="M7 7h10v10" />
         </svg>
+      </a>
+
+      <!-- Mobile Language Switch -->
+      <a
+        [href]="languageSwitchUrl"
+        (click)="isOpen.set(false)"
+        class="flex items-center justify-between border border-[var(--color-border)] px-5 py-4 text-xs font-bold tracking-widest text-[var(--color-primary)] transition-all duration-300 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
+        [attr.aria-label]="currentLanguage === 'EN' ? 'Switch to German' : 'Switch to English'"
+      >
+        <span class="flex items-center gap-3">
+        <span>{{ currentLanguage === 'EN' ? '🇩🇪' : '🇬🇧' }}</span>
+        <span>{{ currentLanguage === 'EN' ? 'Deutsch' : 'English' }}</span>
+        </span>
+        <span>{{ currentLanguage === 'EN' ? 'DE' : 'EN' }}</span>
       </a>
 
       <div class="flex items-center gap-2 pt-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--color-muted)]">
