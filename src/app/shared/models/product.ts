@@ -4,5 +4,5 @@ export interface Product {
   image: string;
   imageAlt: string;
   description:string
-  slug?: string;
+  slug: string;
 }

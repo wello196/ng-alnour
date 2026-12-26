@@ -1,0 +1,267 @@
+
+[
+  {
+    "id": 1,
+    "name": "ORPEX",
+    "image": "images/coupling-products/orpex.jpg",
+    "imageAlt": "ORPEX industrial coupling",
+    "description": "Torsionally flexible pin coupling with robust elastomer buffers for reliable power transmission.",
+    "slug": "orpex",
+    "longDescription": [
+      "The ORPEX coupling is a torsionally flexible, fail-safe pin coupling made of cast iron or steel with elastomer buffers.",
+      "The NBR rubber elements are the heart of the coupling. They transmit torque while compensating for axial, radial and angular shaft misalignments. They also provide effective damping and torsional stiffness.",
+      "The ORPEX compensating coupling features an axially plug-in design. Sizes 105 to 360 consist of a hole part (part 1) and a pin part (part 2). From size 400 onwards, both coupling halves are identical and the bolts are arranged alternately.",
+      "The bolts and rubber buffers are pre-assembled at the factory. For low-maintenance operation, they can be replaced while the coupling remains assembled, without moving or loosening a coupling hub.",
+      "The coupling hubs are supplied as standard for cylindrical finished bores with keyway and set screw, manufactured according to customer specifications. Spigot bores, special bores and profile splines are also available.",
+      "Versions with a brake disc and axial backlash limitation are available on request."
+    ],
+    "technicalTables": [
+      {
+        "title": "Size, bore diameter and maximum nominal torque",
+        "columns": [
+          "Size",
+          "Bore diameter",
+          "Maximum nominal torque"
+        ],
+        "rows": [
+          ["105", "11-38 mm", "200 Nm"],
+          ["125", "11-48 mm", "350 Nm"],
+          ["144", "11-60 mm", "500 Nm"],
+          ["162", "11-65 mm", "750 Nm"],
+          ["178", "11-75 mm", "950 Nm"],
+          ["198", "11-85 mm", "1.300 Nm"],
+          ["228", "11-95 mm", "2.200 Nm"],
+          ["252", "38-110 mm", "2.750 Nm"],
+          ["285", "48-120 mm", "4.300 Nm"],
+          ["320", "55-130 mm", "5.500 Nm"],
+          ["360", "65-140 mm", "7.800 Nm"],
+          ["400", "75-150 mm", "12.500 Nm"],
+          ["450", "85-170 mm", "18.500 Nm"],
+          ["500", "95-190 mm", "25.000 Nm"],
+          ["560", "100-210 mm", "39.000 Nm"],
+          ["630", "100-235 mm", "52.000 Nm"],
+          ["710", "110-250 mm", "84.000 Nm"],
+          ["800", "125-280 mm", "110.000 Nm"],
+          ["900", "140-310 mm", "150.000 Nm"],
+          ["1000", "150-340 mm", "195.000 Nm"],
+          ["1120", "160-400 mm", "270.000 Nm"],
+          ["1250", "180-400 mm", "345.000 Nm"],
+          ["1400", "200-460 mm", "530.000 Nm"],
+          ["1600", "260-510 mm", "750.000 Nm"],
+          ["1800", "320-580 mm", "975.000 Nm"],
+          ["2000", "380-640 mm", "1.300.000 Nm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "HRC",
+    "image": "images/coupling-products/hrc.jpg",
+    "imageAlt": "HRC industrial coupling",
+    "description": "Torsionally flexible, fail-safe enclosed jaw coupling with an elastomer star.",
+    "slug": "hrc",
+    "longDescription": [
+      "The HRC coupling is a torsionally flexible, fail-safe and encapsulated claw coupling made of grey cast iron with an elastomer star.",
+      "The elastomer star is the heart of the coupling. It transmits torque while compensating for axial, radial and angular shaft misalignments. The elastomer core also provides damping and torsional stiffness.",
+      "The HRC shaft coupling is available in two different versions. Type B coupling flanges are standard for cylindrical finished bores with keyway and set screw, manufactured according to customer specifications. Special bores and profile splines are also available on request.",
+      "Types F and H coupling flanges are prepared for the installation of commercially available taper bushes.",
+      "The taper bush system provides a simple, cost-effective and flexible shaft-hub connection. Its internationally standardised sizes allow bore diameter changes to be implemented easily and quickly from stock."
+    ],
+    "technicalTables": [
+      {
+        "title": "HRC B - Size, bore diameter and maximum nominal torque",
+        "columns": [
+          "Size",
+          "Bore diameter",
+          "Maximum nominal torque"
+        ],
+        "rows": [
+          ["70", "11-32 mm", "31 Nm"],
+          ["90", "11-42 mm", "80 Nm"],
+          ["110", "11-55 mm", "160 Nm"],
+          ["130", "22-60 mm", "315 Nm"],
+          ["150", "22-70 mm", "600 Nm"],
+          ["180", "30-80 mm", "950 Nm"],
+          ["230", "47-100 mm", "2.000 Nm"],
+          ["280", "57-115 mm", "3.150 Nm"]
+        ]
+      },
+      {
+        "title": "HRC F/H - Size, taper bush and maximum nominal torque",
+        "columns": [
+          "Size",
+          "Taper bush",
+          "Maximum nominal torque"
+        ],
+        "rows": [
+          ["70", "1008", "31 Nm"],
+          ["90", "1108", "80 Nm"],
+          ["110", "1610", "160 Nm"],
+          ["130", "1610", "315 Nm"],
+          ["150", "2012", "600 Nm"],
+          ["180", "2517", "950 Nm"],
+          ["230", "3020", "2.000 Nm"],
+          ["280", "3525", "3.150 Nm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "FLEX",
+    "image": "images/coupling-products/flex.jpg",
+    "imageAlt": "FLEX high-flexible tyre coupling",
+    "description": "Highly flexible, torsionally backlash-free tyre coupling for demanding shaft connections.",
+    "slug": "flex",
+    "longDescription": [
+      "The FLEX coupling is a highly flexible, torsionally backlash-free tyre coupling with flanges made of steel or grey cast iron and an elastic rubber tyre.",
+      "The elastic tyre with cord insert is the heart of the coupling. It transmits torque without backlash and compensates for large axial, radial and angular shaft misalignments. It is also wear-resistant and requires little maintenance.",
+      "The shaft coupling can be used with standard elastomer tyres made of natural rubber or with tyres made of chloroprene rubber.",
+      "The chloroprene rubber tyre carries the FRAS (Fire Resistant and Anti-Static) marking and is suitable for use in selected hazardous areas (ATEX).",
+      "The FLEX coupling is available in two different versions. Type B coupling flanges are standard for cylindrical finished bores with keyway and set screw, manufactured according to customer specifications. Special bores and profile splines are also available on request.",
+      "Types F and H coupling flanges are prepared for the installation of commercially available taper bushes.",
+      "The taper bush system provides a simple, cost-effective and flexible shaft-hub connection. Its internationally standardised sizes allow bore diameter changes to be implemented easily and quickly from stock."
+    ],
+    "technicalTables": [
+      {
+        "title": "FLEX Flange B - Size, bore diameter and maximum nominal torque",
+        "columns": [
+          "Size",
+          "Bore diameter",
+          "Maximum nominal torque"
+        ],
+        "rows": [
+          ["40", "14-30 mm", "24 Nm"],
+          ["50", "17-38 mm", "66 Nm"],
+          ["60", "20-45 mm", "127 Nm"],
+          ["70", "24-50 mm", "250 Nm"],
+          ["80", "27-60 mm", "375 Nm"],
+          ["90", "30-70 mm", "500 Nm"],
+          ["100", "34-80 mm", "675 Nm"],
+          ["110", "32-90 mm", "875 Nm"],
+          ["120", "40-100 mm", "1.330 Nm"],
+          ["140", "77-130 mm", "2.325 Nm"],
+          ["160", "77-140 mm", "3.770 Nm"],
+          ["180", "77-150 mm", "6.270 Nm"],
+          ["200", "87-150 mm", "9.325 Nm"],
+          ["220", "87-160 mm", "11.600 Nm"],
+          ["250", "87-190 mm", "14.675 Nm"]
+        ]
+      },
+      {
+        "title": "FLEX Flange F/H - Size, taper bush and maximum nominal torque",
+        "columns": [
+          "Size",
+          "Taper bush",
+          "Maximum nominal torque"
+        ],
+        "rows": [
+          ["40", "1008", "24 Nm"],
+          ["50", "1210", "66 Nm"],
+          ["60", "1610", "127 Nm"],
+          ["70", "2012", "250 Nm"],
+          ["80", "2517", "375 Nm"],
+          ["90", "2517", "500 Nm"],
+          ["100", "3020", "675 Nm"],
+          ["110", "3020", "875 Nm"],
+          ["120", "3525", "1.330 Nm"],
+          ["140", "3525", "2.325 Nm"],
+          ["160", "4030", "3.770 Nm"],
+          ["180", "4535", "6.270 Nm"],
+          ["200", "4535", "9.325 Nm"],
+          ["220", "5040", "11.600 Nm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Taper Bushes",
+    "image": "images/pulleys-products/taper-bushes.jpg",
+    "imageAlt": "Industrial taper bushes for pulley mounting",
+    "description": "Taper locking bushes for secure and flexible shaft-hub connections.",
+    "slug": "taper-bushes",
+    "longDescription": [
+      "The taper bush system offers a simple, cost-effective and flexible solution for shaft-hub connections. Internationally standardised taper bush sizes allow bore diameter changes to be implemented easily and quickly from stock.",
+      "Our high-quality taper bushes are manufactured from grey cast iron EN-GJL-200 (formerly GG-20). They are supplied ready for installation with cylindrical metric or imperial bores, keyways according to DIN 6885/1 or BS46, and mounting screws.",
+      "The cone-clamp connection offers a very short installation length compared with conventional keyway connections. Clamping on the shaft provides additional axial securing and also allows low torques to be transmitted without a key."
+    ],
+    "technicalTables": [
+      {
+        "title": "Available sizes and bore diameters",
+        "columns": [
+          "Taper bush size",
+          "Metric bore diameter",
+          "Imperial bore diameter"
+        ],
+        "rows": [
+          ["1008", "10-25 mm", "3/8-1 in"],
+          ["1108", "10-28 mm", "3/8-1 1/8 in"],
+          ["1210", "10-32 mm", "1/2-1 1/4 in"],
+          ["1610", "14-42 mm", "1/2-1 5/8 in"],
+          ["1615", "14-42 mm", "1/2-1 5/8 in"],
+          ["2012", "14-50 mm", "5/8-2 in"],
+          ["2517", "16-65 mm", "3/4-2 1/2 in"],
+          ["3020", "25-75 mm", "1 1/4-3 in"],
+          ["3030", "35-75 mm", "1 1/4-3 in"],
+          ["3525", "35-100 mm", "1 1/2-3 1/2 in"],
+          ["3535", "35-90 mm", "1 1/2-3 1/2 in"],
+          ["4030", "40-115 mm", ""],
+          ["4040", "40-100 mm", "1 3/4-4 in"],
+          ["4535", "55-125 mm", ""],
+          ["4545", "55-110 mm", "2 1/4-4 1/2 in"],
+          ["5040", "70-125 mm", ""],
+          ["5050", "70-125 mm", "3-5 in"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Clamping Sets",
+    "image": "images/pulleys-products/clamping-sets.jpg",
+    "imageAlt": "Industrial shaft clamping sets",
+    "description": "Friction-locked clamping elements for precise and reliable shaft-hub connections.",
+    "slug": "clamping-sets",
+    "longDescription": [
+      "Clamping sets are friction-locked shaft-hub connections designed for the precise fastening of components such as V-belt pulleys, timing belt pulleys, sprockets, couplings and flanges on shafts.",
+      "The frictionally engaged press connection transmits high torques as well as axial and radial loads and bending moments reliably and without play.",
+      "Clamping elements are a cost-effective alternative to conventional wedge, key or shrink connections. They offer very good concentricity properties and are characterised by simple, quick assembly and disassembly, as well as maintenance-free and wear-free operation."
+    ],
+    "technicalTables": [
+      {
+        "title": "Self-centering clamping sets",
+        "columns": [
+          "Type",
+          "Bore diameter",
+          "Torque"
+        ],
+        "rows": [
+          ["BK11/CE08", "25-220 mm", "799-167.805 Nm"],
+          ["BK13/CE05", "19-180 mm", "273-34.866 Nm"],
+          ["BK15/CE16", "14-50 mm", "234-1.620 Nm"],
+          ["BK16/CE07", "19-180 mm", "243-32.057 Nm"],
+          ["BK19/CE14", "24-175 mm", "162-45.000 Nm"],
+          ["BK26/CE11", "15-60 mm", "77-1.379 Nm"],
+          ["BK61/CE17", "10-50 mm", "19-2.019 Nm"],
+          ["BK70/CE04", "19-180 mm", "307-50.418 Nm"],
+          ["BK71/CE06", "19-180 mm", "202-33.417 Nm"],
+          ["BK80/CE02", "8-150 mm", "39-27.305 Nm"]
+        ]
+      },
+      {
+        "title": "Non-self-centering clamping sets",
+        "columns": [
+          "Type",
+          "Bore diameter",
+          "Torque"
+        ],
+        "rows": [
+          ["BK40/CE01", "19-320 mm", "298-264.108 Nm"],
+          ["BK50/CE03", "12-100 mm", "10-3.450 Nm"]
+        ]
+      }
+    ]
+  }
+]

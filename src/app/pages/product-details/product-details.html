@@ -1,0 +1,279 @@
+
+<app-header></app-header>
+<main class="bg-white">
+
+  <!-- Breadcrumb -->
+  <div class="border-b border-[var(--color-border)]">
+    <div class="mx-auto max-w-7xl px-5 py-4 sm:px-8 lg:px-10">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs">
+
+        <a
+          routerLink="/"
+          class="text-[var(--color-muted)] transition-colors hover:text-[var(--color-primary)]"
+          i18n
+        >
+          Home
+        </a>
+
+        <span class="text-[var(--color-steel)]">/</span>
+
+        @switch (category()) {
+          @case ('couplings') {
+            <a [routerLink]="['../']" class="text-[var(--color-muted)] hover:text-[var(--color-primary)]" i18n>
+              Couplings & Bushes
+            </a>
+          }
+          @case ('chains-sprockets') {
+            <a [routerLink]="['../']" class="text-[var(--color-muted)] hover:text-[var(--color-primary)]" i18n>
+              Chains & Sprockets
+            </a>
+          }
+          @case ('pulleys') {
+            <a [routerLink]="['../']" class="text-[var(--color-muted)] hover:text-[var(--color-primary)]" i18n>
+              Pulleys
+            </a>
+          }
+          @case ('v-belts') {
+            <a [routerLink]="['../']" class="text-[var(--color-muted)] hover:text-[var(--color-primary)]" i18n>
+              V-Belts
+            </a>
+          }
+          @case ('timing-belts') {
+            <a [routerLink]="['../']" class="text-[var(--color-muted)] hover:text-[var(--color-primary)]" i18n>
+              Timing Belts
+            </a>
+          }
+        }
+
+        <span class="text-[var(--color-steel)]">/</span>
+
+        <span class="font-semibold text-[var(--color-primary)]">
+          {{ product()?.name }}
+        </span>
+
+      </nav>
+    </div>
+  </div>
+
+  <!-- Product Overview -->
+  <section class="border-b border-[var(--color-border)]">
+    <div class="mx-auto max-w-7xl px-5 py-12 sm:px-8 md:py-16 lg:px-10">
+
+      <div class="grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:gap-20">
+
+        <!-- Product Image -->
+        <div class="flex w-full max-w-[465px] aspect-[465/275] items-center justify-center bg-[#F3F4F5] p-5 sm:p-8">
+          <img
+            [src]="product()?.image"
+            [alt]="product()?.imageAlt || product()?.name"
+            class="h-full w-full object-contain"
+            fetchpriority="high"
+          />
+        </div>
+
+        <!-- Product Information -->
+        <div class="max-w-xl">
+
+          <p class="mb-5 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-accent)]" i18n>
+            Power Transmission Components
+          </p>
+
+          <h1 class="text-3xl font-bold leading-tight tracking-tight text-[var(--color-primary)] sm:text-4xl lg:text-[2.7rem]">
+            {{ product()?.name }}
+          </h1>
+
+          <div class="my-6 h-px w-full bg-[var(--color-border)]"></div>
+
+          <p class="text-base leading-8 text-[var(--color-muted)]">
+            {{ product()?.description }}
+          </p>
+
+          <a
+                [href]="getWhatsAppUrl()"
+                target="_blank"
+                rel="noopener noreferrer"
+                
+            class="mt-8 inline-flex items-center gap-3 bg-[#25D366] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#1DA851]"
+          >
+            <svg
+              class="h-5 w-5"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M12.04 2C6.52 2 2.03 6.49 2.03 12.01c0 1.77.46 3.5 1.34 5.03L2 22l5.09-1.33a10 10 0 0 0 4.95 1.3h.01c5.52 0 10.01-4.49 10.01-10.01A9.95 9.95 0 0 0 19.12 4.9 9.95 9.95 0 0 0 12.04 2Zm0 18.25h-.01a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3.02.79.81-2.94-.2-.31a8.25 8.25 0 0 1-1.27-4.44 8.24 8.24 0 0 1 8.23-8.23 8.2 8.2 0 0 1 5.83 2.42 8.2 8.2 0 0 1 2.41 5.84 8.24 8.24 0 0 1-8.25 8.21Zm4.52-6.17c-.25-.12-1.47-.73-1.7-.81-.23-.08-.39-.12-.55.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.06s.89 2.39 1.01 2.55c.12.17 1.75 2.67 4.24 3.74.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29Z"/>
+            </svg>
+
+            <span i18n>Request a Quotation</span>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Description -->
+  <section class="border-b border-[var(--color-border)]">
+    <div class="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-10 lg:py-16">
+
+      <div class="grid gap-8 lg:grid-cols-[240px_1fr] lg:gap-20">
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-accent)]" i18n>
+            01 / Overview
+          </p>
+
+          <h2 class="mt-3 text-2xl font-bold text-[var(--color-primary)]" i18n>
+            Product Description
+          </h2>
+        </div>
+
+        <div class="max-w-4xl space-y-5 text-sm leading-8 text-[var(--color-muted)] sm:text-base">
+          @for (paragraph of product()?.longDescription ?? []; track $index) {
+            <p>{{ paragraph }}</p>
+          }
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Specifications or Product Features -->
+  @if (product()?.technicalTables?.length || product()?.features?.length) {
+    <section class="bg-[var(--color-background)]">
+      <div class="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-10 lg:py-16">
+
+        <!-- Technical Tables -->
+        @if (product()?.technicalTables?.length) {
+
+          <div class="grid gap-8 lg:grid-cols-[240px_1fr] lg:gap-20">
+
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-accent)]" i18n>
+                02 / Specifications
+              </p>
+
+              <h2 class="mt-3 text-2xl font-bold text-[var(--color-primary)]" i18n>
+                Technical Data
+              </h2>
+
+              <p class="mt-4 text-sm leading-7 text-[var(--color-muted)]" i18n>
+                Technical dimensions and available product configurations.
+              </p>
+            </div>
+
+            <div class="space-y-10">
+              @for (table of product()?.technicalTables ?? []; track $index) {
+
+                <div>
+                  <h3 class="mb-4 border-b border-[var(--color-border)] pb-3 text-base font-semibold text-[var(--color-graphite)]">
+                    {{ table.title }}
+                  </h3>
+
+                  <div class="overflow-x-auto border border-[var(--color-border)] bg-white">
+                    <table class="w-full min-w-[480px] border-collapse text-left">
+
+                      <thead>
+                        <tr class="border-b-2 border-[var(--color-accent)] bg-[#EDF0F2]">
+                          @for (column of table.columns; track $index) {
+                            <th class="px-5 py-4 text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
+                              {{ column }}
+                            </th>
+                          }
+                        </tr>
+                      </thead>
+
+                      <tbody class="text-sm text-[var(--color-graphite)]">
+                        @for (row of table.rows; track $index) {
+                          <tr class="border-b border-[var(--color-border)] last:border-b-0 even:bg-[#F8F9FA]">
+                            @for (cell of row; track $index) {
+                              <td class="px-5 py-4">
+                                {{ cell }}
+                              </td>
+                            }
+                          </tr>
+                        }
+                      </tbody>
+
+                    </table>
+                  </div>
+                </div>
+
+              }
+            </div>
+
+          </div>
+
+        } @else if (product()?.features?.length) {
+
+          <!-- Product Features -->
+          <div class="grid gap-8 lg:grid-cols-[240px_1fr] lg:gap-20">
+
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-accent)]" i18n>
+                02 / Features
+              </p>
+
+              <h2 class="mt-3 text-2xl font-bold text-[var(--color-primary)]" i18n>
+                Product Features
+              </h2>
+            </div>
+
+            <ul class="divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
+              @for (feature of product()?.features ?? []; track $index) {
+                <li class="flex items-start gap-4 py-5 text-sm leading-7 text-[var(--color-graphite)]">
+                  <span class="mt-2 h-2 w-2 shrink-0 bg-[var(--color-accent)]"></span>
+                  <span>{{ feature }}</span>
+                </li>
+              }
+            </ul>
+
+          </div>
+
+        }
+
+      </div>
+    </section>
+  }
+
+  <!-- Contact Section -->
+  <section class="bg-[var(--color-primary)]">
+    <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-7 px-5 py-12 sm:px-8 md:flex-row md:items-center lg:px-10">
+
+      <div class="max-w-2xl">
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#F6A16F]" i18n>
+          Al Nour Industrial
+        </p>
+
+        <h2 class="text-xl font-bold text-white sm:text-2xl" i18n>
+          Need more information about this product?
+        </h2>
+
+        <p class="mt-3 text-sm leading-7 text-white/75" i18n>
+          Contact our team for product details, availability and technical support.
+        </p>
+      </div>
+
+      <a
+                [href]="getWhatsAppUrl()"
+                target="_blank"
+                rel="noopener noreferrer"
+                
+            class="mt-8 inline-flex items-center gap-3 bg-[#25D366] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#1DA851]"
+          >
+            <svg
+              class="h-5 w-5"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M12.04 2C6.52 2 2.03 6.49 2.03 12.01c0 1.77.46 3.5 1.34 5.03L2 22l5.09-1.33a10 10 0 0 0 4.95 1.3h.01c5.52 0 10.01-4.49 10.01-10.01A9.95 9.95 0 0 0 19.12 4.9 9.95 9.95 0 0 0 12.04 2Zm0 18.25h-.01a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3.02.79.81-2.94-.2-.31a8.25 8.25 0 0 1-1.27-4.44 8.24 8.24 0 0 1 8.23-8.23 8.2 8.2 0 0 1 5.83 2.42 8.2 8.2 0 0 1 2.41 5.84 8.24 8.24 0 0 1-8.25 8.21Zm4.52-6.17c-.25-.12-1.47-.73-1.7-.81-.23-.08-.39-.12-.55.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.06s.89 2.39 1.01 2.55c.12.17 1.75 2.67 4.24 3.74.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29Z"/>
+            </svg>
+
+            <span i18n>Request a Quotation</span>
+          </a>
+
+    </div>
+  </section>
+
+</main>

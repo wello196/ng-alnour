@@ -1,0 +1,245 @@
+
+[
+  {
+    "id": 1,
+    "name": "Strongbelt Classic Wrapped",
+    "slug": "strongbelt-classic",
+    "image": "images/v-belts/strongbelt-classic.jpg",
+    "imageAlt": "Classic wrapped V-belt",
+    "description": "Classic V-belts – wrapped. DIN 2215 / ISO 4184.",
+    "longDescription": [
+      "Strongbelt classis is a classic wrapped V-belt with traditional profiles according to DIN 2215 / ISO 4184. Its low-stretch tension member provides reliable performance across a wide range of industrial applications.",
+      "All wrapped Strongbelt classis V-belts are marked with L = equal length. Belts with the same nominal length can be combined in sets without individual measurement or special set codes. This simplifies stock management and helps reduce operating costs."
+    ],
+    "features": [
+      "Low-stretch tension member.",
+      "Classic wrapped V-belt construction.",
+      "L = equal length marking.",
+      "Belts of the same nominal length can be combined without measuring or special set bundling.",
+      "Suitable for a wide range of industrial drive applications."
+    ],
+    "technicalTables": [
+      {
+        "title": "Sections and lengths",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["5", "200 - 610 mm"],
+          ["Y/6", "295 - 865 mm"],
+          ["8", "335 - 1270 mm"],
+          ["Z/10", "335 - 1270 mm"],
+          ["A/13", "437 - 5030 mm"],
+          ["B/17", "610 - 7660 mm"],
+          ["20", "950 - 6050 mm"],
+          ["C/22", "1148 - 9202 mm"],
+          ["25", "1460 - 9060 mm"],
+          ["D/32", "2075 - 12267 mm"],
+          ["E/40", "3080 - 12580 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Strongbelt Cursus",
+    "slug": "strongbelt-cursus",
+    "image": "images/v-belts/strongbelt-cursus.jpg",
+    "imageAlt": "Narrow wrapped V-belt",
+    "description": "Narrow V-belts – wrapped. DIN 7753 / ISO 4184 and RMA/MPTA.",
+    "longDescription": [
+      "Strongbelt cursus is a high-performance wrapped narrow V-belt with a low-stretch tension member. Developed from the classic V-belt design, it offers considerably higher performance and is designed to meet the increased demands of mechanical engineering.",
+      "All wrapped Strongbelt cursus narrow V-belts are marked with L = equal length. Belts with the same nominal length can be combined in sets without individual measurement or special set codes. This simplifies stock management and helps reduce operating costs."
+    ],
+    "features": [
+      "High-performance narrow V-belt construction.",
+      "Low-stretch tension member.",
+      "Designed for demanding mechanical engineering applications.",
+      "L = equal length marking.",
+      "Belts of the same nominal length can be combined without measuring or special set bundling."
+    ],
+    "technicalTables": [
+      {
+        "title": "Sections and lengths",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["SPZ", "487 - 3550 mm"],
+          ["SPA", "732 - 4500 mm"],
+          ["SPB", "1250 - 8000 mm"],
+          ["SPC", "2000 - 12500 mm"],
+          ["3V/9N", "635 - 3556 mm"],
+          ["5V/15N", "1270 - 9017 mm"],
+          ["8V/25N", "2540 - 12700 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Strongbelt Maximum Pluris",
+    "slug": "strongbelt-maximum-pluris",
+    "image": "images/v-belts/strongbelt-maximum-pluris.jpg",
+    "imageAlt": "Open-flank shaped-tooth wedge belt",
+    "description": "Wedge belt – open flank, shaped teeth. DIN 7753 / ISO 4184 and RMA/MPTA.",
+    "longDescription": [
+      "Strongbelt maximum pluris is a high-performance raw-edge, moulded-cogged wedge belt. Its combination of an extremely low-stretch tension cord, highly abrasion-resistant chloroprene rubber with incorporated transverse fibres, and carefully designed moulded cogs provides versatile operating possibilities across different branches of mechanical engineering."
+    ],
+    "features": [
+      "Raw-edge, moulded-cogged construction.",
+      "Extremely low-stretch tension cord.",
+      "Highly abrasion-resistant chloroprene rubber compound.",
+      "Incorporated transverse fibres for increased transverse stiffness.",
+      "Designed for demanding industrial drive applications."
+    ],
+    "technicalTables": [
+      {
+        "title": "Sections and lengths",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["XPZ", "587 - 3550 mm"],
+          ["XPA", "707 - 3550 mm"],
+          ["XPB", "1250 - 5000 mm"],
+          ["XPC", "2000 - 5000 mm"],
+          ["Strongbelt maximum", "On request"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Strongbelt Varius",
+    "slug": "strongbelt-varius",
+    "image": "images/v-belts/strongbelt-varius.jpg",
+    "imageAlt": "Wide open-flank shaped-tooth V-belt",
+    "description": "Wide V-belts – open flank, shaped teeth. DIN 7719 / ISO 1604.",
+    "longDescription": [
+      "Strongbelt varius is an open-flanked, moulded-cogged wide V-belt made from a polychloroprene rubber compound. Its high transverse stiffness is combined with flexibility to meet the requirements of demanding drive applications."
+    ],
+    "features": [
+      "Open-flanked, moulded-cogged construction.",
+      "Polychloroprene rubber compound.",
+      "High transverse stiffness without sacrificing flexibility.",
+      "Additional dimensions available on request."
+    ],
+    "technicalTables": [
+      {
+        "title": "Dimensions",
+        "columns": ["Parameter", "Specification"],
+        "rows": [
+          ["Width", "From 10 to approximately 85 mm"],
+          ["Height", "From 5 to approximately 30 mm"],
+          ["Inside length", "From 550 to approximately 3500 mm"],
+          ["Angles", "22° to 42°"],
+          ["Special dimensions", "Manufactured on request"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Strongbelt Classic",
+    "slug": "strongbelt-classic-open-flanked",
+    "image": "images/v-belts/strongbelt-classic-open-flanked.jpg",
+    "imageAlt": "Classic open-flanked form-toothed V-belt",
+    "description": "Classic V-belts – open-flanked, form-toothed. DIN 2215 / ISO 4184.",
+    "longDescription": [
+      "The open-flanked Strongbelt classic V-belt features traditional profiles according to DIN 2215 / ISO 4184. Its excellent bending flexibility allows operation with extremely small pulley diameters.",
+      "The product range includes multiple profiles and lengths. Additional dimensions are available on request."
+    ],
+    "features": [
+      "Open-flanked, moulded-cogged construction.",
+      "Classic profiles according to DIN 2215 / ISO 4184.",
+      "Excellent bending flexibility.",
+      "Suitable for drives with extremely small pulley diameters.",
+      "Additional dimensions available on request."
+    ],
+    "technicalTables": [
+      {
+        "title": "Dimensions",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["X10/ZX", "597 - 1522 mm"],
+          ["X13/AX", "590 - 3380 mm"],
+          ["X17/BX", "610 - 3190 mm"],
+          ["X22/CX", "1058 - 3408 mm"],
+          ["Additional dimensions", "Available on request"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Strongbelt Robustus",
+    "slug": "strongbelt-robustus",
+    "image": "images/v-belts/strongbelt-robustus.jpg",
+    "imageAlt": "Covered and raw-flanked power belt",
+    "description": "Power belts – covered and raw-flanked.",
+    "longDescription": [
+      "Strongbelt rubustus power belts consist of multiple V-belts of equal length connected by a common top surface. This compact construction, also known as a joined V-belt, combines the characteristics of individual belts into one integrated drive product.",
+      "Depending on the application, power belts are available with two, three, four or five ribs. Versions with more than five ribs can also be supplied on request. When several power belts are used in one drive, matched set combinations are required.",
+      "The top surface can also be equipped with special coverings to meet specific application requirements."
+    ],
+    "features": [
+      "Joined V-belt construction with a common top surface.",
+      "Available with two, three, four or five ribs.",
+      "More than five ribs available on request.",
+      "Special top-surface coverings available.",
+      "Antistatic properties according to ISO 1813 (edge).",
+      "Temperature range: -40°C to +70°C.",
+      "Matched set combinations required when several power belts are used in one drive."
+    ],
+    "technicalTables": [
+      {
+        "title": "Sections and lengths",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["3V/9J", "50 - 140 inch / 1270 - 3556 mm"],
+          ["5V/15J", "56 - 355 inch / 422 - 9017 mm"],
+          ["8V/25J", "100 - 475 inch / 2540 - 12065 mm"],
+          ["SPZ", "1250 - 3550 mm"],
+          ["SPA", "1250 - 4500 mm"],
+          ["SPB", "2000 - 8000 mm"],
+          ["SPC", "3000 - 12500 mm"],
+          ["A/HA", "1200 - 4750 mm"],
+          ["B/HB", "1200 - 5600 mm"],
+          ["C/HC", "2286 - 6300 mm"],
+          ["D/HD", "2500 - 17891 mm"],
+          ["E/HE", "3000 - 12657 mm"],
+          ["3VX", "50 - 140 inch"],
+          ["9JX", "1270 - 3556 mm"],
+          ["5VX", "50 - 140 inch"],
+          ["15JX", "1270 - 3556 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Strongbelt Forma",
+    "slug": "strongbelt-forma",
+    "image": "images/v-belts/strongbelt-forma.jpg",
+    "imageAlt": "Industrial ribbed belt",
+    "description": "Ribbed belts. DIN 7867 / ISO 9982.",
+    "longDescription": [
+      "Strongbelt forma V-ribbed belts according to DIN 7867 / ISO 9982 combine the high flexibility of a flat belt with the strong power transmission characteristics of a V-belt.",
+      "Their design makes them suitable for operation with idler pulleys and for drives requiring high speeds and small pulley diameters."
+    ],
+    "features": [
+      "Combines flat-belt flexibility with V-belt power transmission.",
+      "Suitable for operation with idler pulleys.",
+      "Designed for high-speed drives.",
+      "Suitable for applications with small pulley diameters."
+    ],
+    "technicalTables": [
+      {
+        "title": "Sections and lengths",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["PH", "698 - 2155 mm"],
+          ["PJ", "280 - 2489 mm"],
+          ["PK", "630 - 2845 mm"],
+          ["PL", "335 - 1270 mm"],
+          ["PM", "2286 - 15266 mm"]
+        ]
+      }
+    ]
+  }
+]

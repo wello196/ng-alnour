@@ -601,6 +601,74 @@
         <target>Technische Informationen ansehen</target>
       </trans-unit>
 
+      <trans-unit id="8364309938383915497" datatype="html">
+        <source> Home </source>
+        <target> Startseite </target>
+      </trans-unit>
+      <trans-unit id="8739575372225205147" datatype="html">
+        <source> Power Transmission Components </source>
+        <target> Komponenten der Antriebstechnik </target>
+      </trans-unit>
+      <trans-unit id="7857424738804341922" datatype="html">
+        <source>Request a Quotation</source>
+        <target>Angebot und weitere Informationen anfordern</target>
+      </trans-unit>
+      <trans-unit id="1190621614449157209" datatype="html">
+        <source> 01 / Overview </source>
+        <target> 01 / Überblick </target>
+      </trans-unit>
+      <trans-unit id="2886022479350272159" datatype="html">
+        <source> Product Description </source>
+        <target> Produktbeschreibung </target>
+      </trans-unit>
+      <trans-unit id="7316671228726561300" datatype="html">
+        <source> Al Nour Industrial </source>
+        <target> Al Nour Industrie </target>
+      </trans-unit>
+      <trans-unit id="1096536838791427333" datatype="html">
+        <source> Need more information about this product? </source>
+        <target> Benötigen Sie weitere Informationen zu diesem Produkt? </target>
+      </trans-unit>
+      <trans-unit id="6520964846221394121" datatype="html">
+        <source> Contact our team for product details, availability and technical support. </source>
+        <target> Kontaktieren Sie unser Team für Produktdetails, Verfügbarkeit und technischen Support. </target>
+      </trans-unit>
+      <trans-unit id="6192063613407417546" datatype="html">
+        <source> Pulleys </source>
+        <target> Riemenscheiben </target>
+      </trans-unit>
+      <trans-unit id="1393232837584266179" datatype="html">
+        <source> V-Belts </source>
+        <target> Keilriemen </target>
+      </trans-unit>
+      <trans-unit id="4205385079713041996" datatype="html">
+        <source> Timing Belts </source>
+        <target> Zahnriemen </target>
+      </trans-unit>
+      <trans-unit id="1003249275919684162" datatype="html">
+        <source> 02 / Specifications </source>
+        <target> 02 / Spezifikationen </target>
+      </trans-unit>
+      <trans-unit id="1255368093333019126" datatype="html">
+        <source> Technical Data </source>
+        <target> Technische Daten </target>
+      </trans-unit>
+      <trans-unit id="544687685553906564" datatype="html">
+        <source> Technical dimensions and available product configurations. </source>
+        <target> Technische Abmessungen und verfügbare Produktkonfigurationen. </target>
+      </trans-unit>
+      <trans-unit id="4924028861119524991" datatype="html">
+        <source> 02 / Features </source>
+        <target> 02 / Merkmale </target>
+      </trans-unit>
+      <trans-unit id="4684788482479248656" datatype="html">
+        <source> Product Features </source>
+        <target> Produkteigenschaften </target>
+      </trans-unit>
+      <trans-unit id="6648052035107528237" datatype="html">
+        <source> View Details <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg ...&gt;" /><x id="START_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;path d=&quot;M7 17 17 7&quot; /&gt;" /><x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;/path&gt;" /><x id="START_TAG__SVG_PATH_1" ctype="x-_svg_path_1" equiv-text="&lt;path d=&quot;M7 7h10v10&quot; /&gt;" /><x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path_1" equiv-text="&lt;/path&gt;" /><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;" /></source>
+        <target> Details ansehen <x id="START_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;svg ...&gt;" /><x id="START_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;path d=&quot;M7 17 17 7&quot; /&gt;" /><x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path" equiv-text="&lt;/path&gt;" /><x id="START_TAG__SVG_PATH_1" ctype="x-_svg_path_1" equiv-text="&lt;path d=&quot;M7 7h10v10&quot; /&gt;" /><x id="CLOSE_TAG__SVG_PATH" ctype="x-_svg_path_1" equiv-text="&lt;/path&gt;" /><x id="CLOSE_TAG__SVG_SVG" ctype="x-_svg_svg" equiv-text="&lt;/svg&gt;" /></target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

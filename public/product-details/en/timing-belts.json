@@ -1,0 +1,248 @@
+
+[
+  {
+    "id": 1,
+    "name": "Strongbelt Impuls",
+    "slug": "strongbelt-impuls",
+    "image": "images/timing-belts/strongbelt-impuls.jpg",
+    "imageAlt": "Strongbelt Impuls polyurethane timing belt",
+    "description": "Standard high-performance timing belts for metric (ISO 17396) and inch (ISO 5296) pulleys.",
+    "longDescription": [
+      "Strongbelt impuls is a standard timing belt made of abrasion-resistant polyurethane with a steel tension member.",
+      "Good oil resistance is one of its basic characteristics. The belt also offers a certain level of resistance to acids and alkaline solutions.",
+      "Depending on the application, Strongbelt impuls can optionally be equipped with tension members made of highly flexible steel, stainless steel, aramid or polyester."
+    ],
+    "features": [
+      "Abrasion-resistant polyurethane construction.",
+      "Steel tension member as standard.",
+      "Good oil resistance.",
+      "Resistance to acids and alkaline solutions.",
+      "Optional tension members made of highly flexible steel, stainless steel, aramid or polyester."
+    ],
+    "technicalTables": [
+      {
+        "title": "Sections and lengths",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["T2.5", "107.5 - 950 mm"],
+          ["T5", "150 - 1440 mm"],
+          ["T10", "260 - 2250 mm"],
+          ["AT3", "150 - 714 mm"],
+          ["AT5", "200 - 1500 mm"],
+          ["AT10", "500 - 1940 mm"],
+          ["DT5", "150 - 1100 mm"],
+          ["DT10", "260 - 1880 mm"],
+          ["MXL", "60.96 - 812.80 mm"],
+          ["XL", "152.40 - 1701.80 mm"],
+          ["L", "314.33 - 1524.00 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Strongbelt Fortis",
+    "slug": "strongbelt-fortis",
+    "image": "images/timing-belts/strongbelt-fortis.jpg",
+    "imageAlt": "Strongbelt Fortis reinforced heavy-duty timing belt",
+    "description": "Reinforced heavy-duty timing belts for metric toothed pulleys (ISO 17396).",
+    "longDescription": [
+      "Strongbelt fortis is a high-performance timing belt made of abrasion-resistant polyurethane with a steel tension member.",
+      "Its further developed polyurethane compound provides a performance increase of up to 30% compared with standard polyurethane timing belts.",
+      "Good oil resistance is one of its basic characteristics. The belt also offers a certain level of resistance to acids and alkaline solutions."
+    ],
+    "features": [
+      "High-performance polyurethane construction.",
+      "Abrasion-resistant material.",
+      "Steel tension member.",
+      "Performance increase of up to 30% through an improved polyurethane compound.",
+      "Good oil resistance.",
+      "Resistance to acids and alkaline solutions."
+    ],
+    "technicalTables": [
+      {
+        "title": "Dimensions",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["T2.5", "107.50 - 950 mm"],
+          ["T5", "150 - 1440 mm"],
+          ["T10", "260 - 2250 mm"],
+          ["AT3", "150 - 714 mm"],
+          ["AT5", "200 - 1500 mm"],
+          ["AT10", "500 - 1940 mm"],
+          ["DT5", "150 - 1100 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Strongbelt Motus",
+    "slug": "strongbelt-motus",
+    "image": "images/timing-belts/strongbelt-motus.jpg",
+    "imageAlt": "Strongbelt Motus rubber timing belt",
+    "description": "High-performance rubber timing belts compatible with HTD and RPP pulleys.",
+    "longDescription": [
+      "Strongbelt motus is a standard timing belt made of chloroprene rubber with a glass-fibre tension member and protective fabric on the tooth side. This construction supports efficient power transmission and smooth running.",
+      "Its optimised tooth profile reduces operating noise and enables universal use with HTD and RPP timing belt pulleys."
+    ],
+    "features": [
+      "Chloroprene rubber construction.",
+      "Glass-fibre tension member.",
+      "Protective fabric on the tooth side.",
+      "Optimised tooth profile for reduced operating noise.",
+      "Compatible with HTD and RPP timing belt pulleys.",
+      "Designed for efficient operation and smooth running."
+    ],
+    "technicalTables": [
+      {
+        "title": "Sections and lengths",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["3M", "111 - 1863 mm"],
+          ["5M", "120 - 2525 mm"],
+          ["8M", "288 - 4400 mm"],
+          ["14M", "966 - 4578 mm"],
+          ["D5M", "565 - 1200 mm"],
+          ["D8M", "600 - 3600 mm"],
+          ["D14M", "1190 - 4578 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Strongbelt Premium",
+    "slug": "strongbelt-premium",
+    "image": "images/timing-belts/strongbelt-premium.jpg",
+    "imageAlt": "Strongbelt Premium reinforced rubber timing belt",
+    "description": "Reinforced heavy-duty rubber timing belts compatible with HTD and RPP pulleys.",
+    "longDescription": [
+      "Strongbelt premium is a reinforced high-performance timing belt made of chloroprene rubber with a glass-fibre tension member and protective fabric on the tooth side. Its construction supports efficient power transmission and smooth running.",
+      "Improved material combinations provide almost twice the performance of Strongbelt motus. The belt has been specifically developed for high loads and high-speed drives.",
+      "Its optimised tooth profile reduces operating noise and enables universal use with HTD and RPP timing belt pulleys."
+    ],
+    "features": [
+      "Reinforced chloroprene rubber construction.",
+      "Glass-fibre tension member.",
+      "Protective fabric on the tooth side.",
+      "Almost twice the performance of Strongbelt motus through improved material combinations.",
+      "Designed for high loads and high-speed drives.",
+      "Optimised tooth profile for reduced operating noise.",
+      "Compatible with HTD and RPP timing belt pulleys."
+    ],
+    "technicalTables": [
+      {
+        "title": "Sections and lengths",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["3MHP", "111 - 1692 mm"],
+          ["5MHP", "180 - 2525 mm"],
+          ["8MHP", "288 - 3600 mm"],
+          ["14MHP", "966 - 4578 mm"],
+          ["D8MHP", "1120 - 3600 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Strongbelt STD",
+    "slug": "strongbelt-std",
+    "image": "images/timing-belts/strongbelt-std.jpg",
+    "imageAlt": "Strongbelt STD toothed timing belt",
+    "description": "Powerful toothed timing belts designed for STD pulleys.",
+    "longDescription": [
+      "Strongbelt STD is a standard timing belt made of chloroprene rubber with a fibreglass tension member and protective fabric on the tooth side.",
+      "This construction supports efficient power transmission and smooth running in industrial drive applications."
+    ],
+    "features": [
+      "Chloroprene rubber construction.",
+      "Fibreglass tension member.",
+      "Protective fabric on the tooth side.",
+      "Designed for efficient operation and smooth running."
+    ],
+    "technicalTables": [
+      {
+        "title": "Dimensions",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["S5M", "375 - 2000 mm"],
+          ["S8M", "440 - 3200 mm"],
+          ["S14M", "1400 - 5012 mm"],
+          ["DS8M", "720 - 2600 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Strongbelt Inch",
+    "slug": "strongbelt-inch",
+    "image": "images/timing-belts/strongbelt-inch.jpg",
+    "imageAlt": "Strongbelt Inch timing belt",
+    "description": "Efficient inch-pitch timing belts compliant with ISO 5296.",
+    "longDescription": [
+      "Strongbelt inch is a toothed timing belt with profiles according to ISO 5296. It is made of chloroprene rubber with a glass-fibre tension member and protective fabric on the tooth side.",
+      "This construction supports efficient power transmission and smooth running in industrial applications."
+    ],
+    "features": [
+      "Chloroprene rubber construction.",
+      "Glass-fibre tension member.",
+      "Protective fabric on the tooth side.",
+      "Profiles according to ISO 5296.",
+      "Designed for efficient operation and smooth running."
+    ],
+    "technicalTables": [
+      {
+        "title": "Dimensions",
+        "columns": ["Profile", "Length range"],
+        "rows": [
+          ["MXL", "2.64 - 40.4 in"],
+          ["XL", "6 - 63 in"],
+          ["L", "10.88 - 81.7 in"],
+          ["H", "23 - 170 in"],
+          ["XH", "50.75 - 175 in"],
+          ["XXH", "70 - 180 in"],
+          ["DXL", "15 - 31 in"],
+          ["DL", "18.75 - 60 in"],
+          ["DH", "24 - 170 in"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Open-ended Timing Belt",
+    "slug": "open-ended-timing-belt",
+    "image": "images/timing-belts/open-ended-timing-belt.jpg",
+    "imageAlt": "Open-ended linear timing belt",
+    "description": "Linear toothed timing belts supplied by the metre, compatible with HTD and RPP pulleys.",
+    "longDescription": [
+      "Strongbelt linear timing belts are open-ended timing belts made of chloroprene rubber with a glass-fibre tension member. They are manufactured from spiral-cut coils and supplied as continuous lengths.",
+      "Their optimised tooth profile enables universal use with HTD and RPP timing belt pulleys."
+    ],
+    "features": [
+      "Chloroprene rubber construction.",
+      "Glass-fibre tension member.",
+      "Manufactured from spiral-cut coils.",
+      "Supplied in rolls of 30 metres.",
+      "Optimised tooth profile.",
+      "Compatible with HTD and RPP timing belt pulleys."
+    ],
+    "technicalTables": [
+      {
+        "title": "Available profiles",
+        "columns": ["Profile", "Supply length"],
+        "rows": [
+          ["3M", "Rolls of 30 m"],
+          ["5M", "Rolls of 30 m"],
+          ["8M", "Rolls of 30 m"],
+          ["3MHP", "Rolls of 30 m"],
+          ["5MHP", "Rolls of 30 m"],
+          ["8MHP", "Rolls of 30 m"]
+        ]
+      }
+    ]
+  }
+]

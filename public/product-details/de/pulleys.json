@@ -1,0 +1,104 @@
+
+[
+  {
+    "id": 1,
+    "name": "Keilriemenscheiben",
+    "slug": "v-belt-pulleys",
+    "image": "images/pulleys-products/v-belt-pulleys.jpg",
+    "imageAlt": "Industrielle Keilriemenscheiben",
+    "description": "Riemenscheiben für eine zuverlässige Kraftübertragung mit Keilriemen.",
+    "longDescription": [
+      "Unsere hochwertigen Keilriemenscheiben werden aus Grauguss EN-GJL-200 (früher GG-20) gemäß DIN 2211/2217 oder ISO 4183 gefertigt und sind sowohl für zylindrische Bohrungen als auch für Taper-Spannbuchsen erhältlich.",
+      "Das Taper-Buchsen-System bietet eine einfache, kostengünstige und flexible Variante der Welle-Nabe-Verbindung. Dank der international standardisierten Größen der Taper-Spannbuchsen können Änderungen der Bohrungsdurchmesser einfach und schnell ab Lager umgesetzt werden.",
+      "Alle unsere Keilriemenscheiben werden standardmäßig gemäß DIN ISO 21940 (früher DIN ISO 1940) mit einer Auswuchtgüte von mindestens G16 ausgewuchtet. Für hohe Drehzahlen oder besondere Anforderungen können die Scheiben auf Anfrage auch mit höheren Auswuchtgüten wie G6.3 oder G2.5 ausgewuchtet werden."
+    ],
+    "technicalTables": [
+      {
+        "title": "Für Taper-Spannbuchsen",
+        "columns": ["Profil", "Von", "Bis"],
+        "rows": [
+          ["TB SPZ/10", "Ø50x1", "Ø630x6"],
+          ["TB SPA/13", "Ø63x1", "Ø630x5"],
+          ["TB SPA/17", "Ø100x1", "Ø1250x8"],
+          ["TB SPC/22", "Ø200x1", "Ø1250x12"]
+        ]
+      },
+      {
+        "title": "Für zylindrische Bohrung",
+        "columns": ["Profil", "Von", "Bis"],
+        "rows": [
+          ["SPZ/10", "Ø45x1", "Ø355x3"],
+          ["SPA/13", "Ø50x1", "Ø560x5"],
+          ["SPB/17", "Ø56x1", "Ø630x6"],
+          ["SPC/22", "Ø180x1", "Ø630x6"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "WSO-Keilriemenscheiben",
+    "slug": "wso-v-belt-pulleys",
+    "image": "images/pulleys-products/wso-v-belt-pulleys.jpg",
+    "imageAlt": "Industrielle WSO-Keilriemenscheiben",
+    "description": "WSO-Riemenscheiben für effiziente Keilriemenantriebe.",
+    "longDescription": [
+      "WSO steht für Weight – Stress – Optimised (Gewicht – Belastung – Optimiert). Die WSO-Keilriemenscheibe wurde speziell für Hochleistungsantriebe und anspruchsvolle Anwendungen entwickelt und optimiert. Unsere Konstruktions- und Berechnungskompetenz ermöglicht optimale Lösungen.",
+      "In Kombination mit der Konstruktion und dem hochwertigen Gusseisen EN-GJS-500-7 (GGG-50) ist eine Gewichtsreduzierung von bis zu 50 % gegenüber vergleichbaren Riemenscheiben dieser Leistungsklasse möglich.",
+      "Die patentierte, FEM-bionisch optimierte Speichenstruktur sorgt für eine optimale Spannungsverteilung der wirkenden Kräfte innerhalb der Keilriemenscheibe. Darüber hinaus ermöglicht diese spezielle Konstruktion den Einsatz unabhängig von der Drehrichtung.",
+      "Mit unseren Konstruktions- und Berechnungsmöglichkeiten bieten wir individuelle, anwendungsoptimierte Lösungen nach Kundenspezifikation."
+    ],
+    "features": [
+      "Bis zu 50 % Gewichtsersparnis gegenüber Standardausführungen",
+      "Alle gängigen Keilriemenscheibenprofile",
+      "Hochwertige, verschleißfeste Werkstoffe",
+      "FEM-bionisch optimierte Speichenstruktur"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Zahnriemenscheiben",
+    "slug": "timing-belt-pulleys",
+    "image": "images/pulleys-products/timing-belts-pulleys.jpg",
+    "imageAlt": "Industrielle Zahnriemenscheiben",
+    "description": "Präzisionsriemenscheiben für synchronisierte Zahnriemenantriebe.",
+    "longDescription": [
+      "Unsere hochwertigen Zahnriemenscheiben werden gemäß ISO 13050, DIN/ISO 5294 oder ISO 17396 aus Stahl, Grauguss EN-GJL-200 (früher GG-20) oder Aluminium gefertigt und sind sowohl für zylindrische Bohrungen als auch für Taper-Spannbuchsen erhältlich.",
+      "Das Taper-Buchsen-System bietet eine einfache, kostengünstige und flexible Variante der Welle-Nabe-Verbindung. Dank der international standardisierten Größen der Taper-Spannbuchsen können Änderungen der Bohrungsdurchmesser einfach und schnell ab Lager umgesetzt werden.",
+      "Zahnriemenscheiben übertragen das Drehmoment formschlüssig. Dadurch können vergleichsweise hohe Drehmomente auch bei hohen Drehzahlen ohne Schlupf übertragen werden. Mit unterschiedlich großen Zahnriemenscheiben lassen sich Übersetzungen von bis zu 1:8 realisieren."
+    ],
+    "technicalTables": [
+      {
+        "title": "Für Taper-Spannbuchsen",
+        "columns": ["Profil", "Zähnezahl", "Riemenbreite"],
+        "rows": [
+          ["TB HTD 5M", "34-150", "15 mm"],
+          ["TB HTD 8M", "22-192", "20-85 mm"],
+          ["TB HTD 14M", "28-216", "40-170 mm"],
+          ["TB L", "18-120", "050-100"],
+          ["TB H", "16-120", "100-300"],
+          ["TB XH", "18-48", "200-400"]
+        ]
+      },
+      {
+        "title": "Für zylindrische Bohrung",
+        "columns": ["Profil", "Zähnezahl", "Riemenbreite"],
+        "rows": [
+          ["HTD 3M", "10-72", "6-15 mm"],
+          ["HTD 5M", "12-72", "9-25 mm"],
+          ["HTD 8M", "22-192", "20-85 mm"],
+          ["HTD 14M", "28-216", "40-170 mm"],
+          ["XL", "10-72", "025, 031 und 037"],
+          ["L", "10-84", "050 - 100"],
+          ["H", "14-120", "075-300"],
+          ["XH", "18-96", "200-400"],
+          ["T2,5", "12-60", "4 und 6 mm"],
+          ["T5", "10-60", "10-25 mm"],
+          ["T10", "12-60", "16-50 mm"],
+          ["AT5", "12-60", "10-25 mm"],
+          ["AT10", "15-60", "16-50 mm"]
+        ]
+      }
+    ]
+  }
+]

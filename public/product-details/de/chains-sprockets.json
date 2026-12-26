@@ -1,0 +1,171 @@
+
+[
+  {
+    "id": 1,
+    "name": "Rollenketten Premium",
+    "image": "images/chain-sprocket/premiumChains.jpg",
+    "imageAlt": "Hochwertige industrielle Rollenketten",
+    "description": "Hochwertige Rollenketten für anspruchsvolle industrielle Antriebe.",
+    "slug": "roller-chains-premium",
+    "longDescription": [
+      "Al Nour bietet hochwertige Rollenketten und Verbindungsglieder Made in Germany über seinen Partner Wippermann an.",
+      "Rollenketten werden häufig im Maschinen- und Anlagenbau eingesetzt. Sie dienen als Antriebs- und Getriebeketten sowie als Antriebs-, Hebe- und Förderketten. Für Transport- und Förderanwendungen sind auch Sonderausführungen mit verschiedenen Anbauteilen erhältlich.",
+      "Mit geeigneten Anbauteilen können Rollenketten zusätzliche Funktionen erfüllen und ein breites Spektrum industrieller Anforderungen abdecken."
+    ],
+    "features": [
+      "Rollenketten europäischer Bauart (DIN 8187-1 / ISO 606)",
+      "Rollenketten amerikanischer Bauart (DIN 8188-1 / ISO 606)",
+      "GL-Rollenketten mit geraden Laschen",
+      "RF-Rollenketten aus rost- und säurebeständigen Stählen",
+      "Wartungsarme Rollenketten Marathon und Marathon Edelstahl",
+      "Wartungsarme Rollenketten Biathlon und Biathlon KS",
+      "Rollenketten nach Kundenspezifikation",
+      "Rollenketten mit Anbauteilen",
+      "Langglieder-Rollenketten (ISO 1275)",
+      "Kraftketten der HX-Serie",
+      "Hochleistungs-Sonderketten",
+      "Rollenketten nach Werksnorm"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Rollenketten Standard",
+    "image": "images/chain-sprocket/standardChains.jpg",
+    "imageAlt": "Industrielle Standard-Rollenketten",
+    "description": "Zuverlässige Rollenketten für die tägliche Kraftübertragung.",
+    "slug": "roller-chains-standard",
+    "longDescription": [
+      "Al Nour bietet hochwertige und preisgünstige importierte Rollenketten und Verbindungsglieder für zahlreiche industrielle Anwendungen an.",
+      "Rollenketten werden häufig im Maschinen- und Anlagenbau eingesetzt. Sie dienen als Antriebs- und Getriebeketten sowie als Antriebs-, Hebe- und Förderketten. Für Transport- und Förderanwendungen sind auch Sonderausführungen mit verschiedenen Anbauteilen erhältlich.",
+      "Mit geeigneten Anbauteilen bieten Rollenketten zusätzliche Funktionen und decken ein breites Spektrum industrieller Anforderungen ab."
+    ],
+    "features": [
+      "Rollenketten nach DIN 8187-1 / ISO 606 (europäische Bauart)",
+      "Langglieder-Rollenketten nach ISO 1275 (europäische Bauart)",
+      "Rollenketten nach DIN 8188-1 / ISO 606 (amerikanische Bauart)",
+      "Langglieder-Rollenketten nach ISO 1275 (amerikanische Bauart, mit geraden Laschen)",
+      "Rollenketten nach ISO 606 (verstärkte amerikanische Bauart)",
+      "Rollenketten mit geraden Laschen",
+      "Edelstahl-Rollenketten",
+      "Vernickelte Rollenketten",
+      "Blattketten der LL-Serie nach ISO 4347",
+      "Blattketten der BL-Serie nach ISO 4347",
+      "Rollenketten mit geraden Anbaulaschen",
+      "Hohlbolzenketten",
+      "Rollenketten mit U-Bügeln",
+      "Rollenketten mit Elastomerprofilen",
+      "Förderketten für die Holzindustrie"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Kettenräder vorgebohrt oder bearbeitet",
+    "image": "images/chain-sprocket/preDrilledSprockets.jpg",
+    "imageAlt": "Vorgebohrte oder bearbeitete industrielle Kettenräder",
+    "description": "Kettenräder aus Stahl und Grauguss, vorgebohrt oder nach Maß bearbeitet.",
+    "slug": "sprockets-pre-drilled-machined",
+    "longDescription": [
+      "Kettenräder haben einen wesentlichen Einfluss auf die Effizienz und Lebensdauer des gesamten Antriebs. Al Nour bietet hochwertige Kettenräder aus Stahl oder Grauguss EN-GJL-200 (früher GG-20), hergestellt nach DIN 8187 oder ISO 606.",
+      "Die Kettenräder sind mit vorgebohrten oder ungebohrten zylindrischen Bohrungen erhältlich.",
+      "Kettenräder übertragen Drehmomente durch formschlüssige Kraftübertragung. Dadurch können vergleichsweise hohe Drehmomente ohne Schlupf übertragen werden. Mit unterschiedlichen Kettenradgrößen lassen sich Übersetzungsverhältnisse von bis zu 1:7 realisieren.",
+      "Standardmäßig sind die Kettenräder mit einer einseitigen Nabe ausgestattet und für Einfach-, Doppel- oder Dreifach-Rollenketten geeignet.",
+      "Auf Anfrage können die Kettenräder kurzfristig auch mit Fertigbohrung, Passfedernut und Gewindestift geliefert werden. Verschiedene Sonderbearbeitungen sind ebenfalls möglich."
+    ],
+    "technicalTables": [
+      {
+        "title": "Größe, Teilung und Zähnezahl",
+        "columns": [
+          "Größe",
+          "Teilung",
+          "Zähnezahl"
+        ],
+        "rows": [
+          ["05B-1/2", "8x3,0", "8-76"],
+          ["06B-1/2/3", "3/8\" x 7/32\"", "9-95"],
+          ["081-1", "1/2\" x 1/8\"", "8-40"],
+          ["083-1", "1/2\" x 3/16\"", "8-40"],
+          ["08B-1/2/3", "1/2\" x 5/16\"", "8-95"],
+          ["10B-1/2/3", "5/8\" x 3/8\"", "8-95"],
+          ["12B-1/2/3", "3/4\" x 7/16\"", "8-95"],
+          ["16B-1/2/3", "1\" x 17,02 mm", "8-95"],
+          ["20B-1/2/3", "1 1/4\" x 3/4\"", "8-95"],
+          ["24B-1/2/3", "1 1/2\" x 1\"", "8-76"],
+          ["28B-1/2/3", "1 3/4\" x 1 1/4\"", "8-76"],
+          ["32B-1/2/3", "2\" x 1 1/4\"", "8-76"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Kettenradscheiben vorgebohrt oder bearbeitet",
+    "image": "images/chain-sprocket/preDrilledSprocketsDiscs.jpg",
+    "imageAlt": "Vorgebohrte oder bearbeitete industrielle Kettenradscheiben",
+    "description": "Kettenradscheiben aus Stahl für individuelle Bearbeitung und Montage.",
+    "slug": "sprocket-discs-pre-drilled-machined",
+    "longDescription": [
+      "Kettenradscheiben haben einen wesentlichen Einfluss auf die Effizienz und Lebensdauer des gesamten Antriebs. Al Nour bietet hochwertige Kettenradscheiben aus Stahl nach DIN 8187 oder ISO 606 an.",
+      "Die Scheiben sind mit vorgebohrten zylindrischen Bohrungen erhältlich.",
+      "Kettenradscheiben übertragen Drehmomente durch formschlüssige Kraftübertragung. Dadurch können vergleichsweise hohe Drehmomente ohne Schlupf übertragen werden. Mit unterschiedlichen Kettenradscheibengrößen lassen sich Übersetzungsverhältnisse von bis zu 1:7 realisieren.",
+      "Sie sind für den Einsatz mit Einfach-, Doppel- oder Dreifach-Rollenketten geeignet.",
+      "Auf Anfrage können die Kettenradscheiben kurzfristig auch mit Fertigbohrung und/oder Passfedernut geliefert werden. Verschiedene Sonderbearbeitungen sind ebenfalls möglich."
+    ],
+    "technicalTables": [
+      {
+        "title": "Größe, Teilung und Zähnezahl",
+        "columns": [
+          "Größe",
+          "Teilung",
+          "Zähnezahl"
+        ],
+        "rows": [
+          ["05B-1/2", "8x3,0", "8-125"],
+          ["06B-1/2/3", "3/8\" x 7/32\"", "8-125"],
+          ["081-1", "1/2\" x 1/8\"", "9-70"],
+          ["083-1", "1/2\" x 3/16\"", "8-100"],
+          ["08B-1/2/3", "1/2\" x 5/16\"", "8-125"],
+          ["10B-1/2/3", "5/8\" x 3/8\"", "8-125"],
+          ["12B-1/2/3", "3/4\" x 7/16\"", "8-125"],
+          ["16B-1/2/3", "1\" x 17,02 mm", "8-125"],
+          ["20B-1/2/3", "1 1/4\" x 3/4\"", "8-114"],
+          ["24B-1/2/3", "1 1/2\" x 1\"", "8-95"],
+          ["28B-1/2/3", "1 3/4\" x 1 1/4\"", "8-76"],
+          ["32B-1/2/3", "2\" x 1 1/4\"", "8-76"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Kettenräder für Taper-Spannbuchsen",
+    "image": "images/chain-sprocket/taperSprockets.jpg",
+    "imageAlt": "Industrielle Kettenräder für Taper-Spannbuchsen",
+    "description": "Kettenräder für die sichere Montage mit Taper-Spannbuchsen.",
+    "slug": "sprockets-for-taper-bushings",
+    "longDescription": [
+      "Kettenräder haben einen wesentlichen Einfluss auf die Effizienz und Lebensdauer des gesamten Antriebs. Al Nour bietet hochwertige Kettenräder aus Stahl oder Grauguss EN-GJL-200 (früher GG-20), hergestellt nach DIN 8187 oder ISO 606 und ausgelegt für Taper-Spannbuchsen.",
+      "Das Taper-Spannbuchsensystem bietet eine einfache, kostengünstige und flexible Lösung für Welle-Nabe-Verbindungen. Dank der international standardisierten Größen können Änderungen der Bohrungsdurchmesser einfach und schnell ab Lager umgesetzt werden.",
+      "Kettenräder übertragen Drehmomente durch formschlüssige Kraftübertragung. Dadurch können vergleichsweise hohe Drehmomente ohne Schlupf übertragen werden. Mit unterschiedlichen Kettenradgrößen lassen sich Übersetzungsverhältnisse von bis zu 1:7 realisieren.",
+      "Diese Kettenräder sind für den Einsatz mit Einfach-, Doppel- oder Dreifach-Rollenketten geeignet."
+    ],
+    "technicalTables": [
+      {
+        "title": "Größe, Teilung und Zähnezahl",
+        "columns": [
+          "Größe",
+          "Teilung",
+          "Zähnezahl"
+        ],
+        "rows": [
+          ["06B-1/2/3", "3/8\" x 7/32\"", "17-76"],
+          ["08B-1/2/3", "1/2\" x 5/16\"", "15-76"],
+          ["10B-1/2/3", "5/8\" x 3/8\"", "13-76"],
+          ["12B-1/2/3", "3/4\" x 7/16\"", "13-76"],
+          ["16B-1/2/3", "1\" x 17,02 mm", "13-76"],
+          ["20B-1/2/3", "1 1/4\" x 3/4\"", "12-76"],
+          ["24B-1/2/3", "1 1/2\" x 1\"", "11-76"]
+        ]
+      }
+    ]
+  }
+]

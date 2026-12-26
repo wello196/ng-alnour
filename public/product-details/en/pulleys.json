@@ -1,0 +1,104 @@
+
+[
+  {
+    "id": 1,
+    "name": "V-Belt Pulleys",
+    "slug": "v-belt-pulleys",
+    "image": "images/pulleys-products/v-belt-pulleys.jpg",
+    "imageAlt": "Industrial V-belt pulleys",
+    "description": "Pulleys designed for reliable V-belt power transmission.",
+    "longDescription": [
+      "Our high-quality V-belt pulleys are made of grey cast iron EN-GJL-200 (old GG-20) according to DIN 2211/2217 or ISO 4183 and are available for cylindrical bores and for taper clamping bushes.",
+      "The taper bush system offers a simple, cost-effective and flexible variant of the shaft-hub connection. Due to the internationally standardised sizes of the taper bushings, changes to the bore diameters can be implemented easily and quickly from stock.",
+      "All our tapered pulleys are balanced as standard according to DIN ISO 21940 (old DIN ISO 1940), with a balancing quality of at least G16. For high speeds or special requirements, the pulleys can also be balanced in higher balancing grades G6.3 or G2.5 on request."
+    ],
+    "technicalTables": [
+      {
+        "title": "For taper clamping bush",
+        "columns": ["Profile", "From", "To"],
+        "rows": [
+          ["TB SPZ/10", "Ø50x1", "Ø630x6"],
+          ["TB SPA/13", "Ø63x1", "Ø630x5"],
+          ["TB SPA/17", "Ø100x1", "Ø1250x8"],
+          ["TB SPC/22", "Ø200x1", "Ø1250x12"]
+        ]
+      },
+      {
+        "title": "For cylindrical bore",
+        "columns": ["Profile", "From", "To"],
+        "rows": [
+          ["SPZ/10", "Ø45x1", "Ø355x3"],
+          ["SPA/13", "Ø50x1", "Ø560x5"],
+          ["SPB/17", "Ø56x1", "Ø630x6"],
+          ["SPC/22", "Ø180x1", "Ø630x6"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "WSO V-Belt Pulleys",
+    "slug": "wso-v-belt-pulleys",
+    "image": "images/pulleys-products/wso-v-belt-pulleys.jpg",
+    "imageAlt": "WSO industrial V-belt pulleys",
+    "description": "WSO pulleys designed for efficient V-belt drives.",
+    "longDescription": [
+      "WSO stands for Weight – Stress – Optimised. The WSO V-belt pulley is a specially developed and optimised high-performance pulley for heavy-duty drives. Our design capabilities and calculations result in optimum solutions.",
+      "In combination with the design and high-quality cast material EN-GJS-500-7 (GGG-50), a weight reduction of up to 50% compared to comparable pulleys in the performance class is possible.",
+      "The patented design of the FEM-bionically optimised arm structure favours an optimal stress distribution of the acting forces within the V-belt pulley. Furthermore, this special design offers application possibilities independent of the direction of rotation.",
+      "With our design and calculation options, we offer individual application-optimised solutions according to customer specifications."
+    ],
+    "features": [
+      "Up to 50% weight savings over standard versions",
+      "All common V-belt pulley profiles",
+      "High-grade wear-resistant materials",
+      "FEM-bionically optimised arm structure"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Timing Belt Pulleys",
+    "slug": "timing-belt-pulleys",
+    "image": "images/pulleys-products/timing-belts-pulleys.jpg",
+    "imageAlt": "Industrial timing belt pulleys",
+    "description": "Precision pulleys for synchronized timing belt drives.",
+    "longDescription": [
+      "Our high-quality timing belt pulleys are manufactured according to ISO 13050, DIN/ISO 5294 or ISO 17396 from steel, grey cast iron EN-GJL-200 (old GG-20) or aluminium and are available for cylindrical bores and for taper clamping bushes.",
+      "The taper bush system offers a simple, cost-effective and flexible variant of the shaft-hub connection. Due to the internationally standardised sizes of the taper bushings, changes to the bore diameters can be implemented easily and quickly from stock.",
+      "The toothed belt pulleys transmit the torque positively. This makes it possible to transmit comparatively large torques, even at high speeds, without slippage. Reductions of up to 1:8 can be realised with toothed pulleys of different sizes."
+    ],
+    "technicalTables": [
+      {
+        "title": "For taper bushes",
+        "columns": ["Profile", "Number of teeth", "Belt width"],
+        "rows": [
+          ["TB HTD 5M", "34-150", "15 mm"],
+          ["TB HTD 8M", "22-192", "20-85 mm"],
+          ["TB HTD 14M", "28-216", "40-170 mm"],
+          ["TB L", "18-120", "050-100"],
+          ["TB H", "16-120", "100-300"],
+          ["TB XH", "18-48", "200-400"]
+        ]
+      },
+      {
+        "title": "For cylindrical bore",
+        "columns": ["Profile", "Number of teeth", "Belt width"],
+        "rows": [
+          ["HTD 3M", "10-72", "6-15 mm"],
+          ["HTD 5M", "12-72", "9-25 mm"],
+          ["HTD 8M", "22-192", "20-85 mm"],
+          ["HTD 14M", "28-216", "40-170 mm"],
+          ["XL", "10-72", "025, 031 und 037"],
+          ["L", "10-84", "050 - 100"],
+          ["H", "14-120", "075-300"],
+          ["XH", "18-96", "200-400"],
+          ["T2,5", "12-60", "4 und 6 mm"],
+          ["T5", "10-60", "10-25 mm"],
+          ["T10", "12-60", "16-50 mm"],
+          ["AT5", "12-60", "10-25 mm"],
+          ["AT10", "15-60", "16-50 mm"]
+        ]
+      }
+    ]
+  }
+]

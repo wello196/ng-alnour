@@ -1,0 +1,245 @@
+
+[
+  {
+    "id": 1,
+    "name": "Strongbelt Classic Wrapped",
+    "slug": "strongbelt-classic",
+    "image": "images/v-belts/strongbelt-classic.jpg",
+    "imageAlt": "Klassischer ummantelter Keilriemen",
+    "description": "Klassische Keilriemen – ummantelt. DIN 2215 / ISO 4184.",
+    "longDescription": [
+      "Strongbelt classis ist ein klassischer ummantelter Keilriemen mit traditionellen Profilen nach DIN 2215 / ISO 4184. Sein dehnungsarmer Zugstrang gewährleistet zuverlässige Leistung in einem breiten Spektrum industrieller Anwendungen.",
+      "Alle ummantelten Strongbelt classis Keilriemen sind mit L = gleiche Länge gekennzeichnet. Riemen gleicher Nennlänge können ohne Einzelvermessung oder spezielle Satzkennzeichnung zu Sätzen kombiniert werden. Dies vereinfacht die Lagerhaltung und hilft, Betriebskosten zu reduzieren."
+    ],
+    "features": [
+      "Dehnungsarmer Zugstrang.",
+      "Klassische ummantelte Keilriemenkonstruktion.",
+      "Kennzeichnung L = gleiche Länge.",
+      "Riemen gleicher Nennlänge können ohne Vermessung oder spezielle Satzbildung kombiniert werden.",
+      "Geeignet für ein breites Spektrum industrieller Antriebsanwendungen."
+    ],
+    "technicalTables": [
+      {
+        "title": "Profile und Längen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["5", "200 - 610 mm"],
+          ["Y/6", "295 - 865 mm"],
+          ["8", "335 - 1270 mm"],
+          ["Z/10", "335 - 1270 mm"],
+          ["A/13", "437 - 5030 mm"],
+          ["B/17", "610 - 7660 mm"],
+          ["20", "950 - 6050 mm"],
+          ["C/22", "1148 - 9202 mm"],
+          ["25", "1460 - 9060 mm"],
+          ["D/32", "2075 - 12267 mm"],
+          ["E/40", "3080 - 12580 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Strongbelt Cursus",
+    "slug": "strongbelt-cursus",
+    "image": "images/v-belts/strongbelt-cursus.jpg",
+    "imageAlt": "Ummantelter Schmalkeilriemen",
+    "description": "Schmalkeilriemen – ummantelt. DIN 7753 / ISO 4184 und RMA/MPTA.",
+    "longDescription": [
+      "Strongbelt cursus ist ein leistungsstarker ummantelter Schmalkeilriemen mit dehnungsarmem Zugstrang. Als Weiterentwicklung des klassischen Keilriemens bietet er deutlich höhere Leistungswerte und wurde speziell für die erhöhten Anforderungen im Maschinenbau entwickelt.",
+      "Alle ummantelten Strongbelt cursus Schmalkeilriemen sind mit L = gleiche Länge gekennzeichnet. Riemen gleicher Nennlänge können ohne Einzelvermessung oder spezielle Satzkennzeichnung zu Sätzen kombiniert werden. Dies vereinfacht die Lagerhaltung und hilft, Betriebskosten zu reduzieren."
+    ],
+    "features": [
+      "Leistungsstarke Schmalkeilriemenkonstruktion.",
+      "Dehnungsarmer Zugstrang.",
+      "Entwickelt für anspruchsvolle Anwendungen im Maschinenbau.",
+      "Kennzeichnung L = gleiche Länge.",
+      "Riemen gleicher Nennlänge können ohne Vermessung oder spezielle Satzbildung kombiniert werden."
+    ],
+    "technicalTables": [
+      {
+        "title": "Profile und Längen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["SPZ", "487 - 3550 mm"],
+          ["SPA", "732 - 4500 mm"],
+          ["SPB", "1250 - 8000 mm"],
+          ["SPC", "2000 - 12500 mm"],
+          ["3V/9N", "635 - 3556 mm"],
+          ["5V/15N", "1270 - 9017 mm"],
+          ["8V/25N", "2540 - 12700 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Strongbelt Maximum Pluris",
+    "slug": "strongbelt-maximum-pluris",
+    "image": "images/v-belts/strongbelt-maximum-pluris.jpg",
+    "imageAlt": "Flankenoffener, formgezahnter Schmalkeilriemen",
+    "description": "Schmalkeilriemen – flankenoffen, formgezahnt. DIN 7753 / ISO 4184 und RMA/MPTA.",
+    "longDescription": [
+      "Strongbelt maximum pluris ist ein leistungsstarker flankenoffener Hochleistungskeilriemen mit Formverzahnung. Die Kombination aus einem extrem dehnungsarmen Zugstrang, hoch abriebfestem Chloropren-Kautschuk mit integrierten Querfasern und sorgfältig konstruierten Formzähnen ermöglicht vielseitige Einsatzmöglichkeiten in allen Bereichen des Maschinenbaus."
+    ],
+    "features": [
+      "Flankenoffene Konstruktion mit Formverzahnung.",
+      "Extrem dehnungsarmer Zugstrang.",
+      "Hoch abriebfeste Chloropren-Kautschukmischung.",
+      "Integrierte Querfasern für erhöhte Querstabilität.",
+      "Entwickelt für anspruchsvolle industrielle Antriebsanwendungen."
+    ],
+    "technicalTables": [
+      {
+        "title": "Profile und Längen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["XPZ", "587 - 3550 mm"],
+          ["XPA", "707 - 3550 mm"],
+          ["XPB", "1250 - 5000 mm"],
+          ["XPC", "2000 - 5000 mm"],
+          ["Strongbelt maximum", "Auf Anfrage"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Strongbelt Varius",
+    "slug": "strongbelt-varius",
+    "image": "images/v-belts/strongbelt-varius.jpg",
+    "imageAlt": "Breitkeilriemen, flankenoffen und formgezahnt",
+    "description": "Breitkeilriemen – flankenoffen, formgezahnt. DIN 7719 / ISO 1604.",
+    "longDescription": [
+      "Strongbelt varius ist ein flankenoffener, formgezahnter Breitkeilriemen aus einer Polychloropren-Kautschukmischung. Seine hohe Querstabilität wird mit Flexibilität kombiniert, um die Anforderungen anspruchsvoller Antriebsanwendungen zu erfüllen."
+    ],
+    "features": [
+      "Flankenoffene, formgezahnte Konstruktion.",
+      "Polychloropren-Kautschukmischung.",
+      "Hohe Querstabilität ohne Verlust der Flexibilität.",
+      "Weitere Abmessungen auf Anfrage erhältlich."
+    ],
+    "technicalTables": [
+      {
+        "title": "Abmessungen",
+        "columns": ["Parameter", "Spezifikation"],
+        "rows": [
+          ["Breite", "Von 10 bis ca. 85 mm"],
+          ["Höhe", "Von 5 bis ca. 30 mm"],
+          ["Innenlänge", "Von 550 bis ca. 3500 mm"],
+          ["Winkel", "22° bis 42°"],
+          ["Sonderabmessungen", "Auf Anfrage erhältlich"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Strongbelt Classic",
+    "slug": "strongbelt-classic-open-flanked",
+    "image": "images/v-belts/strongbelt-classic-open-flanked.jpg",
+    "imageAlt": "Klassischer flankenoffener, formgezahnter Keilriemen",
+    "description": "Klassische Keilriemen – flankenoffen, formgezahnt. DIN 2215 / ISO 4184.",
+    "longDescription": [
+      "Der flankenoffene Strongbelt Classic Keilriemen verfügt über klassische Profile nach DIN 2215 / ISO 4184. Seine ausgezeichnete Biegeflexibilität ermöglicht den Einsatz bei extrem kleinen Scheibendurchmessern.",
+      "Das Produktsortiment umfasst verschiedene Profile und Längen. Weitere Abmessungen sind auf Anfrage erhältlich."
+    ],
+    "features": [
+      "Flankenoffene, formgezahnte Konstruktion.",
+      "Klassische Profile nach DIN 2215 / ISO 4184.",
+      "Ausgezeichnete Biegeflexibilität.",
+      "Geeignet für Antriebe mit extrem kleinen Scheibendurchmessern.",
+      "Weitere Abmessungen auf Anfrage erhältlich."
+    ],
+    "technicalTables": [
+      {
+        "title": "Abmessungen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["X10/ZX", "597 - 1522 mm"],
+          ["X13/AX", "590 - 3380 mm"],
+          ["X17/BX", "610 - 3190 mm"],
+          ["X22/CX", "1058 - 3408 mm"],
+          ["Weitere Abmessungen", "Auf Anfrage erhältlich"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Strongbelt Robustus",
+    "slug": "strongbelt-robustus",
+    "image": "images/v-belts/strongbelt-robustus.jpg",
+    "imageAlt": "Ummantelter und flankenoffener Kraftbandriemen",
+    "description": "Kraftbänder – ummantelt und flankenoffen.",
+    "longDescription": [
+      "Strongbelt rubustus Kraftbänder bestehen aus mehreren gleich langen Keilriemen, die durch eine gemeinsame Deckschicht miteinander verbunden sind. Diese kompakte Konstruktion, auch als Verbundkeilriemen bezeichnet, vereint die Eigenschaften einzelner Riemen in einem integrierten Antriebsprodukt.",
+      "Je nach Anwendung sind Kraftbänder mit zwei, drei, vier oder fünf Rippen erhältlich. Ausführungen mit mehr als fünf Rippen können ebenfalls auf Anfrage geliefert werden. Werden mehrere Kraftbänder in einem Antrieb eingesetzt, sind abgestimmte Satzkombinationen erforderlich.",
+      "Die Deckschicht kann zusätzlich mit speziellen Beschichtungen ausgestattet werden, um besondere Anforderungen der jeweiligen Anwendung zu erfüllen."
+    ],
+    "features": [
+      "Verbundkeilriemenkonstruktion mit gemeinsamer Deckschicht.",
+      "Erhältlich mit zwei, drei, vier oder fünf Rippen.",
+      "Mehr als fünf Rippen auf Anfrage erhältlich.",
+      "Spezielle Deckschichten verfügbar.",
+      "Antistatische Eigenschaften gemäß ISO 1813 (Kante).",
+      "Temperaturbereich: -40 °C bis +70 °C.",
+      "Abgestimmte Satzkombinationen erforderlich, wenn mehrere Kraftbänder in einem Antrieb eingesetzt werden."
+    ],
+    "technicalTables": [
+      {
+        "title": "Profile und Längen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["3V/9J", "50 - 140 inch / 1270 - 3556 mm"],
+          ["5V/15J", "56 - 355 inch / 422 - 9017 mm"],
+          ["8V/25J", "100 - 475 inch / 2540 - 12065 mm"],
+          ["SPZ", "1250 - 3550 mm"],
+          ["SPA", "1250 - 4500 mm"],
+          ["SPB", "2000 - 8000 mm"],
+          ["SPC", "3000 - 12500 mm"],
+          ["A/HA", "1200 - 4750 mm"],
+          ["B/HB", "1200 - 5600 mm"],
+          ["C/HC", "2286 - 6300 mm"],
+          ["D/HD", "2500 - 17891 mm"],
+          ["E/HE", "3000 - 12657 mm"],
+          ["3VX", "50 - 140 inch"],
+          ["9JX", "1270 - 3556 mm"],
+          ["5VX", "50 - 140 inch"],
+          ["15JX", "1270 - 3556 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Strongbelt Forma",
+    "slug": "strongbelt-forma",
+    "image": "images/v-belts/strongbelt-forma.jpg",
+    "imageAlt": "Industrieller Keilrippenriemen",
+    "description": "Keilrippenriemen. DIN 7867 / ISO 9982.",
+    "longDescription": [
+      "Strongbelt forma Keilrippenriemen nach DIN 7867 / ISO 9982 verbinden die hohe Flexibilität eines Flachriemens mit den starken Kraftübertragungseigenschaften eines Keilriemens.",
+      "Durch ihre Konstruktion eignen sie sich für den Betrieb mit Spannrollen sowie für Antriebe mit hohen Drehzahlen und möglichst kleinen Scheibendurchmessern."
+    ],
+    "features": [
+      "Verbindet die Flexibilität eines Flachriemens mit der Kraftübertragung eines Keilriemens.",
+      "Geeignet für den Betrieb mit Spannrollen.",
+      "Entwickelt für Antriebe mit hohen Drehzahlen.",
+      "Geeignet für Anwendungen mit kleinen Scheibendurchmessern."
+    ],
+    "technicalTables": [
+      {
+        "title": "Profile und Längen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["PH", "698 - 2155 mm"],
+          ["PJ", "280 - 2489 mm"],
+          ["PK", "630 - 2845 mm"],
+          ["PL", "335 - 1270 mm"],
+          ["PM", "2286 - 15266 mm"]
+        ]
+      }
+    ]
+  }
+]

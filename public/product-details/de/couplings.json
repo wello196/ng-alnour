@@ -1,0 +1,267 @@
+
+[
+  {
+    "id": 1,
+    "name": "ORPEX",
+    "image": "images/coupling-products/orpex.jpg",
+    "imageAlt": "ORPEX Industriekupplung",
+    "description": "Drehflexible Bolzenkupplung mit robusten Elastomerpuffern für eine zuverlässige Kraftübertragung.",
+    "slug": "orpex",
+    "longDescription": [
+      "Die ORPEX-Kupplung ist eine drehflexible, durchschlagsichere Bolzenkupplung aus Grauguss oder Stahl mit Elastomerpuffern.",
+      "Die NBR-Gummielemente bilden das Herzstück der Kupplung. Sie übertragen das Drehmoment und gleichen gleichzeitig axiale, radiale und winkelige Wellenversätze aus. Darüber hinaus sorgen sie für eine wirksame Dämpfung und Torsionssteifigkeit.",
+      "Die ORPEX-Ausgleichskupplung verfügt über eine axial steckbare Bauweise. Die Baugrößen 105 bis 360 bestehen aus einem Bohrungsteil (Teil 1) und einem Bolzenteil (Teil 2). Ab Baugröße 400 sind beide Kupplungshälften identisch und die Bolzen wechselseitig angeordnet.",
+      "Die Bolzen und Gummipuffer werden werkseitig vormontiert. Für einen wartungsarmen Betrieb können sie im montierten Zustand mit geringem Aufwand ausgetauscht werden, ohne eine Kupplungsnabe zu verschieben oder zu lösen.",
+      "Die Kupplungsnaben sind standardmäßig für zylindrische Fertigbohrungen mit Passfedernut und Gewindestift ausgeführt und werden nach Kundenvorgaben gefertigt. Stirnseitige Zentrierbohrungen, Sonderbohrungen und Profilverzahnungen sind ebenfalls möglich.",
+      "Ausführungen mit Bremsscheibe und axialer Rücklaufsperre sind auf Anfrage erhältlich."
+    ],
+    "technicalTables": [
+      {
+        "title": "Baugröße, Bohrungsdurchmesser und maximales Nenndrehmoment",
+        "columns": [
+          "Baugröße",
+          "Bohrungsdurchmesser",
+          "Maximales Nenndrehmoment"
+        ],
+        "rows": [
+          ["105", "11-38 mm", "200 Nm"],
+          ["125", "11-48 mm", "350 Nm"],
+          ["144", "11-60 mm", "500 Nm"],
+          ["162", "11-65 mm", "750 Nm"],
+          ["178", "11-75 mm", "950 Nm"],
+          ["198", "11-85 mm", "1.300 Nm"],
+          ["228", "11-95 mm", "2.200 Nm"],
+          ["252", "38-110 mm", "2.750 Nm"],
+          ["285", "48-120 mm", "4.300 Nm"],
+          ["320", "55-130 mm", "5.500 Nm"],
+          ["360", "65-140 mm", "7.800 Nm"],
+          ["400", "75-150 mm", "12.500 Nm"],
+          ["450", "85-170 mm", "18.500 Nm"],
+          ["500", "95-190 mm", "25.000 Nm"],
+          ["560", "100-210 mm", "39.000 Nm"],
+          ["630", "100-235 mm", "52.000 Nm"],
+          ["710", "110-250 mm", "84.000 Nm"],
+          ["800", "125-280 mm", "110.000 Nm"],
+          ["900", "140-310 mm", "150.000 Nm"],
+          ["1000", "150-340 mm", "195.000 Nm"],
+          ["1120", "160-400 mm", "270.000 Nm"],
+          ["1250", "180-400 mm", "345.000 Nm"],
+          ["1400", "200-460 mm", "530.000 Nm"],
+          ["1600", "260-510 mm", "750.000 Nm"],
+          ["1800", "320-580 mm", "975.000 Nm"],
+          ["2000", "380-640 mm", "1.300.000 Nm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "HRC",
+    "image": "images/coupling-products/hrc.jpg",
+    "imageAlt": "HRC Industriekupplung",
+    "description": "Drehflexible, durchschlagsichere und gekapselte Klauenkupplung mit Elastomerstern.",
+    "slug": "hrc",
+    "longDescription": [
+      "Die HRC-Kupplung ist eine drehflexible, durchschlagsichere und gekapselte Klauenkupplung aus Grauguss mit einem Elastomerstern.",
+      "Der Elastomerstern bildet das Herzstück der Kupplung. Er überträgt das Drehmoment und gleicht axiale, radiale und winkelige Wellenversätze aus. Gleichzeitig sorgt der Elastomerkern für Dämpfung und Torsionssteifigkeit.",
+      "Die HRC-Wellenkupplung ist in zwei verschiedenen Ausführungen erhältlich. Die Kupplungsflansche Typ B sind standardmäßig für zylindrische Fertigbohrungen mit Passfedernut und Gewindestift ausgeführt und werden nach Kundenvorgaben gefertigt. Sonderbohrungen und Profilverzahnungen sind auf Anfrage ebenfalls möglich.",
+      "Die Kupplungsflansche Typ F und H sind für die Montage handelsüblicher Taper-Spannbuchsen vorbereitet.",
+      "Das Taper-Spannbuchsensystem bietet eine einfache, kostengünstige und flexible Lösung für Welle-Nabe-Verbindungen. Durch die international standardisierten Größen können Änderungen der Bohrungsdurchmesser einfach und schnell ab Lager umgesetzt werden."
+    ],
+    "technicalTables": [
+      {
+        "title": "HRC B – Baugröße, Bohrungsdurchmesser und maximales Nenndrehmoment",
+        "columns": [
+          "Baugröße",
+          "Bohrungsdurchmesser",
+          "Maximales Nenndrehmoment"
+        ],
+        "rows": [
+          ["70", "11-32 mm", "31 Nm"],
+          ["90", "11-42 mm", "80 Nm"],
+          ["110", "11-55 mm", "160 Nm"],
+          ["130", "22-60 mm", "315 Nm"],
+          ["150", "22-70 mm", "600 Nm"],
+          ["180", "30-80 mm", "950 Nm"],
+          ["230", "47-100 mm", "2.000 Nm"],
+          ["280", "57-115 mm", "3.150 Nm"]
+        ]
+      },
+      {
+        "title": "HRC F/H – Baugröße, Taper-Spannbuchse und maximales Nenndrehmoment",
+        "columns": [
+          "Baugröße",
+          "Taper-Spannbuchse",
+          "Maximales Nenndrehmoment"
+        ],
+        "rows": [
+          ["70", "1008", "31 Nm"],
+          ["90", "1108", "80 Nm"],
+          ["110", "1610", "160 Nm"],
+          ["130", "1610", "315 Nm"],
+          ["150", "2012", "600 Nm"],
+          ["180", "2517", "950 Nm"],
+          ["230", "3020", "2.000 Nm"],
+          ["280", "3525", "3.150 Nm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "FLEX",
+    "image": "images/coupling-products/flex.jpg",
+    "imageAlt": "FLEX hochelastische Reifenkupplung",
+    "description": "Hochelastische, torsionsspielfreie Reifenkupplung für anspruchsvolle Wellenverbindungen.",
+    "slug": "flex",
+    "longDescription": [
+      "Die FLEX-Kupplung ist eine hochelastische, torsionsspielfreie Reifenkupplung mit Flanschen aus Stahl oder Grauguss und einem elastischen Gummireifen.",
+      "Der elastische Reifen mit Kordeleinlage bildet das Herzstück der Kupplung. Er überträgt das Drehmoment spielfrei und gleicht große axiale, radiale und winkelige Wellenversätze aus. Außerdem ist er verschleißfest und wartungsarm.",
+      "Die Wellenkupplung kann mit Standard-Elastomerreifen aus Naturkautschuk oder mit Reifen aus Chloroprenkautschuk eingesetzt werden.",
+      "Der Chloroprenkautschuk-Reifen trägt die Kennzeichnung FRAS (Fire Resistant and Anti-Static) und ist für den Einsatz in ausgewählten explosionsgefährdeten Bereichen (ATEX) geeignet.",
+      "Die FLEX-Kupplung ist in zwei verschiedenen Ausführungen erhältlich. Die Kupplungsflansche Typ B sind standardmäßig für zylindrische Fertigbohrungen mit Passfedernut und Gewindestift ausgeführt und werden nach Kundenvorgaben gefertigt. Sonderbohrungen und Profilverzahnungen sind auf Anfrage ebenfalls möglich.",
+      "Die Kupplungsflansche Typ F und H sind für die Montage handelsüblicher Taper-Spannbuchsen vorbereitet.",
+      "Das Taper-Spannbuchsensystem bietet eine einfache, kostengünstige und flexible Lösung für Welle-Nabe-Verbindungen. Durch die international standardisierten Größen können Änderungen der Bohrungsdurchmesser einfach und schnell ab Lager umgesetzt werden."
+    ],
+    "technicalTables": [
+      {
+        "title": "FLEX Flansch B – Baugröße, Bohrungsdurchmesser und maximales Nenndrehmoment",
+        "columns": [
+          "Baugröße",
+          "Bohrungsdurchmesser",
+          "Maximales Nenndrehmoment"
+        ],
+        "rows": [
+          ["40", "14-30 mm", "24 Nm"],
+          ["50", "17-38 mm", "66 Nm"],
+          ["60", "20-45 mm", "127 Nm"],
+          ["70", "24-50 mm", "250 Nm"],
+          ["80", "27-60 mm", "375 Nm"],
+          ["90", "30-70 mm", "500 Nm"],
+          ["100", "34-80 mm", "675 Nm"],
+          ["110", "32-90 mm", "875 Nm"],
+          ["120", "40-100 mm", "1.330 Nm"],
+          ["140", "77-130 mm", "2.325 Nm"],
+          ["160", "77-140 mm", "3.770 Nm"],
+          ["180", "77-150 mm", "6.270 Nm"],
+          ["200", "87-150 mm", "9.325 Nm"],
+          ["220", "87-160 mm", "11.600 Nm"],
+          ["250", "87-190 mm", "14.675 Nm"]
+        ]
+      },
+      {
+        "title": "FLEX Flansch F/H – Baugröße, Taper-Spannbuchse und maximales Nenndrehmoment",
+        "columns": [
+          "Baugröße",
+          "Taper-Spannbuchse",
+          "Maximales Nenndrehmoment"
+        ],
+        "rows": [
+          ["40", "1008", "24 Nm"],
+          ["50", "1210", "66 Nm"],
+          ["60", "1610", "127 Nm"],
+          ["70", "2012", "250 Nm"],
+          ["80", "2517", "375 Nm"],
+          ["90", "2517", "500 Nm"],
+          ["100", "3020", "675 Nm"],
+          ["110", "3020", "875 Nm"],
+          ["120", "3525", "1.330 Nm"],
+          ["140", "3525", "2.325 Nm"],
+          ["160", "4030", "3.770 Nm"],
+          ["180", "4535", "6.270 Nm"],
+          ["200", "4535", "9.325 Nm"],
+          ["220", "5040", "11.600 Nm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Kegelspannbuchsen",
+    "image": "images/pulleys-products/taper-bushes.jpg",
+    "imageAlt": "Industrielle Kegelspannbuchsen zur Wellenmontage",
+    "description": "Kegelspannbuchsen für sichere und flexible Welle-Nabe-Verbindungen.",
+    "slug": "taper-bushes",
+    "longDescription": [
+      "Das Taper-Spannbuchsensystem bietet eine einfache, kostengünstige und flexible Lösung für Welle-Nabe-Verbindungen. Dank der international standardisierten Größen können Änderungen der Bohrungsdurchmesser einfach und schnell ab Lager umgesetzt werden.",
+      "Unsere hochwertigen Taper-Spannbuchsen werden aus Grauguss EN-GJL-200 (früher GG-20) hergestellt. Sie werden montagefertig mit zylindrischen metrischen oder zölligen Bohrungen, Passfedernuten nach DIN 6885/1 oder BS46 sowie Befestigungsschrauben geliefert.",
+      "Die Konusspannverbindung bietet im Vergleich zu herkömmlichen Passfederverbindungen eine sehr kurze Einbaulänge. Die Klemmung auf der Welle sorgt für eine zusätzliche axiale Sicherung und ermöglicht zudem die Übertragung geringer Drehmomente ohne Passfeder."
+    ],
+    "technicalTables": [
+      {
+        "title": "Verfügbare Größen und Bohrungsdurchmesser",
+        "columns": [
+          "Spannbuchsengröße",
+          "Metrischer Bohrungsdurchmesser",
+          "Zölliger Bohrungsdurchmesser"
+        ],
+        "rows": [
+          ["1008", "10-25 mm", "3/8-1 in"],
+          ["1108", "10-28 mm", "3/8-1 1/8 in"],
+          ["1210", "10-32 mm", "1/2-1 1/4 in"],
+          ["1610", "14-42 mm", "1/2-1 5/8 in"],
+          ["1615", "14-42 mm", "1/2-1 5/8 in"],
+          ["2012", "14-50 mm", "5/8-2 in"],
+          ["2517", "16-65 mm", "3/4-2 1/2 in"],
+          ["3020", "25-75 mm", "1 1/4-3 in"],
+          ["3030", "35-75 mm", "1 1/4-3 in"],
+          ["3525", "35-100 mm", "1 1/2-3 1/2 in"],
+          ["3535", "35-90 mm", "1 1/2-3 1/2 in"],
+          ["4030", "40-115 mm", ""],
+          ["4040", "40-100 mm", "1 3/4-4 in"],
+          ["4535", "55-125 mm", ""],
+          ["4545", "55-110 mm", "2 1/4-4 1/2 in"],
+          ["5040", "70-125 mm", ""],
+          ["5050", "70-125 mm", "3-5 in"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Spannsätze",
+    "image": "images/pulleys-products/clamping-sets.jpg",
+    "imageAlt": "Industrielle Spannsätze für Wellenverbindungen",
+    "description": "Reibschlüssige Spannelemente für präzise und zuverlässige Welle-Nabe-Verbindungen.",
+    "slug": "clamping-sets",
+    "longDescription": [
+      "Spannsätze sind reibschlüssige Welle-Nabe-Verbindungen zur präzisen Befestigung von Komponenten wie Keilriemenscheiben, Zahnriemenscheiben, Kettenrädern, Kupplungen und Flanschen auf Wellen.",
+      "Die reibschlüssige Pressverbindung überträgt zuverlässig und spielfrei hohe Drehmomente sowie axiale und radiale Kräfte und Biegemomente.",
+      "Spannelemente sind eine kostengünstige Alternative zu herkömmlichen Keil-, Passfeder- oder Schrumpfverbindungen. Sie bieten sehr gute Rundlaufeigenschaften und zeichnen sich durch eine einfache und schnelle Montage und Demontage sowie Wartungs- und Verschleißfreiheit aus."
+    ],
+    "technicalTables": [
+      {
+        "title": "Selbstzentrierende Spannsätze",
+        "columns": [
+          "Typ",
+          "Bohrungsdurchmesser",
+          "Drehmoment"
+        ],
+        "rows": [
+          ["BK11/CE08", "25-220 mm", "799-167.805 Nm"],
+          ["BK13/CE05", "19-180 mm", "273-34.866 Nm"],
+          ["BK15/CE16", "14-50 mm", "234-1.620 Nm"],
+          ["BK16/CE07", "19-180 mm", "243-32.057 Nm"],
+          ["BK19/CE14", "24-175 mm", "162-45.000 Nm"],
+          ["BK26/CE11", "15-60 mm", "77-1.379 Nm"],
+          ["BK61/CE17", "10-50 mm", "19-2.019 Nm"],
+          ["BK70/CE04", "19-180 mm", "307-50.418 Nm"],
+          ["BK71/CE06", "19-180 mm", "202-33.417 Nm"],
+          ["BK80/CE02", "8-150 mm", "39-27.305 Nm"]
+        ]
+      },
+      {
+        "title": "Nicht selbstzentrierende Spannsätze",
+        "columns": [
+          "Typ",
+          "Bohrungsdurchmesser",
+          "Drehmoment"
+        ],
+        "rows": [
+          ["BK40/CE01", "19-320 mm", "298-264.108 Nm"],
+          ["BK50/CE03", "12-100 mm", "10-3.450 Nm"]
+        ]
+      }
+    ]
+  }
+]

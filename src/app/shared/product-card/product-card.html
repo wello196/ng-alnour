@@ -1,3 +1,4 @@
+
 <article class="product-card">
   <div class="product-image-wrapper">
     <img
@@ -11,5 +12,29 @@
   <div class="product-info">
     <h2 class="product-name">{{ name() }}</h2>
     <p class="product-description">{{ description() }}</p>
+
+    <button
+      type="button"
+      [routerLink]="[slug()]"
+      i18n
+      class="mt-4 inline-flex items-center gap-2 rounded-lg bg-[var(--color-accent)] px-5 py-2.5 text-sm font-semibold text-black transition-colors duration-300 hover:bg-[var(--color-white)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent)]"
+    >
+      View Details
+
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="h-4 w-4"
+        aria-hidden="true"
+      >
+        <path d="M5 12h14"></path>
+        <path d="m12 5 7 7-7 7"></path>
+      </svg>
+    </button>
   </div>
 </article>

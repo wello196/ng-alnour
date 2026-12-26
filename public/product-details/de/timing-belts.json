@@ -1,0 +1,248 @@
+
+[
+  {
+    "id": 1,
+    "name": "Strongbelt Impuls",
+    "slug": "strongbelt-impuls",
+    "image": "images/timing-belts/strongbelt-impuls.jpg",
+    "imageAlt": "Strongbelt Impuls Polyurethan-Zahnriemen",
+    "description": "Standard-Zahnriemen für metrische (ISO 17396) und zöllige (ISO 5296) Zahnscheiben.",
+    "longDescription": [
+      "Strongbelt impuls ist ein Standard-Zahnriemen aus abriebfestem Polyurethan mit einem Stahlzugstrang.",
+      "Eine gute Ölbeständigkeit gehört zu seinen grundlegenden Eigenschaften. Darüber hinaus bietet der Riemen eine gewisse Beständigkeit gegenüber Säuren und alkalischen Lösungen.",
+      "Je nach Anwendung kann Strongbelt impuls optional mit Zugsträngen aus hochflexiblem Stahl, Edelstahl, Aramid oder Polyester ausgestattet werden."
+    ],
+    "features": [
+      "Konstruktion aus abriebfestem Polyurethan.",
+      "Stahlzugstrang in der Standardausführung.",
+      "Gute Ölbeständigkeit.",
+      "Beständigkeit gegenüber Säuren und alkalischen Lösungen.",
+      "Optionale Zugstränge aus hochflexiblem Stahl, Edelstahl, Aramid oder Polyester."
+    ],
+    "technicalTables": [
+      {
+        "title": "Profile und Längen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["T2.5", "107.5 - 950 mm"],
+          ["T5", "150 - 1440 mm"],
+          ["T10", "260 - 2250 mm"],
+          ["AT3", "150 - 714 mm"],
+          ["AT5", "200 - 1500 mm"],
+          ["AT10", "500 - 1940 mm"],
+          ["DT5", "150 - 1100 mm"],
+          ["DT10", "260 - 1880 mm"],
+          ["MXL", "60.96 - 812.80 mm"],
+          ["XL", "152.40 - 1701.80 mm"],
+          ["L", "314.33 - 1524.00 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Strongbelt Fortis",
+    "slug": "strongbelt-fortis",
+    "image": "images/timing-belts/strongbelt-fortis.jpg",
+    "imageAlt": "Verstärkter Hochleistungs-Zahnriemen Strongbelt Fortis",
+    "description": "Verstärkte Hochleistungs-Zahnriemen für metrische Zahnscheiben (ISO 17396).",
+    "longDescription": [
+      "Strongbelt fortis ist ein Hochleistungs-Zahnriemen aus abriebfestem Polyurethan mit einem Stahlzugstrang.",
+      "Seine weiterentwickelte Polyurethanmischung ermöglicht eine Leistungssteigerung von bis zu 30 % gegenüber Standard-Polyurethan-Zahnriemen.",
+      "Eine gute Ölbeständigkeit gehört zu seinen grundlegenden Eigenschaften. Darüber hinaus bietet der Riemen eine gewisse Beständigkeit gegenüber Säuren und alkalischen Lösungen."
+    ],
+    "features": [
+      "Hochleistungs-Konstruktion aus Polyurethan.",
+      "Abriebfestes Material.",
+      "Stahlzugstrang.",
+      "Leistungssteigerung von bis zu 30 % durch eine verbesserte Polyurethanmischung.",
+      "Gute Ölbeständigkeit.",
+      "Beständigkeit gegenüber Säuren und alkalischen Lösungen."
+    ],
+    "technicalTables": [
+      {
+        "title": "Abmessungen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["T2.5", "107.50 - 950 mm"],
+          ["T5", "150 - 1440 mm"],
+          ["T10", "260 - 2250 mm"],
+          ["AT3", "150 - 714 mm"],
+          ["AT5", "200 - 1500 mm"],
+          ["AT10", "500 - 1940 mm"],
+          ["DT5", "150 - 1100 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Strongbelt Motus",
+    "slug": "strongbelt-motus",
+    "image": "images/timing-belts/strongbelt-motus.jpg",
+    "imageAlt": "Strongbelt Motus Gummi-Zahnriemen",
+    "description": "Leistungsstarke Gummi-Zahnriemen, kompatibel mit HTD- und RPP-Zahnscheiben.",
+    "longDescription": [
+      "Strongbelt motus ist ein Standard-Zahnriemen aus Chloropren mit einem Glasfaserzugstrang und einem Schutzgewebe auf der Zahnseite. Diese Konstruktion unterstützt eine effiziente Kraftübertragung und einen ruhigen Lauf.",
+      "Sein optimiertes Zahnprofil reduziert die Betriebsgeräusche und ermöglicht den universellen Einsatz mit HTD- und RPP-Zahnscheiben."
+    ],
+    "features": [
+      "Konstruktion aus Chloropren-Kautschuk.",
+      "Glasfaserzugstrang.",
+      "Schutzgewebe auf der Zahnseite.",
+      "Optimiertes Zahnprofil zur Geräuschreduzierung.",
+      "Kompatibel mit HTD- und RPP-Zahnscheiben.",
+      "Entwickelt für effizienten Betrieb und ruhigen Lauf."
+    ],
+    "technicalTables": [
+      {
+        "title": "Profile und Längen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["3M", "111 - 1863 mm"],
+          ["5M", "120 - 2525 mm"],
+          ["8M", "288 - 4400 mm"],
+          ["14M", "966 - 4578 mm"],
+          ["D5M", "565 - 1200 mm"],
+          ["D8M", "600 - 3600 mm"],
+          ["D14M", "1190 - 4578 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Strongbelt Premium",
+    "slug": "strongbelt-premium",
+    "image": "images/timing-belts/strongbelt-premium.jpg",
+    "imageAlt": "Verstärkter Gummi-Zahnriemen Strongbelt Premium",
+    "description": "Verstärkte Hochleistungs-Gummi-Zahnriemen, kompatibel mit HTD- und RPP-Zahnscheiben.",
+    "longDescription": [
+      "Strongbelt premium ist ein verstärkter Hochleistungs-Zahnriemen aus Chloropren mit einem Glasfaserzugstrang und einem Schutzgewebe auf der Zahnseite. Seine Konstruktion unterstützt eine effiziente Kraftübertragung und einen ruhigen Lauf.",
+      "Verbesserte Materialkombinationen ermöglichen nahezu die doppelte Leistung im Vergleich zu Strongbelt motus. Der Riemen wurde speziell für hohe Belastungen und schnell laufende Antriebe entwickelt.",
+      "Sein optimiertes Zahnprofil reduziert die Betriebsgeräusche und ermöglicht den universellen Einsatz mit HTD- und RPP-Zahnscheiben."
+    ],
+    "features": [
+      "Verstärkte Konstruktion aus Chloropren-Kautschuk.",
+      "Glasfaserzugstrang.",
+      "Schutzgewebe auf der Zahnseite.",
+      "Nahezu doppelte Leistung gegenüber Strongbelt motus durch verbesserte Materialkombinationen.",
+      "Entwickelt für hohe Belastungen und schnell laufende Antriebe.",
+      "Optimiertes Zahnprofil zur Geräuschreduzierung.",
+      "Kompatibel mit HTD- und RPP-Zahnscheiben."
+    ],
+    "technicalTables": [
+      {
+        "title": "Profile und Längen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["3MHP", "111 - 1692 mm"],
+          ["5MHP", "180 - 2525 mm"],
+          ["8MHP", "288 - 3600 mm"],
+          ["14MHP", "966 - 4578 mm"],
+          ["D8MHP", "1120 - 3600 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Strongbelt STD",
+    "slug": "strongbelt-std",
+    "image": "images/timing-belts/strongbelt-std.jpg",
+    "imageAlt": "Strongbelt STD Zahnriemen",
+    "description": "Leistungsstarke Zahnriemen für STD-Zahnscheiben.",
+    "longDescription": [
+      "Strongbelt STD ist ein Standard-Zahnriemen aus Chloropren mit einem Glasfaserzugstrang und einem Schutzgewebe auf der Zahnseite.",
+      "Diese Konstruktion unterstützt eine effiziente Kraftübertragung und einen ruhigen Lauf in industriellen Antriebsanwendungen."
+    ],
+    "features": [
+      "Konstruktion aus Chloropren-Kautschuk.",
+      "Glasfaserzugstrang.",
+      "Schutzgewebe auf der Zahnseite.",
+      "Entwickelt für effizienten Betrieb und ruhigen Lauf."
+    ],
+    "technicalTables": [
+      {
+        "title": "Abmessungen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["S5M", "375 - 2000 mm"],
+          ["S8M", "440 - 3200 mm"],
+          ["S14M", "1400 - 5012 mm"],
+          ["DS8M", "720 - 2600 mm"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Strongbelt Inch",
+    "slug": "strongbelt-inch",
+    "image": "images/timing-belts/strongbelt-inch.jpg",
+    "imageAlt": "Strongbelt Inch Zahnriemen",
+    "description": "Effiziente Zahnriemen mit Zollteilung gemäß ISO 5296.",
+    "longDescription": [
+      "Strongbelt inch ist ein Zahnriemen mit Profilen nach ISO 5296. Er besteht aus Chloropren mit einem Glasfaserzugstrang und einem Schutzgewebe auf der Zahnseite.",
+      "Diese Konstruktion unterstützt eine effiziente Kraftübertragung und einen ruhigen Lauf in industriellen Anwendungen."
+    ],
+    "features": [
+      "Konstruktion aus Chloropren-Kautschuk.",
+      "Glasfaserzugstrang.",
+      "Schutzgewebe auf der Zahnseite.",
+      "Profile gemäß ISO 5296.",
+      "Entwickelt für effizienten Betrieb und ruhigen Lauf."
+    ],
+    "technicalTables": [
+      {
+        "title": "Abmessungen",
+        "columns": ["Profil", "Längenbereich"],
+        "rows": [
+          ["MXL", "2.64 - 40.4 in"],
+          ["XL", "6 - 63 in"],
+          ["L", "10.88 - 81.7 in"],
+          ["H", "23 - 170 in"],
+          ["XH", "50.75 - 175 in"],
+          ["XXH", "70 - 180 in"],
+          ["DXL", "15 - 31 in"],
+          ["DL", "18.75 - 60 in"],
+          ["DH", "24 - 170 in"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Open-ended Timing Belt",
+    "slug": "open-ended-timing-belt",
+    "image": "images/timing-belts/open-ended-timing-belt.jpg",
+    "imageAlt": "Offener linearer Zahnriemen",
+    "description": "Lineare Zahnriemen als Meterware, kompatibel mit HTD- und RPP-Zahnscheiben.",
+    "longDescription": [
+      "Strongbelt Linear-Zahnriemen sind offene Zahnriemen aus Chloropren mit einem Glasfaserzugstrang. Sie werden aus spiralförmig geschnittenen Rollen hergestellt und als endliche Riemenlängen geliefert.",
+      "Durch ihr optimiertes Zahnprofil können sie universell mit HTD- und RPP-Zahnscheiben eingesetzt werden."
+    ],
+    "features": [
+      "Konstruktion aus Chloropren-Kautschuk.",
+      "Glasfaserzugstrang.",
+      "Herstellung aus spiralförmig geschnittenen Rollen.",
+      "Lieferung als Rollenware mit 30 Metern.",
+      "Optimiertes Zahnprofil.",
+      "Kompatibel mit HTD- und RPP-Zahnscheiben."
+    ],
+    "technicalTables": [
+      {
+        "title": "Verfügbare Profile",
+        "columns": ["Profil", "Lieferlänge"],
+        "rows": [
+          ["3M", "Rollen zu 30 m"],
+          ["5M", "Rollen zu 30 m"],
+          ["8M", "Rollen zu 30 m"],
+          ["3MHP", "Rollen zu 30 m"],
+          ["5MHP", "Rollen zu 30 m"],
+          ["8MHP", "Rollen zu 30 m"]
+        ]
+      }
+    ]
+  }
+]

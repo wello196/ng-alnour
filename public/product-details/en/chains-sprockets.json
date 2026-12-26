@@ -1,0 +1,171 @@
+
+[
+  {
+    "id": 1,
+    "name": "Roller Chains Premium",
+    "image": "images/chain-sprocket/premiumChains.jpg",
+    "imageAlt": "Premium industrial roller chains",
+    "description": "High-quality roller chains for demanding industrial drives.",
+    "slug": "roller-chains-premium",
+    "longDescription": [
+      "Al Nour offers high-quality roller chains and connecting links made in Germany through its partner Wippermann.",
+      "Roller chains are widely used in mechanical and plant engineering. They serve as drive and gear chains, as well as drive, hoist and conveyor chains. Special designs with different attachments are also available for transport and conveying applications.",
+      "With suitable attachment elements, roller chains can provide additional functionality and meet a wide range of industrial requirements."
+    ],
+    "features": [
+      "European-type roller chains (DIN 8187-1 / ISO 606)",
+      "American-type roller chains (DIN 8188-1 / ISO 606)",
+      "GL roller chains with straight plates",
+      "RF roller chains made of rust- and acid-resistant steels",
+      "Low-maintenance Marathon and Marathon stainless roller chains",
+      "Low-maintenance Biathlon and Biathlon KS roller chains",
+      "Roller chains manufactured according to customer specifications",
+      "Roller chains with attachment elements",
+      "Long-link roller chains (ISO 1275)",
+      "HX series power chains",
+      "High-endurance special chains",
+      "Roller chains according to factory standards"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Roller Chains Standard",
+    "image": "images/chain-sprocket/standardChains.jpg",
+    "imageAlt": "Standard industrial roller chains",
+    "description": "Reliable roller chains for everyday power transmission.",
+    "slug": "roller-chains-standard",
+    "longDescription": [
+      "Al Nour offers high-quality, competitively priced imported roller chains and connecting links for a wide range of industrial applications.",
+      "Roller chains are widely used in mechanical and plant engineering. They serve as drive and gear chains, as well as drive, hoist and conveyor chains. Special designs with different attachments are also available for transport and conveying applications.",
+      "With suitable attachment elements, roller chains provide additional functionality and cover a wide range of industrial requirements."
+    ],
+    "features": [
+      "Roller chains according to DIN 8187-1 / ISO 606 (European design)",
+      "Long-link roller chains according to ISO 1275 (European design)",
+      "Roller chains according to DIN 8188-1 / ISO 606 (American design)",
+      "Long-link roller chains according to ISO 1275 (American design, with straight plates)",
+      "Roller chains according to ISO 606 (reinforced American design)",
+      "Roller chains with straight plates",
+      "Stainless steel roller chains",
+      "Nickel-plated roller chains",
+      "LL-series leaf chains according to ISO 4347",
+      "BL-series leaf chains according to ISO 4347",
+      "Roller chains with straight attachment plates",
+      "Hollow pin chains",
+      "Roller chains with U-bolts",
+      "Roller chains with elastomer profiles",
+      "Conveyor chains for the wood industry"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sprockets Pre-drilled or Machined",
+    "image": "images/chain-sprocket/preDrilledSprockets.jpg",
+    "imageAlt": "Pre-drilled or machined industrial sprockets",
+    "description": "Steel and cast iron sprockets supplied pre-drilled or machined to fit.",
+    "slug": "sprockets-pre-drilled-machined",
+    "longDescription": [
+      "Sprockets have a significant influence on the efficiency and service life of the entire drive. Al Nour offers high-quality sprockets made of steel or grey cast iron EN-GJL-200 (formerly GG-20), manufactured according to DIN 8187 or ISO 606.",
+      "The sprockets are available pre-drilled or un-drilled for cylindrical bores.",
+      "Sprockets transmit torque through positive engagement. This allows comparatively high torques to be transmitted without slippage. Different sprocket sizes can achieve reduction ratios of up to 1:7.",
+      "The sprockets are supplied with a single-sided hub as standard and are suitable for single, double or triple roller chains.",
+      "On request, sprockets can also be supplied with a finished bore, keyway and set screw at short notice. Various special machining options are also available."
+    ],
+    "technicalTables": [
+      {
+        "title": "Size, pitch and number of teeth",
+        "columns": [
+          "Size",
+          "Pitch",
+          "Number of teeth"
+        ],
+        "rows": [
+          ["05B-1/2", "8x3,0", "8-76"],
+          ["06B-1/2/3", "3/8\" x 7/32\"", "9-95"],
+          ["081-1", "1/2\" x 1/8\"", "8-40"],
+          ["083-1", "1/2\" x 3/16\"", "8-40"],
+          ["08B-1/2/3", "1/2\" x 5/16\"", "8-95"],
+          ["10B-1/2/3", "5/8\" x 3/8\"", "8-95"],
+          ["12B-1/2/3", "3/4\" x 7/16\"", "8-95"],
+          ["16B-1/2/3", "1\" x 17,02 mm", "8-95"],
+          ["20B-1/2/3", "1 1/4\" x 3/4\"", "8-95"],
+          ["24B-1/2/3", "1 1/2\" x 1\"", "8-76"],
+          ["28B-1/2/3", "1 3/4\" x 1 1/4\"", "8-76"],
+          ["32B-1/2/3", "2\" x 1 1/4\"", "8-76"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Sprocket Discs Pre-drilled or Machined",
+    "image": "images/chain-sprocket/preDrilledSprocketsDiscs.jpg",
+    "imageAlt": "Pre-drilled or machined industrial sprocket discs",
+    "description": "Steel sprocket discs prepared for customized machining and mounting.",
+    "slug": "sprocket-discs-pre-drilled-machined",
+    "longDescription": [
+      "Sprocket discs have a significant influence on the efficiency and service life of the entire drive. Al Nour offers high-quality sprocket discs made of steel according to DIN 8187 or ISO 606.",
+      "The discs are available pre-drilled for cylindrical bores.",
+      "Sprocket discs transmit torque through positive engagement. This allows comparatively high torques to be transmitted without slippage. Different sprocket disc sizes can achieve reduction ratios of up to 1:7.",
+      "They are suitable for use with single, double or triple roller chains.",
+      "On request, sprocket discs can also be supplied with a finished bore and/or keyway at short notice. Various special machining options are also available."
+    ],
+    "technicalTables": [
+      {
+        "title": "Size, pitch and number of teeth",
+        "columns": [
+          "Size",
+          "Pitch",
+          "Number of teeth"
+        ],
+        "rows": [
+          ["05B-1/2", "8x3,0", "8-125"],
+          ["06B-1/2/3", "3/8\" x 7/32\"", "8-125"],
+          ["081-1", "1/2\" x 1/8\"", "9-70"],
+          ["083-1", "1/2\" x 3/16\"", "8-100"],
+          ["08B-1/2/3", "1/2\" x 5/16\"", "8-125"],
+          ["10B-1/2/3", "5/8\" x 3/8\"", "8-125"],
+          ["12B-1/2/3", "3/4\" x 7/16\"", "8-125"],
+          ["16B-1/2/3", "1\" x 17,02 mm", "8-125"],
+          ["20B-1/2/3", "1 1/4\" x 3/4\"", "8-114"],
+          ["24B-1/2/3", "1 1/2\" x 1\"", "8-95"],
+          ["28B-1/2/3", "1 3/4\" x 1 1/4\"", "8-76"],
+          ["32B-1/2/3", "2\" x 1 1/4\"", "8-76"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Sprockets for Taper Bushings",
+    "image": "images/chain-sprocket/taperSprockets.jpg",
+    "imageAlt": "Industrial sprockets for taper bushings",
+    "description": "Sprockets designed for secure mounting with taper bushings.",
+    "slug": "sprockets-for-taper-bushings",
+    "longDescription": [
+      "Sprockets have a significant influence on the efficiency and service life of the entire drive. Al Nour offers high-quality sprockets made of steel or grey cast iron EN-GJL-200 (formerly GG-20), manufactured according to DIN 8187 or ISO 606 and designed for taper bushings.",
+      "The taper bush system offers a simple, cost-effective and flexible solution for shaft-hub connections. Its internationally standardized sizes allow bore diameter changes to be implemented easily and quickly from stock.",
+      "Sprockets transmit torque through positive engagement. This allows comparatively high torques to be transmitted without slippage. Different sprocket sizes can achieve reduction ratios of up to 1:7.",
+      "These sprockets are suitable for use with single, double or triple roller chains."
+    ],
+    "technicalTables": [
+      {
+        "title": "Size, pitch and number of teeth",
+        "columns": [
+          "Size",
+          "Pitch",
+          "Number of teeth"
+        ],
+        "rows": [
+          ["06B-1/2/3", "3/8\" x 7/32\"", "17-76"],
+          ["08B-1/2/3", "1/2\" x 5/16\"", "15-76"],
+          ["10B-1/2/3", "5/8\" x 3/8\"", "13-76"],
+          ["12B-1/2/3", "3/4\" x 7/16\"", "13-76"],
+          ["16B-1/2/3", "1\" x 17,02 mm", "13-76"],
+          ["20B-1/2/3", "1 1/4\" x 3/4\"", "12-76"],
+          ["24B-1/2/3", "1 1/2\" x 1\"", "11-76"]
+        ]
+      }
+    ]
+  }
+]
