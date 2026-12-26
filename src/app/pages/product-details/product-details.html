@@ -162,7 +162,7 @@
               </p>
             </div>
 
-            <div class="space-y-10">
+            <div class="min-w-0 space-y-10">
               @for (table of product()?.technicalTables ?? []; track $index) {
 
                 <div>
@@ -170,7 +170,7 @@
                     {{ table.title }}
                   </h3>
 
-                  <div class="overflow-x-auto border border-[var(--color-border)] bg-white">
+                 <div class="w-full min-w-0 overflow-x-auto border border-[var(--color-border)] bg-white">
                     <table class="w-full min-w-[480px] border-collapse text-left">
 
                       <thead>
